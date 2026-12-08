@@ -1,7 +1,10 @@
-"""每天收盤後從 FinMind 抓 125 家公司的日 K 與月營收，寫進 data/。
+"""每天收盤後從 FinMind 抓日 K、月營收與本益比，寫進 data/。
 
-用法：FINMIND_TOKEN=你的token python scripts/fetch_data.py
-題材與公司名單以 index.html 裡的 THEMES 為準。
+用法：FINMIND_TOKEN=你的token python scripts/fetch_data.py [1|2|all]
+  1   ：題材的 125 家＋大盤指數（index.html 裡的 THEMES）
+  2   ：只在概念股分類裡的股票（index.html 裡的 CONCEPTS）
+  all ：兩批一起（本機測試用；正式跑會超過 FinMind 免費額度每小時 600 次）
+FinMind 免費額度每小時 600 次，所以分兩批、間隔約兩小時各跑一次。
 """
 import datetime as dt
 import json
@@ -22,10 +25,13 @@ INDEX = {"TAIEX": "TAIEX", "TPEX": "TPEx"}
 
 
 def codes_from_index():
+    """回傳 (題材股, 只在概念股裡的股票)。"""
     html = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
-    m = re.search(r"const THEMES=(\[.*?\]);</script>", html, re.S)
-    themes = json.loads(m.group(1))
-    return sorted({s["code"] for t in themes for tr in t["tiers"] for s in tr["stocks"]})
+    themes = json.loads(re.search(r"const THEMES=(\[.*?\]);</script>", html, re.S).group(1))
+    theme = {s["code"] for t in themes for tr in t["tiers"] for s in tr["stocks"]}
+    m = re.search(r"const CONCEPTS=(\[.*?\]);</script>", html, re.S)
+    concept = {c for x in json.loads(m.group(1)) for c, _ in x["s"]} if m else set()
+    return sorted(theme), sorted(concept - theme)
 
 
 class QuotaExceeded(Exception):
@@ -107,37 +113,65 @@ def save(path, obj):
         json.dump(obj, f, ensure_ascii=False, separators=(",", ":"))
 
 
-def main():
-    codes = codes_from_index()
-    print(f"共 {len(codes)} 家，股價自 {PRICE_START}，營收自 {REV_START}")
+def main(batch):
+    theme, extra = codes_from_index()
+    codes = {"1": theme, "2": extra}.get(batch, theme + extra)
+    print(f"第 {batch} 批：共 {len(codes)} 檔，股價自 {PRICE_START}，營收自 {REV_START}")
     old = {}
     sp = os.path.join(ROOT, "data", "summary.json")
     if os.path.exists(sp):
         old = json.load(open(sp, encoding="utf-8"))
-    summary = {"date": None, "generated": dt.datetime.utcnow().isoformat(timespec="seconds") + "Z", "stocks": {}, "index": {}}
+    keep = set(theme) | set(extra)
+    # 先沿用上一次的資料，這一批抓到的再覆蓋；另一批的股票就不會被洗掉
+    summary = {"date": None, "generated": dt.datetime.utcnow().isoformat(timespec="seconds") + "Z",
+               "stocks": {k: v for k, v in old.get("stocks", {}).items() if k in keep},
+               "index": old.get("index", {})}
 
-    def last2(b):
-        (pd, p), (d, x) = b[-2], b[-1]
-        return {"o": x[0], "h": x[1], "l": x[2], "c": x[3], "v": x[4], "pc": p[3], "pd": pd, "d": d}
+    ok = 0
+    quota = None
+    try:
+        ok = fetch_codes(codes, summary)
+        if batch != "2":
+            fetch_index(summary)
+    except QuotaExceeded as e:
+        quota = e
+        ok = sum(1 for k in codes if summary["stocks"].get(k, {}).get("d") == TODAY.isoformat())
 
+    dates = [s["d"] for s in summary["stocks"].values() if s.get("d")]
+    summary["date"] = max(dates) if dates else old.get("date")
+    save(sp, summary)
+    print(f"完成：{ok}/{len(codes)} 檔有今天的資料，資料日期 {summary['date']}")
+    if quota:
+        print(f"::warning::FinMind 額度用完（{quota}），沒抓到的股票先沿用上一次的資料")
+    elif ok == 0 and codes:
+        sys.exit("一檔都沒抓到，請檢查 FINMIND_TOKEN 是否正確")
+
+
+def last2(b):
+    (pd, p), (d, x) = b[-2], b[-1]
+    return {"o": x[0], "h": x[1], "l": x[2], "c": x[3], "v": x[4], "pc": p[3], "pd": pd, "d": d}
+
+
+def fetch_codes(codes, summary):
     ok = 0
     for i, code in enumerate(codes, 1):
         rows = get("TaiwanStockPrice", code, PRICE_START)
         time.sleep(0.4)
         if not rows:
-            if code in old.get("stocks", {}):
-                summary["stocks"][code] = old["stocks"][code]
             continue
         b = bars(rows)
-        rev_rows = get("TaiwanStockMonthRevenue", code, REV_START) or []
-        time.sleep(0.4)
+        etf = code.startswith("00")  # ETF 沒有月營收與本益比，省下額度
+        rev_rows = [] if etf else (get("TaiwanStockMonthRevenue", code, REV_START) or [])
+        if not etf:
+            time.sleep(0.4)
         rev = sorted({f"{r['revenue_year']}/{int(r['revenue_month']):02d}": round(r["revenue"] / 1e8, 2) for r in rev_rows if r.get("revenue")}.items())
         save(os.path.join(ROOT, "data", "stock", f"{code}.json"), {"ds": [d for d, _ in b], "d": [x for _, x in b], "rev": [list(x) for x in rev]})
         if len(b) >= 2:
             rec = last2(b)
             rec.update(metrics(b, rev))
-            per = get("TaiwanStockPER", code, (TODAY - dt.timedelta(days=14)).isoformat())
-            time.sleep(0.4)
+            per = None if etf else get("TaiwanStockPER", code, (TODAY - dt.timedelta(days=14)).isoformat())
+            if not etf:
+                time.sleep(0.4)
             if per:
                 p = per[-1]
                 rec.update(per=p.get("PER") or None, pbr=p.get("PBR") or None, dy=p.get("dividend_yield"))
@@ -145,7 +179,10 @@ def main():
             ok += 1
         if i % 20 == 0:
             print(f"  {i}/{len(codes)}")
+    return ok
 
+
+def fetch_index(summary):
     for key, did in INDEX.items():
         rows = get("TaiwanStockPrice", did, (TODAY - dt.timedelta(days=20)).isoformat())
         if rows:
@@ -153,16 +190,6 @@ def main():
             if len(b) >= 2:
                 summary["index"][key] = last2(b)
 
-    dates = [s["d"] for s in summary["stocks"].values() if s.get("d")]
-    summary["date"] = max(dates) if dates else old.get("date")
-    save(sp, summary)
-    print(f"完成：{ok}/{len(codes)} 家有最新資料，資料日期 {summary['date']}")
-    if ok == 0:
-        sys.exit("一家都沒抓到，請檢查 FINMIND_TOKEN 是否正確")
-
 
 if __name__ == "__main__":
-    try:
-        main()
-    except QuotaExceeded as e:
-        sys.exit(f"FinMind 額度用完：{e}")
+    main(sys.argv[1] if len(sys.argv) > 1 else "all")

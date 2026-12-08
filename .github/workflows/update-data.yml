@@ -2,8 +2,15 @@ name: 每日更新收盤資料
 
 on:
   schedule:
-    - cron: "23 7 * * 1-5" # 台灣時間平日 15:23，收盤後
+    - cron: "23 7 * * 1-5" # 第 1 批：台灣時間平日 15:23，題材 125 家＋指數
+    - cron: "23 9 * * 1-5" # 第 2 批：台灣時間平日 17:23，其餘概念股（FinMind 每小時 600 次額度）
   workflow_dispatch:
+    inputs:
+      batch:
+        description: "要跑哪一批（1＝題材 125 家，2＝其餘概念股）"
+        type: choice
+        options: ["2", "1"]
+        default: "2"
   push:
     branches: [main]
     paths:
@@ -29,7 +36,8 @@ jobs:
       - name: 從 FinMind 抓資料
         env:
           FINMIND_TOKEN: ${{ secrets.FINMIND_TOKEN }}
-        run: python scripts/fetch_data.py
+          BATCH: ${{ github.event_name == 'workflow_dispatch' && inputs.batch || (github.event.schedule == '23 7 * * 1-5' && '1' || '2') }}
+        run: python scripts/fetch_data.py "$BATCH"
       - name: 有變動就提交
         run: |
           git config user.name "github-actions[bot]"
@@ -37,4 +45,5 @@ jobs:
           git add data
           if git diff --cached --quiet; then echo "資料沒有變動"; exit 0; fi
           git commit -m "chore: 更新收盤資料 $(TZ=Asia/Taipei date +%F)"
+          git pull --rebase origin main
           git push
