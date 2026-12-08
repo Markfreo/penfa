@@ -65,6 +65,43 @@ def bars(rows, lot=True):
     return out
 
 
+def pct(a, b):
+    return round((a / b - 1) * 100, 2) if a and b else None
+
+
+def metrics(b, rev):
+    """依日 K 與月營收算出個股頁要用的指標。"""
+    c = [x[3] for _, x in b]
+    last = c[-1]
+    out = {}
+    for key, n in (("r1m", 21), ("r3m", 63), ("r6m", 126)):
+        out[key] = pct(last, c[-1 - n]) if len(c) > n else None
+    hl = [x for _, x in b][-250:]
+    hi, lo = max(x[1] for x in hl), min(x[2] for x in hl)
+    out.update(hi52=hi, lo52=lo)
+    for key, n in (("ma20", 20), ("ma60", 60)):
+        out[key] = round(sum(c[-n:]) / n, 2) if len(c) >= n else None
+    if rev:
+        m = dict(rev)
+        keys = [k for k, _ in rev]
+        ym = keys[-1]
+        y, mo = map(int, ym.split("/"))
+        prev_y = f"{y - 1}/{mo:02d}"
+        out["rev_m"] = ym
+        out["rev"] = m[ym]
+        out["rev_yoy"] = pct(m[ym], m.get(prev_y))
+        out["rev_mom"] = pct(m[ym], m[keys[-2]]) if len(keys) > 1 else None
+        ytd = [m[f"{y}/{i:02d}"] for i in range(1, mo + 1) if f"{y}/{i:02d}" in m]
+        ytd0 = [m[f"{y - 1}/{i:02d}"] for i in range(1, mo + 1) if f"{y - 1}/{i:02d}" in m]
+        out["rev_ytd_yoy"] = pct(sum(ytd), sum(ytd0)) if len(ytd) == len(ytd0) == mo else None
+        yoys = []
+        for k in keys[-6:]:
+            yy, mm = map(int, k.split("/"))
+            yoys.append(pct(m[k], m.get(f"{yy - 1}/{mm:02d}")))
+        out["rev_yoys"] = yoys
+    return out
+
+
 def save(path, obj):
     with open(path, "w", encoding="utf-8") as f:
         json.dump(obj, f, ensure_ascii=False, separators=(",", ":"))
@@ -97,7 +134,14 @@ def main():
         rev = sorted({f"{r['revenue_year']}/{int(r['revenue_month']):02d}": round(r["revenue"] / 1e8, 2) for r in rev_rows if r.get("revenue")}.items())
         save(os.path.join(ROOT, "data", "stock", f"{code}.json"), {"ds": [d for d, _ in b], "d": [x for _, x in b], "rev": [list(x) for x in rev]})
         if len(b) >= 2:
-            summary["stocks"][code] = last2(b)
+            rec = last2(b)
+            rec.update(metrics(b, rev))
+            per = get("TaiwanStockPER", code, (TODAY - dt.timedelta(days=14)).isoformat())
+            time.sleep(0.4)
+            if per:
+                p = per[-1]
+                rec.update(per=p.get("PER") or None, pbr=p.get("PBR") or None, dy=p.get("dividend_yield"))
+            summary["stocks"][code] = rec
             ok += 1
         if i % 20 == 0:
             print(f"  {i}/{len(codes)}")
