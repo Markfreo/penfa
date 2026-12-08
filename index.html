@@ -159,12 +159,7 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
 @media(max-width:600px){.fig{height:330px}}
 /* stocks */
 .bar{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
-.lnav{margin-top:14px;border:2px solid var(--ink)}.lnav .qtabs{position:static}
-.lchips{display:flex;gap:6px;overflow-x:auto;padding:10px;scrollbar-width:thin;border-top:1px solid var(--line)}
-.lchips button{flex:none;min-height:40px;padding:0 12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:14px "Noto Sans TC",sans-serif;cursor:pointer;white-space:nowrap}
-.lchips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.lchips small{color:inherit;opacity:.65;margin-left:4px}
-.lnav .qn{border-top:1px solid var(--line)}
+.lsel{margin-bottom:0}.lsel select{flex:1 1 0;max-width:220px}.lsel select[hidden]{display:none}
 .tbl{width:100%;border-collapse:collapse;font-size:15px}
 .tbl th{text-align:left;font-size:13px;color:var(--mut);font-weight:500;padding:8px 6px;border-bottom:1.5px solid var(--ink);white-space:nowrap}
 .tbl td{padding:9px 6px;border-bottom:1px solid var(--line)}.tbl .r{text-align:right}
@@ -234,7 +229,7 @@ footer{border-top:3px solid var(--ink)}
 
 <section class="view" id="v-stocks" hidden><div class="band">
  <h1 id="l-title">個股</h1>
- <div class="lnav" id="l-nav"></div>
+ <div class="bar lsel" id="l-nav"><select id="l-n1" aria-label="市場"><option value="tw">台股</option><option value="us">美股</option><option value="gi">國際指數</option></select><select id="l-n2" aria-label="分類"><option value="all">全部</option><option value="th">題材</option><option value="ix">上市櫃指數</option><option value="cc">概念股</option></select><select id="l-n3" aria-label="子分類" hidden></select></div>
  <div class="bar"><input id="l-q" placeholder="搜尋代號、名稱或角色" aria-label="搜尋">
   <select id="l-sort" aria-label="排序"><option value="pct">漲幅</option><option value="amt">成交金額</option><option value="code">代號</option><option value="nth">題材數</option></select></div>
  <div class="scroll"><table class="tbl"><thead><tr><th></th><th>代號</th><th>名稱</th><th class="hide">分類</th><th class="r">價格</th><th class="r">漲幅</th></tr></thead><tbody id="l-body"></tbody></table></div>
@@ -316,13 +311,12 @@ function renderMap(){
 
 /* list */
 const ln={l1:'tw',l2:'all',t:'',c:''};
-const chip=(key,cur,v,label,n)=>`<button type="button" data-${key}="${v}" aria-pressed="${cur===v}">${esc(label)}${n!=null?`<small class="num">${n}</small>`:''}</button>`;
 function renderLNav(){const nv=$('#l-nav');nv.hidden=listWatch;if(listWatch)return;
- let h=qtab('n1',ln.l1,[['tw','台股'],['us','美股'],['gi','國際指數']]);
- if(ln.l1==='tw'){h+=qtab('n2',ln.l2,[['all','全部'],['th','題材'],['ix','上市櫃指數'],['cc','概念股']],' q2');
-  if(ln.l2==='th')h+=`<div class="lchips">${chip('nt',ln.t,'','全部題材',CODES.length)}${THEMES.map(x=>chip('nt',ln.t,x.id,x.name,peersOf(x.id).length)).join('')}</div>`;
-  if(ln.l2==='cc')h+=`<div class="lchips">${chip('nc',ln.c,'','全部概念股',ALL.filter(k=>ST[k].cin.length).length)}${CONCEPTS.map(x=>chip('nc',ln.c,x.id,x.name,x.s.length)).join('')}</div>`}
- nv.innerHTML=h;const on=nv.querySelector('.lchips [aria-pressed=true]');if(on)on.scrollIntoView({block:'nearest',inline:'nearest'})}
+ $('#l-n1').value=ln.l1;$('#l-n2').value=ln.l2;$('#l-n2').hidden=ln.l1!=='tw';
+ const s3=$('#l-n3'),show=ln.l1==='tw'&&(ln.l2==='th'||ln.l2==='cc');s3.hidden=!show;if(!show)return;
+ const o=(v,t,n)=>`<option value="${v}">${esc(t)}（${n}）</option>`;
+ s3.innerHTML=ln.l2==='th'?o('','全部題材',CODES.length)+THEMES.map(x=>o(x.id,x.name,peersOf(x.id).length)).join(''):o('','全部概念股',ALL.filter(k=>ST[k].cin.length).length)+CONCEPTS.map(x=>o(x.id,x.name,x.s.length)).join('');
+ s3.value=ln.l2==='th'?ln.t:ln.c}
 function listBase(){if(listWatch)return ALL;if(ln.l1!=='tw'||ln.l2==='ix')return[];
  if(ln.l2==='th')return ln.t?peersOf(ln.t):CODES;if(ln.l2==='cc')return ln.c?peersOf(ln.c):ALL.filter(k=>ST[k].cin.length);return ALL}
 let listWatch=false;
@@ -334,8 +328,9 @@ function renderList(){
  $('#l-body').innerHTML=ks.map(k=>`<tr data-k="${k}"><td><button class="star" data-w="${k}" aria-pressed="${watch.includes(k)}" aria-label="自選 ${esc(ST[k].name)}" style="min-height:36px;min-width:36px;padding:0;border:0">★</button></td><td class="num">${k}</td><td><b>${esc(ST[k].name)}</b></td><td class="tags hide">${esc(qsub(k))}</td><td class="r">${qs(k,'p')}</td><td class="r">${qs(k,'pct')}</td></tr>`).join('');
  const e=$('#l-empty');e.hidden=ks.length>0;e.textContent=soon?'即將推出，內容整理中。':listWatch?'還沒有自選股。到個股頁按「★ 加入自選」，或在「個股」清單點星號。':'沒有符合的公司。'}
 ['#l-q','#l-sort'].forEach(s=>$(s).addEventListener('input',renderList));
-$('#l-nav').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
- if(d.n1)ln.l1=d.n1;else if(d.n2)ln.l2=d.n2;else if('nt' in d)ln.t=d.nt;else if('nc' in d)ln.c=d.nc;else return;renderList()});
+$('#l-n1').addEventListener('input',e=>{ln.l1=e.target.value;renderList()});
+$('#l-n2').addEventListener('input',e=>{ln.l2=e.target.value;renderList()});
+$('#l-n3').addEventListener('input',e=>{if(ln.l2==='th')ln.t=e.target.value;else ln.c=e.target.value;renderList()});
 $('#l-body').addEventListener('click',e=>{const w=e.target.closest('[data-w]');if(w){toggleW(w.dataset.w);renderList();return}const t=e.target.closest('[data-k]');if(t)location.hash='stock-'+t.dataset.k});
 function toggleW(k){watch=watch.includes(k)?watch.filter(x=>x!==k):[...watch,k];saveW()}
 
