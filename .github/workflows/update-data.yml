@@ -1,0 +1,35 @@
+name: 每日更新收盤資料
+
+on:
+  schedule:
+    - cron: "23 7 * * 1-5" # 台灣時間平日 15:23，收盤後
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 從 FinMind 抓資料
+        env:
+          FINMIND_TOKEN: ${{ secrets.FINMIND_TOKEN }}
+        run: python scripts/fetch_data.py
+      - name: 有變動就提交
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "資料沒有變動"; exit 0; fi
+          git commit -m "chore: 更新收盤資料 $(TZ=Asia/Taipei date +%F)"
+          git push

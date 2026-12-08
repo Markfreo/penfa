@@ -1,0 +1,25 @@
+# 噴發漲漲不停
+
+台股題材研究網站：先看今日最強題材，再點進上中下游產業鏈，最後追到個股的角色、查證說明、K 線與月營收。
+
+- 題材資料：15 個題材、125 家公司，2026-12-08 依公開新聞、法說會與月營收報導查證。
+- 收盤價與月營收：每個交易日台灣時間 15:23 由 GitHub Actions 從 [FinMind](https://finmindtrade.com/) 自動抓取，存在 `data/`。
+- 還沒有資料時，網站會自動改用示範數據。
+
+僅供研究參考，不構成投資建議。
+
+## 檔案
+
+| 路徑 | 用途 |
+|---|---|
+| `index.html` | 整個網站（題材名單寫在裡面的 `THEMES`） |
+| `scripts/fetch_data.py` | 從 FinMind 抓日 K 與月營收 |
+| `.github/workflows/update-data.yml` | 每個交易日收盤後自動執行抓資料 |
+| `data/summary.json` | 每家公司最新兩天的收盤資料 |
+| `data/stock/<代號>.json` | 每家公司約一年的日 K 與三年月營收 |
+
+## 設定
+
+1. Settings → Secrets and variables → Actions → 新增 `FINMIND_TOKEN`。
+2. Settings → Pages → Source 選 `Deploy from a branch`，Branch 選 `main`、資料夾 `/ (root)`。
+3. Actions → 「每日更新收盤資料」→ Run workflow，手動跑第一次。

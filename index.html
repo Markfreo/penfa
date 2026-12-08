@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>噴發漲漲不停</title>
+<meta name="claude:search" content="台股題材研究網站：首頁是今日最強題材排行，點進題材看上中下游供應鏈與每家公司的角色，再點個股看所屬題材、查證說明、K 線與月營收，也能請 AI 解讀。白底黑字、紅漲綠跌，像交易所看盤板加報紙財經版。股價與營收為示範數據。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE 交易所看盤板，冷靜精準，數字與排行為主角
+   IDEA 證交所類股看板＋報紙財經版的產業鏈圖表
+   PICTURE 首頁是 15 個題材的漲跌排行長條，個股頁是 K 棒與月營收
+   COLOUR 白底黑字，紅＝上漲、綠＝下跌（台股慣例），粗黑頂線
+   TYPE Archivo 數字 + Noto Sans TC
+   LAYOUT 排行占滿首屏，右側噴發個股；手機單欄：標題、排行、個股 */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f1f1f1);--mut:light-dark(#666,#9b9b9b);--line:light-dark(#e2e2e2,#272727);--pan:light-dark(#f4f4f4,#181818);--up:light-dark(#e4002b,#ff3d5a);--dn:light-dark(#0a8a4c,#22c374)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3.5vw,48px) max(5vw,16px);max-width:1340px;margin:0 auto}
+h1,h2,h3{text-wrap:balance;margin:0}
+h1{font-size:clamp(30px,4.2vw,46px);line-height:1.05;font-weight:900;letter-spacing:-.01em}
+h2{font-size:22px;line-height:1.2;font-weight:900}
+.num{font-family:Archivo,"Noto Sans TC",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.up{color:var(--up)}.dn{color:var(--dn)}.mut{color:var(--mut)}.note{font-size:13px;color:var(--mut);margin:6px 0 0}
+a{color:inherit}
+button,select,input{font:inherit;font-size:16px;color:var(--ink)}
+button{min-height:44px;padding:0 14px;border:1.5px solid var(--ink);background:var(--bg);border-radius:2px;cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--up);outline-offset:2px}
+select,input{min-height:44px;padding:8px 10px;border:1.5px solid var(--line);background:var(--bg);border-radius:2px}
+.scroll{overflow-x:auto}
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:3px solid var(--ink)}
+.top{display:flex;align-items:center;gap:8px 24px;padding:4px max(5vw,16px);flex-wrap:wrap}
+.brand{font:900 21px/1 "Noto Sans TC",sans-serif;display:flex;align-items:center;gap:8px;text-decoration:none;min-height:44px}
+.brand i{width:0;height:0;border-left:8px solid transparent;border-right:8px solid transparent;border-bottom:13px solid var(--up);display:block}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--bg);border-top:3px solid var(--ink);padding-bottom:env(safe-area-inset-bottom,0px)}
+nav a{min-height:58px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;font-size:13px;font-weight:500;color:var(--mut)}
+nav a svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+nav a[aria-current]{color:var(--ink);font-weight:700}
+nav a[aria-current] svg{stroke:var(--up)}
+body{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
+@media(min-width:900px){nav{left:50%;right:auto;transform:translateX(-50%);width:min(560px,100%);border:3px solid var(--ink);border-bottom:0}}
+.tape{overflow:hidden;border-top:1px solid var(--line);font-size:13px}
+.tape-in{display:inline-flex;gap:28px;padding:5px 0;white-space:nowrap;animation:tape 90s linear infinite}
+.tape:hover .tape-in{animation-play-state:paused}
+@keyframes tape{to{transform:translateX(-50%)}}
+@keyframes fu{from{background:color-mix(in srgb,var(--up) 30%,transparent)}to{background:transparent}}
+@keyframes fd{from{background:color-mix(in srgb,var(--dn) 30%,transparent)}to{background:transparent}}
+.fu{animation:fu 1s ease-out}.fd{animation:fd 1s ease-out}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.demo{background:var(--pan);font-size:13px;padding:6px max(5vw,16px);color:var(--mut)}
+/* home */
+.hhead{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;align-items:end}
+.idx{display:flex;gap:28px;flex-wrap:wrap}.idx b{display:block;font-size:13px;font-weight:500;color:var(--mut)}.idx .v{font-size:24px;font-weight:700}
+.home{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);margin-top:20px}
+.rank{border-top:3px solid var(--ink)}
+.rrow{display:grid;grid-template-columns:2.2em minmax(0,9.5em) minmax(0,1fr) 5.2em;gap:6px 14px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.rrow:hover{background:var(--pan)}
+.rrow .n{font:800 20px Archivo,sans-serif;color:var(--mut)}
+.rrow .t{font-weight:700;font-size:17px;line-height:1.25}
+.rrow .t small{display:block;font-weight:400;font-size:13px;color:var(--mut)}
+.track{position:relative;height:26px}.track i{position:absolute;top:0;bottom:0;display:block}.track::before{content:"";position:absolute;left:50%;top:-4px;bottom:-4px;border-left:1px solid var(--mut)}
+.rrow .p{text-align:right;font-weight:700;font-size:18px}
+.rrow .tops{grid-column:2/-1;display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px}
+.side h2{border-top:3px solid var(--ink);padding-top:10px}
+.mv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:9px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.mv:hover{background:var(--pan)}.mv small{grid-column:1/-1;font-size:13px;color:var(--mut)}
+@media(max-width:860px){.home{grid-template-columns:1fr}}
+@media(max-width:520px){.rrow{grid-template-columns:1.6em minmax(0,1fr) 4.6em}.rrow .track{grid-column:2/-1;grid-row:2;height:14px}.rrow .tops{grid-row:3}}
+/* map */
+.chips{display:flex;gap:6px;overflow-x:auto;padding:4px 0 8px}
+.chips a{flex:none;min-height:40px;display:flex;align-items:center;gap:8px;padding:0 12px;border:1.5px solid var(--line);text-decoration:none;border-radius:2px;font-size:15px}
+.chips a[aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.thd{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;align-items:end;margin-top:14px}
+.tpw{text-align:right}@media(max-width:600px){.tpw{text-align:left}}
+.thd .big{font:800 clamp(32px,5vw,52px)/1 Archivo,sans-serif}
+.chain{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));border-top:3px solid var(--ink);margin-top:18px}
+.tier{padding:12px 14px 12px 0}.tier+.tier{padding-left:14px;border-left:1px solid var(--line)}
+.tier h3{font-size:15px;margin-bottom:4px;display:flex;justify-content:space-between;gap:8px}
+.srow{display:block;padding:9px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.srow:hover{background:var(--pan)}
+.srow .a{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.srow .r{font-size:14px;color:var(--mut);line-height:1.45;margin-top:2px}
+@media(max-width:860px){.chain{grid-template-columns:1fr}.tier+.tier{padding-left:0;border-left:0;border-top:1.5px solid var(--ink)}}
+/* stock */
+.shd{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:end;justify-content:space-between}
+.shd .px{font:800 clamp(36px,6vw,60px)/1 Archivo,sans-serif}
+.star{min-height:44px;min-width:44px;padding:0 12px;border-color:var(--line)}.star[aria-pressed=true]{color:var(--up);border-color:var(--up)}
+.roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 24px;border-top:3px solid var(--ink);margin-top:18px}
+.role{padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;display:block}.role:hover{background:var(--pan)}
+.role b{font-size:17px}.role .tl{font-size:13px;color:var(--mut)}
+.ev{margin-top:12px;padding:12px 14px;background:var(--pan);font-size:15px}
+.cols2{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:28px}
+@media(max-width:860px){.cols2{grid-template-columns:1fr}}
+.cbox{border-top:3px solid var(--ink);padding-top:10px;background:var(--bg)}
+.ctl{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.seg{display:flex}.seg button{border-color:var(--line);margin-left:-1.5px;padding:0 11px}
+.seg button[aria-pressed=true],.tg[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tg{border-color:var(--line);padding:0 11px}
+.cinfo{display:flex;flex-wrap:wrap;gap:2px 14px;font-size:14px;margin-top:8px;min-height:22px}.cinfo i{font-style:normal;font-weight:700}
+.fig{position:relative;height:400px;margin-top:6px}.fig canvas,.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.fig canvas{touch-action:pan-y;cursor:crosshair}
+.tip{position:absolute;z-index:3;pointer-events:none;background:var(--bg);border:1.5px solid var(--ink);padding:8px 10px;font-size:13px;line-height:1.5;min-width:140px}
+.cbox.big{position:fixed;inset:0;z-index:60;padding:10px max(2vw,10px);display:flex;flex-direction:column;border:0}.cbox.big .fig{flex:1;height:auto}
+.exp{width:44px;padding:0;display:grid;place-items:center;margin-left:auto}
+.rev{border-top:3px solid var(--ink);padding-top:10px}.rev .fig{height:260px}
+.ai{border-top:3px solid var(--ink);margin-top:28px;padding-top:12px}
+.out{white-space:pre-wrap;min-height:60px;max-width:72ch;margin-top:10px}
+@media(max-width:600px){.fig{height:330px}}
+/* stocks */
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl th{text-align:left;font-size:13px;color:var(--mut);font-weight:500;padding:8px 6px;border-bottom:1.5px solid var(--ink);white-space:nowrap}
+.tbl td{padding:9px 6px;border-bottom:1px solid var(--line)}.tbl .r{text-align:right}
+.tbl tbody tr{cursor:pointer}.tbl tbody tr:hover{background:var(--pan)}
+.tbl .tags{font-size:13px;color:var(--mut)}
+@media(max-width:600px){.tbl .hide{display:none}}
+footer{border-top:3px solid var(--ink)}
+</style></head><body>
+<header>
+ <div class="top"><a class="brand" href="#home"><i></i>噴發漲漲不停</a></div>
+ <div class="tape"><div class="tape-in" id="tape"></div></div>
+</header>
+<div class="demo" id="demo">示範版：股價、漲跌與月營收是模擬數據，每 2 秒跳動；題材、角色與查證說明是 2026-12-08 整理的真實資料。僅供研究參考，不構成投資建議。</div>
+<main>
+<section class="view" id="v-home"><div class="band">
+ <div class="hhead"><div><h1 id="h-title">今日最強題材</h1><p class="note" id="h-date"></p></div>
+  <div class="idx" id="idx"></div></div>
+ <div class="home">
+  <div><div class="rank" id="rank"></div><p class="note">依題材內個股的平均漲跌幅排序，長條以中線為平盤。點題材看上中下游。</p></div>
+  <div class="side"><h2>噴發個股</h2><div id="movers"></div><h2 style="margin-top:24px">跌最多</h2><div id="losers"></div></div>
+ </div></div></section>
+
+<section class="view" id="v-map" hidden><div class="band">
+ <div class="chips" id="chips"></div>
+ <div class="thd"><div><h1 id="t-name"></h1><p style="max-width:70ch;margin:8px 0 0" id="t-desc"></p></div>
+  <div class="tpw"><div class="big num" id="t-pct"></div><div class="mut" id="t-cnt"></div></div></div>
+ <div class="chain" id="chain"></div>
+ <p class="note">每家公司的角色與查證說明整理於 2026-12-08，來源為公開新聞、法說會與月營收報導。點公司看個股頁。</p>
+</div></section>
+
+<section class="view" id="v-stock" hidden><div class="band">
+ <div class="shd"><div><div class="mut num" id="s-code"></div><h1 id="s-name"></h1></div>
+  <div style="display:flex;gap:18px;align-items:end;flex-wrap:wrap"><div><div class="px num" id="s-px"></div><div class="num" style="font-size:20px;font-weight:700" id="s-ch"></div></div>
+  <button class="star" id="s-star" aria-pressed="false">★ 加入自選</button></div></div>
+ <div class="roles" id="s-roles"></div>
+ <div class="ev" id="s-ev"></div>
+ <div class="cols2">
+  <div class="cbox" id="cbox">
+   <div class="ctl"><div class="seg" id="c-mode"><button data-m="k">K 棒</button><button data-m="line">走勢</button></div>
+    <div class="seg" id="c-range"><button data-r="21">1M</button><button data-r="63">3M</button><button data-r="126">6M</button><button data-r="250">1Y</button></div>
+    <button class="tg" data-t="ma5">MA5</button><button class="tg" data-t="ma20">MA20</button><button class="tg" data-t="vol">量</button>
+    <button class="exp" id="c-exp" aria-label="放大圖表"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 2h5v5M7 16H2v-5M16 2l-6 6M2 16l6-6"/></svg></button></div>
+   <div class="cinfo" id="cinfo"></div>
+   <div class="fig" id="cfig"><canvas id="cv"></canvas><div class="tip" id="ctip" hidden></div></div>
+   <p class="note">滑過看每日開高低收；左右拖曳往前翻。</p>
+  </div>
+  <div class="rev"><h2>月營收</h2><p class="note" id="r-sum"></p><div class="fig" id="rfig"><svg id="rsvg" role="img" aria-label="近 24 個月營收長條圖"></svg></div><p class="note">長條為月營收（億元），紅線為年增率。</p></div>
+ </div>
+ <div class="ai"><h2>AI 解讀</h2><p class="note" id="ai-hint">把這檔的題材角色、查證說明和近期走勢交給 Claude 整理重點。</p>
+  <div class="bar"><button id="ai-role">產業定位</button><button id="ai-risk">風險檢查</button></div>
+  <div class="out" id="ai-out"></div></div>
+</div></section>
+
+<section class="view" id="v-stocks" hidden><div class="band">
+ <h1 id="l-title">個股</h1>
+ <div class="bar"><input id="l-q" placeholder="搜尋代號、名稱或角色" aria-label="搜尋"><select id="l-th" aria-label="題材"></select>
+  <select id="l-sort" aria-label="排序"><option value="pct">漲幅</option><option value="amt">成交金額</option><option value="code">代號</option><option value="nth">題材數</option></select></div>
+ <div class="scroll"><table class="tbl"><thead><tr><th></th><th>代號</th><th>名稱</th><th class="hide">所屬題材</th><th class="r">價格</th><th class="r">漲幅</th></tr></thead><tbody id="l-body"></tbody></table></div>
+ <p class="note" id="l-empty" hidden></p>
+</div></section>
+</main>
+<footer><div class="band"><p class="note" id="foot">噴發漲漲不停｜題材資料：15 個題材、125 家公司，2026-12-08 查證。資料來源為公開新聞、法說會與月營收報導，可能有誤或過時。股價與營收為示範數據。僅供研究參考，不構成投資建議。</p></div></footer>
+<nav id="nav" aria-label="主要頁面"><a href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></svg>題材排行</a><a href="#map"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M7 7.5l3.8 8.3M17 7.5l-3.8 8.3M7.5 6h9"/></svg>產業地圖</a><a href="#stocks"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>個股</a><a href="#watch"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg>自選</a></nav>
+<script>const THEMES=[{"id":"ai-server","name":"AI 伺服器組裝","desc":"雲端業者與主權 AI 擴大資本支出，GPU 機櫃從主機板、板卡到整櫃組裝都集中在台廠。","tiers":[{"name":"主機板與板卡","stocks":[{"code":"2376","name":"技嘉","role":"伺服器主機板與 AI 伺服器，品牌與白牌並進","evidence":"Q1 伺服器占產品營收 71.5%，AI 業務維持三位數成長（法說）","checked":"2026-12-08"},{"code":"3515","name":"華擎","role":"子公司 ASRock Rack 做伺服器主機板與 AI 伺服器","evidence":"歐系、泛亞伺服器客戶拉貨；伺服器營收未單獨揭露","checked":"2026-12-08"}]},{"name":"整機與機櫃組裝 ODM","stocks":[{"code":"2317","name":"鴻海","role":"GPU 機櫃組裝量最大，從板卡做到整櫃","evidence":"【未逐檔搜尋】大型權值股，AI 機櫃組裝屬公開共識","checked":"2026-12-08"},{"code":"2382","name":"廣達","role":"AI 伺服器 ODM，雲端大廠主要供應商","evidence":"伺服器占營收逾八成，AI 伺服器約占伺服器業務 75–80%","checked":"2026-12-08"},{"code":"3231","name":"緯創","role":"GPU 基板與 AI 伺服器主機板","evidence":"Q3 營收 1.15 兆、年增 102%，伺服器占比 83%","checked":"2026-12-08"},{"code":"6669","name":"緯穎","role":"雲端資料中心伺服器 ODM，直接供貨超大型雲端","evidence":"本輪未找到 2026 Q3 占比數字；營收隨同業創高","checked":"2026-12-08"},{"code":"2356","name":"英業達","role":"伺服器 ODM，通用與 AI 伺服器兼具","evidence":"公司預估 2026 AI 伺服器占伺服器營收可望破五成；Q3 營收創新高","checked":"2026-12-08"},{"code":"4938","name":"和碩","role":"AI 伺服器組裝後進者，專案進展與營收貢獻待確認","evidence":"2026 AI 伺服器出貨目標十倍成長，伺服器營收占比目標約 10%；ASIC 客戶 4–5 家，預計 2027 大量出貨","checked":"2026-12-08"},{"code":"3706","name":"神達","role":"伺服器 ODM 與自有品牌","evidence":"AI 伺服器統計中 10 月營收年增 73.8%（第三方統計）","checked":"2026-12-08"},{"code":"2357","name":"華碩","role":"品牌 AI 伺服器，承接主權 AI 與企業專案","evidence":"目標全年伺服器營收成長至少 150%（法說）","checked":"2026-12-08"}]}]},{"id":"cowos","name":"CoWoS 先進封裝","desc":"AI 晶片需要把運算晶片和 HBM 封在一起，CoWoS 產能是 AI 晶片出貨的瓶頸，帶動封裝、測試與設備。","tiers":[{"name":"封裝與測試","stocks":[{"code":"2330","name":"台積電","role":"CoWoS 產能主力，先進封裝規格制定者","evidence":"【未逐檔搜尋】CoWoS 產能 2026 年底估約 125K 片／月（法人估）","checked":"2026-12-08"},{"code":"3711","name":"日月光投控","role":"封測龍頭，承接先進封裝與後段測試","evidence":"【未逐檔搜尋】封測龍頭；與京元電、力成 2026 資本支出合計約 3700 億","checked":"2026-12-08"},{"code":"2449","name":"京元電子","role":"AI 晶片測試主要外包廠","evidence":"拿下 GB300、Vera Rubin 測試訂單，資本支出上調至 500 億","checked":"2026-12-08"},{"code":"6239","name":"力成","role":"記憶體封測，布局面板級封裝","evidence":"與博通合作先進封裝，拿下 AMD 面板級封裝訂單","checked":"2026-12-08"}]},{"name":"封裝設備","stocks":[{"code":"3131","name":"弘塑","role":"先進封裝濕製程設備","evidence":"濕製程設備占營收約六成，受惠 CoWoS 擴產與 WMCM","checked":"2026-12-08"},{"code":"6187","name":"萬潤","role":"點膠與檢測設備","evidence":"打入日月光、台積電先進封裝供應鏈（資料偏舊）","checked":"2026-12-08"},{"code":"3583","name":"辛耘","role":"濕製程設備與再生晶圓","evidence":"CoWoS 濕製程設備訂單較同業多","checked":"2026-12-08"},{"code":"6640","name":"均華","role":"晶片挑揀與黏晶設備","evidence":"列為台積電 G2C+ 設備聯盟成員","checked":"2026-12-08"},{"code":"2467","name":"志聖","role":"烘烤與壓膜設備","evidence":"列為台積電 G2C+ 設備聯盟成員","checked":"2026-12-08"},{"code":"7734","name":"印能科技","role":"先進封裝製程中消除氣泡的壓力烤箱設備","evidence":"5 月營收年增 137%，主流設備產能滿載，明年產能擴 2 倍","checked":"2026-12-08"}]},{"name":"測試介面","stocks":[{"code":"6223","name":"旺矽","role":"探針卡與測試設備","evidence":"切入 NVIDIA GPU 與 CSP ASIC 探針卡，法人估全年成長可望四成","checked":"2026-12-08"},{"code":"6510","name":"精測","role":"晶圓測試探針卡與測試板","evidence":"切入 NVIDIA GPU 與 CSP ASIC 測試供應鏈","checked":"2026-12-08"},{"code":"6515","name":"穎崴","role":"AI 晶片測試座與探針","evidence":"測試時間拉長帶動高階測試座與垂直探針卡需求","checked":"2026-12-08"}]}]},{"id":"cooling","name":"AI 散熱","desc":"AI 晶片功耗暴增，氣冷走向水冷，散熱單價一路往上。","tiers":[{"name":"晶片端","stocks":[{"code":"3653","name":"健策","role":"均熱片，貼在晶片上的第一層散熱","evidence":"均熱片之外，水冷板與分歧管列入 NVIDIA 供應商名單（GTC 2026）","checked":"2026-12-08"}]},{"name":"散熱模組與水冷板","stocks":[{"code":"3017","name":"奇鋐","role":"散熱模組與水冷板龍頭","evidence":"Q3 營收 591 億、年增 52%；ASIC 客戶全面導入雙面水冷板","checked":"2026-12-08"},{"code":"3324","name":"雙鴻","role":"水冷板與液冷系統","evidence":"Q3 營收 92 億、年增 55%；客製化 ASIC 水冷產品已量產","checked":"2026-12-08"},{"code":"3483","name":"力致","role":"散熱模組，布局水冷板，液冷規模仍小","evidence":"布局水冷板與 CDU；浸沒式液冷全年約 30 套，規模仍小","checked":"2026-12-08"},{"code":"6230","name":"尼得科超眾","role":"熱管與散熱模組，布局液冷；營運偏弱","evidence":"整合母公司技術布局液冷；2026/3 淨利率為負，營運偏弱","checked":"2026-12-08"}]},{"name":"系統端液冷與風扇","stocks":[{"code":"8996","name":"高力","role":"熱交換器與液冷分配單元","evidence":"板式熱交換器切入美系雲端業者；法人估液冷占營收約五成","checked":"2026-12-08"},{"code":"2421","name":"建準","role":"伺服器風扇","evidence":"全球前三大風扇廠，並做水冷板與 CDU","checked":"2026-12-08"},{"code":"2308","name":"台達電","role":"液冷分配單元與機櫃散熱方案","evidence":"AI 相關營收近五成；液冷 Q3 約 250 億、占 13%（法說）","checked":"2026-12-08"},{"code":"6805","name":"富世達","role":"液冷快接頭，奇鋐集團旗下","evidence":"前三季伺服器營收 80.8 億、年增 184%，占比 65%；快接頭月產能 300 萬顆","checked":"2026-12-08"}]}]},{"id":"power","name":"電源與 BBU","desc":"AI 機櫃用電倍增，伺服器電源瓦數提高，並加裝備援電池 BBU。","tiers":[{"name":"電源供應器","stocks":[{"code":"2308","name":"台達電","role":"伺服器電源龍頭，布局高壓直流供電","evidence":"AI 相關營收近五成；液冷 Q3 約 250 億、占 13%（法說）","checked":"2026-12-08"},{"code":"2301","name":"光寶科","role":"伺服器電源與 BBU","evidence":"110kW 機架電源供 Vera Rubin NVL72，下半年出貨；AI 營收占比目標 30%","checked":"2026-12-08"},{"code":"6412","name":"群電","role":"電源供應器","evidence":"伺服器電源前三季年增約三成，但 Q3 營收年減 18%、毛利率 12%","checked":"2026-12-08"},{"code":"3015","name":"全漢","role":"伺服器電源，AI 電源預計 2027 才貢獻","evidence":"1–8 月營收年減 5%；公司預期 AI 資料中心電源 2027 年才貢獻","checked":"2026-12-08"}]},{"name":"備援電池 BBU","stocks":[{"code":"6121","name":"新普","role":"筆電電池大廠，BBU 營收未揭露","evidence":"1–11 月營收年減 5%，BBU 營收未揭露","checked":"2026-12-08"},{"code":"3211","name":"順達","role":"電池模組與 BBU","evidence":"BBU 為主要成長引擎，2026 營收估年增兩位數","checked":"2026-12-08"},{"code":"6781","name":"AES-KY","role":"BBU 電池模組","evidence":"1–10 月營收年增 26%，2025 年 BBU 占營收約七成","checked":"2026-12-08"}]},{"name":"被動元件","stocks":[{"code":"2327","name":"國巨","role":"電容、電阻、電感，伺服器用量增加","evidence":"AI 伺服器帶動，客戶簽長約鎖產能","checked":"2026-12-08"},{"code":"3026","name":"禾伸堂","role":"MLCC 與電源元件","evidence":"自有 MLCC 傳出現在 AI 伺服器主機板（匿名說法），AI 占比未揭露","checked":"2026-12-08"}]}]},{"id":"chassis","name":"機殼、滑軌與連接器","desc":"AI 機櫃又重又密，帶動機殼、滑軌與高速傳輸線的規格升級。","tiers":[{"name":"滑軌","stocks":[{"code":"2059","name":"川湖","role":"伺服器滑軌龍頭，毛利率高","evidence":"GB、VR、ASIC 機櫃滑軌市占逾 80%（法人），前 7 月營收年增 137%","checked":"2026-12-08"},{"code":"6584","name":"南俊國際","role":"伺服器滑軌","evidence":"雲端伺服器導軌占 Q1 營收 74%，列入 NVIDIA 滑軌供應鏈","checked":"2026-12-08"}]},{"name":"機殼與機櫃","stocks":[{"code":"8210","name":"勤誠","role":"伺服器機殼","evidence":"AI 伺服器機殼，並出貨 In-row CDU、Google 機櫃；法人下修 Q4","checked":"2026-12-08"},{"code":"6117","name":"迎廣","role":"伺服器機殼","evidence":"本輪未找到 2026 公開數據","checked":"2026-12-08"},{"code":"3013","name":"晟銘電","role":"機殼與機櫃","evidence":"VR200 機殼 11 月起出貨","checked":"2026-12-08"},{"code":"3693","name":"營邦","role":"伺服器與儲存機殼","evidence":"東南亞擴產因應 AI 需求；營收數字未找到","checked":"2026-12-08"}]},{"name":"連接器與線材","stocks":[{"code":"3533","name":"嘉澤","role":"CPU 插槽與高速連接器","evidence":"CPU 插槽龍頭，Q3 營收年增 18%","checked":"2026-12-08"},{"code":"3665","name":"貿聯-KY","role":"高速傳輸線材與線束","evidence":"上半年營收年增 34%，收購 Interplex 資料通訊部門","checked":"2026-12-08"},{"code":"3023","name":"信邦","role":"線束與連接器","evidence":"7 月營收年增約 29%；高速互連著墨少，主要是線束與電源整合","checked":"2026-12-08"}]}]},{"id":"pcb","name":"PCB 與 ABF 載板","desc":"AI 伺服器板層數多、面積大，晶片載板也要更大，PCB 與載板量價齊揚。","tiers":[{"name":"ABF 載板","stocks":[{"code":"3037","name":"欣興","role":"ABF 載板龍頭","evidence":"全球 ABF 第二大，Q1 營收約六成來自載板，資本支出上修","checked":"2026-12-08"},{"code":"8046","name":"南電","role":"ABF 載板","evidence":"外資看好 2026–2027 復甦，載板進入漲價循環","checked":"2026-12-08"},{"code":"3189","name":"景碩","role":"ABF 與 BT 載板","evidence":"BT 載板受惠 ABF 排擠效應","checked":"2026-12-08"}]},{"name":"伺服器與高階 PCB","stocks":[{"code":"2368","name":"金像電","role":"伺服器與交換器多層板","evidence":"1–8 月營收年增 71%，月營收破百億","checked":"2026-12-08"},{"code":"3044","name":"健鼎","role":"伺服器、車用 PCB","evidence":"1–8 月營收年增 39%，資本支出破百億","checked":"2026-12-08"},{"code":"4958","name":"臻鼎-KY","role":"全球最大 PCB 廠之一","evidence":"Q3 營收年增 36%，AI 伺服器、光通訊需求強","checked":"2026-12-08"},{"code":"8155","name":"博智","role":"伺服器高層數板","evidence":"Q3 營收年增 39%，利基型高階伺服器板","checked":"2026-12-08"},{"code":"2313","name":"華通","role":"HDI 板，也供應衛星板","evidence":"媒體稱低軌衛星 PCB 市占約七成；AI 板也供貨","checked":"2026-12-08"}]}]},{"id":"ccl","name":"CCL、玻纖布與銅箔","desc":"AI 伺服器板要求低損耗材料，從玻纖布、銅箔到銅箔基板 CCL 全面升級。","tiers":[{"name":"玻纖紗與玻纖布","stocks":[{"code":"1802","name":"台玻","role":"玻纖布，布局低介電玻纖布","evidence":"第三家開發 Low DK 玻纖布的廠商，玻纖營收占比約三成","checked":"2026-12-08"},{"code":"1815","name":"富喬","role":"玻纖紗與玻纖布","evidence":"預估 2027 高階玻纖布占營收逾六成，泰國新廠 2027 下半年投產","checked":"2026-12-08"},{"code":"5475","name":"德宏","role":"玻纖布","evidence":"玻纖布族群同步上漲；本輪未找到營收數據","checked":"2026-12-08"}]},{"name":"銅箔","stocks":[{"code":"8358","name":"金居","role":"高頻高速用低粗度銅箔","evidence":"HVLP 低粗度銅箔，法人看好受惠 AI 伺服器","checked":"2026-12-08"}]},{"name":"銅箔基板 CCL","stocks":[{"code":"2383","name":"台光電","role":"高階 CCL 龍頭，AI 伺服器板材主要供應商","evidence":"2025 全球 CCL 市占 16.2% 第一；9 月營收年增 169%","checked":"2026-12-08"},{"code":"6274","name":"台燿","role":"高速 CCL","evidence":"9 月營收年增 115%，泰國廠供應 M8","checked":"2026-12-08"},{"code":"6213","name":"聯茂","role":"CCL","evidence":"9 月營收年增 111%；M9 通過美系 GPU 認證，2027 小量出貨","checked":"2026-12-08"},{"code":"1303","name":"南亞","role":"CCL、玻纖布、銅箔垂直整合","evidence":"M10 CCL 已送樣 NVIDIA","checked":"2026-12-08"}]}]},{"id":"cpo","name":"矽光子與 CPO","desc":"資料傳輸從銅線走向光，共同封裝光學 CPO 把光元件直接封進交換器晶片旁。","tiers":[{"name":"晶圓代工與平台","stocks":[{"code":"2330","name":"台積電","role":"矽光子整合平台與封裝","evidence":"【未逐檔搜尋】CoWoS 產能 2026 年底估約 125K 片／月（法人估）","checked":"2026-12-08"}]},{"name":"雷射與磊晶","stocks":[{"code":"3081","name":"聯亞","role":"光通訊雷射磊晶","evidence":"前 9 月營收年增 136%，資料中心產品占 75–80%","checked":"2026-12-08"},{"code":"2455","name":"全新","role":"光通訊磊晶","evidence":"前 9 月營收年增 35%","checked":"2026-12-08"},{"code":"4979","name":"華星光","role":"雷射元件與光收發模組","evidence":"聯亞 CW Laser 後段合作，CW Laser 出貨今年成長四倍","checked":"2026-12-08"}]},{"name":"光元件與封裝","stocks":[{"code":"3711","name":"日月光投控","role":"先進封裝與光學引擎封裝、組裝","evidence":"【未逐檔搜尋】封測龍頭；與京元電、力成 2026 資本支出合計約 3700 億","checked":"2026-12-08"},{"code":"3363","name":"上詮","role":"光纖陣列與光連接元件，CPO 認證中","evidence":"LPO 2026 開始貢獻，1.6T CPO 認證中；2026 Q1 仍虧損","checked":"2026-12-08"},{"code":"3163","name":"波若威","role":"光通訊被動元件","evidence":"光纖跳線與套件為最大營收來源；1 月營收年增 48%","checked":"2026-12-08"},{"code":"3450","name":"聯鈞","role":"光通訊元件封裝，AI 光學產品占比近半","evidence":"Q3 營收年增 102%，AI 光學產品占上半年營收 45.5%","checked":"2026-12-08"},{"code":"4908","name":"前鼎","role":"光收發模組","evidence":"1–7 月營收年增 28%，光收發模組占 94%","checked":"2026-12-08"},{"code":"6442","name":"光聖","role":"光纖連接元件","evidence":"1–8 月營收年增 43%，毛利率 59.5%","checked":"2026-12-08"}]},{"name":"交換器與測試","stocks":[{"code":"2345","name":"智邦","role":"資料中心交換器，導入 CPO 機種","evidence":"前三季營收 2864 億、年增 62%；1.6T 已出貨，CPO 交換器布局","checked":"2026-12-08"},{"code":"6223","name":"旺矽","role":"光電測試設備","evidence":"切入 NVIDIA GPU 與 CSP ASIC 探針卡，法人估全年成長可望四成","checked":"2026-12-08"}]}]},{"id":"switch","name":"網通交換器","desc":"資料中心網路從 400G 升到 800G、1.6T，交換器與高速介面晶片受惠。","tiers":[{"name":"網通晶片與高速介面","stocks":[{"code":"2379","name":"瑞昱","role":"乙太網路晶片，以企業與消費型交換器為主","evidence":"轉入資料中心產品線；傳 SSD 控制器導入 NVIDIA 平台（市場傳聞）","checked":"2026-12-08"},{"code":"4966","name":"譜瑞-KY","role":"伺服器與資料中心用的高速訊號中繼晶片","evidence":"鎖定 PC 與資料中心高速介面；外資評等中立","checked":"2026-12-08"}]},{"name":"資料中心交換器","stocks":[{"code":"2345","name":"智邦","role":"資料中心交換器白牌龍頭","evidence":"前三季營收 2864 億、年增 62%；1.6T 已出貨，CPO 交換器布局","checked":"2026-12-08"},{"code":"3380","name":"明泰","role":"交換器，1.6T 下半年起貢獻","evidence":"2025 全年虧損；1.6T 交換器下半年貢獻，800G 送樣中","checked":"2026-12-08"}]},{"name":"寬頻終端（關聯較低）","stocks":[{"code":"5388","name":"中磊","role":"寬頻終端設備，受惠程度低於資料中心","evidence":"網通設備，2026 營收回升，資料中心屬外溢受惠","checked":"2026-12-08"},{"code":"3596","name":"智易","role":"寬頻終端設備，受惠程度低於資料中心","evidence":"網通設備，2026 營收小幅成長","checked":"2026-12-08"}]}]},{"id":"memory","name":"記憶體","desc":"AI 伺服器用掉大量 HBM 與高容量 DRAM 產能，排擠一般 DRAM 與 NAND 供給。台廠多數不做 HBM，受惠來自缺貨漲價與利基型產品。","tiers":[{"name":"記憶體製造","stocks":[{"code":"2408","name":"南亞科","role":"DRAM","evidence":"Q3 營收約 1336 億、年增約 612%","checked":"2026-12-08"},{"code":"2344","name":"華邦電","role":"利基型 DRAM 與 NOR Flash","evidence":"Q3 營收 823 億、年增 278%，毛利率 70.6%","checked":"2026-12-08"},{"code":"2337","name":"旺宏","role":"NOR 與 NAND Flash，漲價受惠","evidence":"Q3 營收 242 億、年增約 195%，NOR 與 NAND 各約一半，毛利率 70.5%","checked":"2026-12-08"}]},{"name":"記憶體 IC 與客製","stocks":[{"code":"6531","name":"愛普","role":"客製記憶體與堆疊技術","evidence":"1–10 月營收年增 112%","checked":"2026-12-08"},{"code":"3006","name":"晶豪科","role":"利基型記憶體 IC","evidence":"9 月營收年增逾 470%","checked":"2026-12-08"},{"code":"8299","name":"群聯","role":"NAND 控制晶片與企業級 SSD","evidence":"法人估 2026 營收約 2895 億、年增約 3 倍","checked":"2026-12-08"}]},{"name":"模組廠","stocks":[{"code":"3260","name":"威剛","role":"記憶體模組","evidence":"1–10 月營收年增 223%，前三季 EPS 逾百元","checked":"2026-12-08"},{"code":"4967","name":"十銓","role":"記憶體模組","evidence":"本輪未找到 2026 數據（2025 年營收破 200 億）","checked":"2026-12-08"},{"code":"2451","name":"創見","role":"記憶體模組與儲存","evidence":"本輪未找到 2026 數據","checked":"2026-12-08"}]}]},{"id":"asic","name":"ASIC 與 IC 設計","desc":"雲端大廠自研 AI 晶片，需要設計服務與矽智財，台灣設計服務廠接案。","tiers":[{"name":"設計服務","stocks":[{"code":"3661","name":"世芯-KY","role":"雲端 AI ASIC 設計服務","evidence":"2026 營收集中下半年，Q1 年減 60%；法人估 2027 年增 66%","checked":"2026-12-08"},{"code":"3443","name":"創意","role":"台積電體系設計服務","evidence":"Q1 營收年增 63%，Google Axion、微軟 Maia 專案","checked":"2026-12-08"},{"code":"3035","name":"智原","role":"ASIC 設計服務","evidence":"本輪未找到 2026 營收數據","checked":"2026-12-08"},{"code":"2454","name":"聯發科","role":"手機晶片龍頭，切入雲端 ASIC","evidence":"首顆 AI 加速器 2026/9 出貨，ASIC 今年估破 10 億美元","checked":"2026-12-08"}]},{"name":"矽智財 IP","stocks":[{"code":"6643","name":"M31","role":"矽智財","evidence":"上半年營收年減 7.5%，法人估 AI 占比約兩成；信驊入股私募","checked":"2026-12-08"},{"code":"3529","name":"力旺","role":"記憶體與安全 IP","evidence":"Q1 營收年增 20% 創新高","checked":"2026-12-08"},{"code":"6533","name":"晶心科","role":"RISC-V 處理器 IP，成長看 2027","evidence":"法人估 2026 EPS 僅 0.58 元，成長看 2027","checked":"2026-12-08"}]},{"name":"伺服器周邊晶片","stocks":[{"code":"5274","name":"信驊","role":"伺服器遠端管理 BMC 晶片龍頭","evidence":"Q2 獲利創新高（BMC 龍頭）","checked":"2026-12-08"}]}]},{"id":"robot","name":"機器人","desc":"工業自動化與人形機器人帶動精密傳動、馬達與視覺需求。","tiers":[{"name":"精密傳動","stocks":[{"code":"2049","name":"上銀","role":"線性滑軌與滾珠螺桿龍頭，已接人形機器人訂單","evidence":"前 7 月營收年增 20%，Q3 EPS 3.48；美系人形機器人滑軌訂單 2027 初出貨","checked":"2026-12-08"},{"code":"1597","name":"直得","role":"線性滑軌","evidence":"前 5 月營收年增 44%","checked":"2026-12-08"},{"code":"4583","name":"台灣精銳","role":"精密減速機，人形機器人仍在評估","evidence":"行星減速機占 78%，上半年獲利年增 28%；人形機器人客戶尚未確認","checked":"2026-12-08"}]},{"name":"馬達、驅動與氣動","stocks":[{"code":"4576","name":"大銀微系統","role":"直驅馬達與運動控制","evidence":"上銀關係企業，伺服馬達與驅動器；營收數字未找到","checked":"2026-12-08"},{"code":"2308","name":"台達電","role":"伺服馬達與驅動器","evidence":"AI 相關營收近五成；液冷 Q3 約 250 億、占 13%（法說）","checked":"2026-12-08"},{"code":"1504","name":"東元","role":"馬達","evidence":"本輪未找到 2026 數據","checked":"2026-12-08"},{"code":"1590","name":"亞德客-KY","role":"氣動元件，工業自動化需求","evidence":"前 11 月營收年增 32%，全年估成長逾兩成（工業自動化）","checked":"2026-12-08"}]},{"name":"系統整合與視覺","stocks":[{"code":"2317","name":"鴻海","role":"工廠自動化與機器人平台","evidence":"【未逐檔搜尋】大型權值股，AI 機櫃組裝屬公開共識","checked":"2026-12-08"},{"code":"2359","name":"所羅門","role":"AI 視覺與機器人整合","evidence":"轉型 AI 模組與系統方案，AI 視覺結合機器人","checked":"2026-12-08"},{"code":"8374","name":"羅昇","role":"自動化系統整合","evidence":"前三季營收年增約三成，自動化占比升至 41%，推出機器人關節模組","checked":"2026-12-08"}]}]},{"id":"grid","name":"重電與電網","desc":"強韌電網計畫、資料中心用電與美國電網汰換，帶動變壓器、開關與電纜。","tiers":[{"name":"變壓器","stocks":[{"code":"1519","name":"華城","role":"電力變壓器，外銷美國","evidence":"AI 資料中心在手訂單約 220 億，能見度到 2028","checked":"2026-12-08"},{"code":"1503","name":"士電","role":"變壓器與配電設備","evidence":"在手訂單逾 600 億，北美訂單七到八成來自 AI 資料中心","checked":"2026-12-08"}]},{"name":"開關與配電","stocks":[{"code":"1513","name":"中興電","role":"氣體絕緣開關","evidence":"在手訂單約 431 億，10 月營收年增 18%","checked":"2026-12-08"},{"code":"1514","name":"亞力","role":"配電盤與開關","evidence":"在手訂單逾 130 億，獲 NVIDIA 子公司訂單","checked":"2026-12-08"}]},{"name":"電線電纜與馬達","stocks":[{"code":"1609","name":"大亞","role":"電線電纜","evidence":"電力電纜占營收七成，在手訂單約 150 億","checked":"2026-12-08"},{"code":"1605","name":"華新","role":"電線電纜","evidence":"台電電纜標案；海纜 2028 交貨","checked":"2026-12-08"},{"code":"1504","name":"東元","role":"馬達與電控","evidence":"本輪未找到 2026 數據","checked":"2026-12-08"}]}]},{"id":"satellite","name":"低軌衛星","desc":"低軌衛星星系密集發射，衛星本體與地面接收設備都需要射頻與高頻板。","tiers":[{"name":"射頻晶片與元件","stocks":[{"code":"3105","name":"穩懋","role":"砷化鎵晶圓代工，射頻元件","evidence":"低軌衛星、航太、點對點占基礎建設部門約四成（法說）","checked":"2026-12-08"},{"code":"6271","name":"同欣電","role":"射頻模組封裝","evidence":"低軌衛星射頻模組封裝已出貨美系客戶","checked":"2026-12-08"},{"code":"3491","name":"昇達科","role":"微波與毫米波元件","evidence":"高頻射頻元件，獲利成長，股價破千","checked":"2026-12-08"}]},{"name":"衛星與地面設備","stocks":[{"code":"6285","name":"啟碁","role":"衛星地面接收設備","evidence":"市場關注 SpaceX 供應鏈；法人估 2026 營收挑戰 1200 億","checked":"2026-12-08"},{"code":"2314","name":"台揚","role":"微波通訊設備，衛星題材但營收衰退","evidence":"1–10 月營收年減約 20%，10 月年減 88%（彙整網站）；衛星仍是公司展望","checked":"2026-12-08"}]},{"name":"高頻 PCB","stocks":[{"code":"2313","name":"華通","role":"衛星用 PCB","evidence":"媒體稱低軌衛星 PCB 市占約七成；AI 板也供貨","checked":"2026-12-08"},{"code":"2367","name":"燿華","role":"衛星用 PCB，占營收近三成","evidence":"低軌衛星占 Q1 營收近三成，泰國廠量產；1–10 月營收年增 2.4%","checked":"2026-12-08"}]}]},{"id":"fab","name":"半導體設備與廠務","desc":"台積電與海外新廠持續擴產，無塵室、廠務工程與設備材料接單。","tiers":[{"name":"廠務與無塵室","stocks":[{"code":"2404","name":"漢唐","role":"無塵室與廠務工程","evidence":"在手訂單 1939 億（5 月底）","checked":"2026-12-08"},{"code":"6139","name":"亞翔","role":"無塵室與機電工程","evidence":"在手訂單約 4400 億","checked":"2026-12-08"},{"code":"6196","name":"帆宣","role":"廠務工程與設備代理","evidence":"在手訂單 1351 億，能見度到 2028","checked":"2026-12-08"},{"code":"5536","name":"聖暉","role":"無塵室工程","evidence":"5 月營收年增 28%","checked":"2026-12-08"}]},{"name":"設備與零組件","stocks":[{"code":"3413","name":"京鼎","role":"半導體設備代工","evidence":"上半年營收 118.6 億，全年目標成長 24% 以上","checked":"2026-12-08"},{"code":"3680","name":"家登","role":"光罩盒與晶圓載具","evidence":"上半年營收年增 22%","checked":"2026-12-08"},{"code":"2467","name":"志聖","role":"製程設備","evidence":"列為台積電 G2C+ 設備聯盟成員","checked":"2026-12-08"}]},{"name":"材料","stocks":[{"code":"6488","name":"環球晶","role":"矽晶圓","evidence":"前三季營收年減 4.4%（義大利廠火災影響）","checked":"2026-12-08"},{"code":"3532","name":"台勝科","role":"矽晶圓","evidence":"前三季營收年增 20%，12 吋與 8 吋產能售罄","checked":"2026-12-08"},{"code":"1560","name":"中砂","role":"鑽石碟與再生晶圓","evidence":"本輪未找到 2026 數據","checked":"2026-12-08"}]}]}];</script>
+<i id="probe" hidden></i>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const smP=window.claude&&window.claude.use?window.claude.use('sample').catch(()=>null):Promise.resolve(null);
+/* ---- data ---- */
+const ST={};
+THEMES.forEach(t=>t.tiers.forEach((tr,ti)=>tr.stocks.forEach(s=>{const o=ST[s.code]=ST[s.code]||{code:s.code,name:s.name,ev:s.evidence,ck:s.checked,in:[]};o.in.push({t:t.id,tn:t.name,tier:tr.name,role:s.role})})));
+const CODES=Object.keys(ST).sort();
+const PX={2330:1080,2454:1420,2303:46.5,3443:1520,3661:3050,3711:168,2317:218,2382:296,3231:126,2356:46.8,6669:2680,3017:955,3324:725,2308:665,2383:915,6274:305,3037:168,8046:228,1802:31.2,1815:56.3,5475:44.6,1303:41.8,2327:612,2345:905,1519:628,1513:162,1503:94.5,1504:48.2,2059:3500,6584:420,5274:4800,3653:1350,6515:1900,7734:1500,6223:780,6510:620,2449:142,8299:1350,3260:260,2408:118,2344:62,2337:42,2357:640,2376:310,4938:98,6805:880,2368:620,3044:330,4958:150,3081:520,3105:230,2049:300,4576:210,4583:760,3529:1500,6643:430,3413:310,6488:420,2404:1100,6139:680,6196:430};
+function rng(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const gs=r=>{let u=0;while(!u)u=r();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*r())};
+const N=400,DATES=[],d0=new Date();d0.setHours(12,0,0,0);
+while(DATES.length<N){const w=d0.getDay();if(w&&w<6)DATES.unshift(new Date(d0));d0.setDate(d0.getDate()-1)}
+const pad2=n=>String(n).padStart(2,'0');
+const DS=DATES.map(d=>`${d.getFullYear()}-${pad2(d.getMonth()+1)}-${pad2(d.getDate())}`);
+function gen(seed,last,vol,sig){const r=rng(seed);const lc=[0];for(let i=1;i<N;i++)lc.push(lc[i-1]+gs(r)*sig+sig*.05);const k=Math.log(last)-lc[N-1];const out=[];let p=Math.exp(lc[0]+k);
+ for(let i=0;i<N;i++){const c=Math.exp(lc[i]+k),o=p*(1+gs(r)*sig*.3),h=Math.max(o,c)*(1+Math.abs(gs(r))*sig*.4),l=Math.min(o,c)*(1-Math.abs(gs(r))*sig*.4);out.push({o,h,l,c,v:Math.round(vol*(.55+r()*.7)*(1+Math.abs(c/p-1)*18))});p=c}return out}
+CODES.forEach(k=>{const r=rng(+k*7+3),p=PX[k]||Math.round(Math.exp(Math.log(25)+r()*Math.log(40))*10)/10;const s=ST[k];s.bv=Math.round(2e6/p*(.5+r()*2));s.d=gen(+k,p,s.bv,.018+r()*.01)});
+const IDX={TAIEX:{name:'加權指數',d:gen(901,27450,5200,.009)},TPEX:{name:'櫃買指數',d:gen(933,286,1500,.01)},SOX:{name:'費城半導體',d:gen(955,7450,0,.012)}};
+let REAL=null;
+const S=k=>ST[k]||IDX[k];
+const Q=k=>{const d=S(k).d;if(!d||d.length<2)return{p:NaN,ch:0,pct:NaN,amt:0};const a=d[d.length-1],b=d[d.length-2];return{p:a.c,ch:a.c-b.c,pct:(a.c/b.c-1)*100,amt:a.c*a.v*1000}};
+const dg=(k,p)=>IDX[k]?2:p>=1000?0:p>=100?1:2;
+const fmtP=(k,p)=>p.toLocaleString('en-US',{minimumFractionDigits:dg(k,p),maximumFractionDigits:dg(k,p)});
+const sgn=x=>(x>0?'+':'')+x.toFixed(2);
+const cls=x=>x>0?'up':x<0?'dn':'';
+function txt(k,f){const q=Q(k);if(!isFinite(q.p))return'—';return f==='p'?fmtP(k,q.p):f==='ch'?(q.ch>0?'+':'')+fmtP(k,q.ch):f==='pct'?sgn(q.pct)+'%':''}
+const qs=(k,f)=>`<span class="num ${cls(Q(k).ch)}" data-q="${k}" data-f="${f}">${txt(k,f)}</span>`;
+const tq=t=>{const ks=[...new Set(t.tiers.flatMap(x=>x.stocks.map(s=>s.code)))],ps=ks.map(k=>Q(k).pct).filter(isFinite);return{ks,pct:ps.length?ps.reduce((a,b)=>a+b,0)/ps.length:0,up:ps.filter(x=>x>0).length,dn:ps.filter(x=>x<0).length}};
+const tpS=(id)=>{const v=tq(THEMES.find(t=>t.id===id)).pct;return`<span class="num ${cls(v)}" data-tp="${id}">${sgn(v)}%</span>`};
+let watch=[];try{watch=JSON.parse(localStorage.getItem('penfa-watch')||localStorage.getItem('tw-watch')||'[]').filter(k=>ST[k])}catch(e){}
+const saveW=()=>{try{localStorage.setItem('penfa-watch',JSON.stringify(watch))}catch(e){}};
+const probe=$('#probe');const col=n=>{probe.style.color=`var(${n})`;return getComputedStyle(probe).color};
+const alpha=(c,a)=>{const m=c.match(/[\d.]+/g);return`rgba(${m[0]},${m[1]},${m[2]},${a})`};
+const today=new Date();
+const pq=k=>{const v=Q(k).pct;return isFinite(v)?v:-1e9};
+
+/* tape */
+function renderTape(){$('#tape').innerHTML=(s=>s+s)([...Object.keys(IDX),...CODES.filter(k=>PX[k]&&ST[k].d).slice(0,22)].map(k=>`<span><b>${esc(S(k).name)}</b> ${qs(k,'p')} ${qs(k,'pct')}</span>`).join(''))}
+
+/* home */
+function renderHome(){
+ $('#h-date').textContent=(REAL?`${REAL.date.replace(/-/g,'/')} 收盤`:`${today.getFullYear()}/${today.getMonth()+1}/${today.getDate()}`)+`　15 個題材、${CODES.length} 家公司`;
+ $('#idx').innerHTML=Object.keys(IDX).map(k=>`<div><b>${IDX[k].name}</b><div class="v">${qs(k,'p')}</div><div style="font-size:14px">${qs(k,'ch')} ${qs(k,'pct')}</div></div>`).join('');
+ const rows=THEMES.map(t=>({t,...tq(t)})).sort((a,b)=>b.pct-a.pct),mx=Math.max(1,...rows.map(r=>Math.abs(r.pct)));
+ $('#rank').innerHTML=rows.map((r,i)=>{const w=Math.abs(r.pct)/mx*50,top=r.ks.slice().sort((a,b)=>pq(b)-pq(a)).slice(0,3);
+  return`<a class="rrow" href="#theme-${r.t.id}"><span class="n">${i+1}</span><span class="t">${esc(r.t.name)}<small>${r.ks.length} 檔・${r.up} 漲 ${r.dn} 跌</small></span>
+  <span class="track"><i style="${r.pct>=0?'left:50%':'right:50%'};width:${w}%;background:var(${r.pct>=0?'--up':'--dn'})"></i></span><span class="p">${tpS(r.t.id)}</span>
+  <span class="tops">${top.map(k=>`<span>${esc(ST[k].name)} ${qs(k,'pct')}</span>`).join('')}</span></a>`}).join('');
+ const srt=CODES.filter(k=>isFinite(Q(k).pct)).sort((a,b)=>pq(b)-pq(a));
+ const mv=k=>`<a class="mv" href="#stock-${k}"><span><b>${esc(ST[k].name)}</b> <span class="mut num">${k}</span></span><span>${qs(k,'p')}　${qs(k,'pct')}</span><small>${esc(ST[k].in.map(x=>x.tn).join('、'))}</small></a>`;
+ $('#movers').innerHTML=srt.slice(0,8).map(mv).join('');$('#losers').innerHTML=srt.slice(-4).reverse().map(mv).join('')}
+
+/* map */
+let topic=THEMES[0].id;
+function renderMap(){
+ $('#chips').innerHTML=THEMES.map(t=>`<a href="#theme-${t.id}" ${t.id===topic?'aria-current="page"':''}>${esc(t.name)} ${tpS(t.id)}</a>`).join('');
+ const t=THEMES.find(x=>x.id===topic),q=tq(t);
+ $('#t-name').textContent=t.name;$('#t-desc').textContent=t.desc;$('#t-pct').innerHTML=tpS(t.id);$('#t-cnt').textContent=`${q.ks.length} 檔・${q.up} 漲 ${q.dn} 跌・平均漲跌幅`;
+ $('#chain').style.setProperty('--n',Math.min(4,t.tiers.length));
+ $('#chain').innerHTML=t.tiers.map(tr=>`<div class="tier"><h3><span>${esc(tr.name)}</span></h3>${tr.stocks.map(s=>`<a class="srow" href="#stock-${s.code}"><span class="a"><span><b>${esc(s.name)}</b> <span class="mut num">${s.code}</span></span><span>${qs(s.code,'p')} ${qs(s.code,'pct')}</span></span><span class="r">${esc(s.role)}</span></a>`).join('')}</div>`).join('');
+ const a=$('#chips a[aria-current]');if(a)a.scrollIntoView({block:'nearest',inline:'nearest'})}
+
+/* list */
+$('#l-th').innerHTML='<option value="">全部題材</option>'+THEMES.map(t=>`<option value="${t.id}">${esc(t.name)}</option>`).join('');
+let listWatch=false;
+function renderList(){
+ const q=$('#l-q').value.trim().toLowerCase(),th=$('#l-th').value,so=$('#l-sort').value;
+ $('#l-title').textContent=listWatch?'自選股':'個股';
+ let ks=CODES.filter(k=>{const s=ST[k];return(!q||k.includes(q)||s.name.toLowerCase().includes(q)||s.in.some(x=>x.role.toLowerCase().includes(q)))&&(!th||s.in.some(x=>x.t===th))&&(!listWatch||watch.includes(k))});
+ ks.sort(so==='code'?(a,b)=>a.localeCompare(b):so==='amt'?(a,b)=>Q(b).amt-Q(a).amt:so==='nth'?(a,b)=>ST[b].in.length-ST[a].in.length:(a,b)=>pq(b)-pq(a));
+ $('#l-body').innerHTML=ks.map(k=>`<tr data-k="${k}"><td><button class="star" data-w="${k}" aria-pressed="${watch.includes(k)}" aria-label="自選 ${esc(ST[k].name)}" style="min-height:36px;min-width:36px;padding:0;border:0">★</button></td><td class="num">${k}</td><td><b>${esc(ST[k].name)}</b></td><td class="tags hide">${esc(ST[k].in.map(x=>x.tn).join('、'))}</td><td class="r">${qs(k,'p')}</td><td class="r">${qs(k,'pct')}</td></tr>`).join('');
+ const e=$('#l-empty');e.hidden=ks.length>0;e.textContent=listWatch?'還沒有自選股。到個股頁按「★ 加入自選」，或在「個股」清單點星號。':'沒有符合的公司。'}
+['#l-q','#l-th','#l-sort'].forEach(s=>$(s).addEventListener('input',renderList));
+$('#l-body').addEventListener('click',e=>{const w=e.target.closest('[data-w]');if(w){toggleW(w.dataset.w);renderList();return}const t=e.target.closest('[data-k]');if(t)location.hash='stock-'+t.dataset.k});
+function toggleW(k){watch=watch.includes(k)?watch.filter(x=>x!==k):[...watch,k];saveW()}
+
+/* stock */
+let cur=null;
+const st={mode:'k',range:63,ma5:true,ma20:true,vol:true,big:false,off:0,hover:null,px:0,py:0};
+try{const o=JSON.parse(localStorage.getItem('penfa-chart')||'{}');['mode','range','ma5','ma20','vol'].forEach(k=>{if(k in o)st[k]=o[k]})}catch(e){}
+const saveC=()=>{try{const{mode,range,ma5,ma20,vol}=st;localStorage.setItem('penfa-chart',JSON.stringify({mode,range,ma5,ma20,vol}))}catch(e){}};
+function renderStock(k){cur=k;const s=ST[k];
+ $('#s-code').textContent=k;$('#s-name').textContent=s.name;$('#s-px').innerHTML=qs(k,'p');$('#s-ch').innerHTML=qs(k,'ch')+'　'+qs(k,'pct');
+ const b=$('#s-star');b.setAttribute('aria-pressed',watch.includes(k));b.textContent=watch.includes(k)?'★ 已在自選':'★ 加入自選';
+ $('#s-roles').innerHTML=s.in.map(x=>`<a class="role" href="#theme-${x.t}"><span class="tl">${esc(x.tn)}・${esc(x.tier)}</span><br><b>${esc(x.role)}</b> <span style="float:right">${tpS(x.t)}</span></a>`).join('');
+ $('#s-ev').innerHTML=`<b>查證（${esc(s.ck)}）</b>　${esc(s.ev)}`;
+ $('#ai-out').textContent='';st.off=0;syncCtl();
+ if(REAL&&!s.full){$('#cinfo').textContent='載入歷史資料中…';$('#r-sum').textContent='';$('#rsvg').innerHTML='';G=null;$('#cv').getContext('2d').clearRect(0,0,9999,9999);
+  fetch(`data/stock/${k}.json`,{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject(new Error(r.status))).then(j=>{s.ds=j.ds;s.d=j.d.map(([o,h,l,c,v])=>({o,h,l,c,v}));s.rev=(j.rev||[]).map(([m,v])=>({m,v}));s.full=true;if(cur===k){draw();drawRev()}})
+  .catch(()=>{if(cur===k)$('#cinfo').textContent='這檔的歷史資料還沒產生，下次每日更新後就會出現。'});return}
+ draw();drawRev()}
+$('#s-star').onclick=()=>{toggleW(cur);renderStock(cur)};
+function syncCtl(){$$('#c-mode button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===st.mode));$$('#c-range button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.r===st.range));$$('.tg').forEach(b=>b.setAttribute('aria-pressed',!!st[b.dataset.t]))}
+$('#c-mode').onclick=e=>{const b=e.target.closest('[data-m]');if(b){st.mode=b.dataset.m;syncCtl();saveC();draw()}};
+$('#c-range').onclick=e=>{const b=e.target.closest('[data-r]');if(b){st.range=+b.dataset.r;st.off=0;syncCtl();saveC();draw()}};
+$$('.tg').forEach(b=>b.onclick=()=>{st[b.dataset.t]=!st[b.dataset.t];syncCtl();saveC();draw()});
+const setBig=v=>{st.big=v;$('#cbox').classList.toggle('big',v);$('#c-exp').setAttribute('aria-label',v?'縮小圖表':'放大圖表');document.body.style.overflow=v?'hidden':'';draw()};
+$('#c-exp').onclick=()=>setBig(!st.big);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&st.big)setBig(false)});
+const sma=(A,n)=>{const L=A.length,r=Array(L).fill(null);let s=0;for(let i=0;i<L;i++){s+=A[i].c;if(i>=n)s-=A[i-n].c;if(i>=n-1)r[i]=s/n}return r};
+let G=null,drag=null;
+function draw(){
+ const fig=$('#cfig'),cv=$('#cv'),W=fig.clientWidth,H=fig.clientHeight;if(!W||!cur||$('#v-stock').hidden)return;
+ const dpr=devicePixelRatio||1;cv.width=W*dpr;cv.height=H*dpr;const g=cv.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H);
+ const C={ink:col('--ink'),mut:col('--mut'),line:col('--line'),up:col('--up'),dn:col('--dn'),bg:col('--bg')};
+ const k=cur,A=ST[k].d,NN=A.length,DD=ST[k].ds||DS;if(NN<2)return;const cnt=Math.max(2,Math.min(NN-1,st.range*(st.big?2:1)));st.off=Math.max(0,Math.min(st.off,NN-cnt));const end=NN-st.off,start=end-cnt;
+ const m5=sma(A,5),m20=sma(A,20),nar=W<520,pr=nar?50:64,pl=4,top=8,xh=20,vh=st.vol?Math.round(H*.2):0,ph=H-top-xh-vh-(vh?6:0);
+ let lo=Infinity,hi=-Infinity;const ex=v=>{if(v!=null){lo=Math.min(lo,v);hi=Math.max(hi,v)}};
+ for(let i=start;i<end;i++){const a=A[i];if(st.mode==='k'){ex(a.h);ex(a.l)}else ex(a.c);if(st.ma5)ex(m5[i]);if(st.ma20)ex(m20[i])}
+ const pd=(hi-lo)*.06||1;lo-=pd;hi+=pd;
+ const cw=W-pl-pr,bw=cw/cnt,X=i=>pl+bw*(i-start+.5),Y=v=>top+(hi-v)/(hi-lo)*ph;
+ G={start,end,cnt,bw,pl,W,H,m5,m20,n:NN};
+ g.font='11px Archivo, sans-serif';g.textBaseline='middle';g.lineWidth=1;
+ for(let j=0;j<=4;j++){const v=lo+(hi-lo)*j/4,y=Math.round(Y(v))+.5;g.strokeStyle=C.line;g.beginPath();g.moveTo(pl,y);g.lineTo(W-pr,y);g.stroke();g.fillStyle=C.mut;g.textAlign='left';g.fillText(fmtP(k,v),W-pr+5,y)}
+ const poly=(f,c,w)=>{g.beginPath();let first=true;for(let i=start;i<end;i++){const v=f(i);if(v==null){first=true;continue}first?g.moveTo(X(i),Y(v)):g.lineTo(X(i),Y(v));first=false}g.strokeStyle=c;g.lineWidth=w;g.stroke()};
+ if(st.mode==='k'){const w=Math.max(1,Math.min(16,bw*.68));for(let i=start;i<end;i++){const a=A[i],c=a.c>=a.o?C.up:C.dn,x=Math.round(X(i))+.5;g.strokeStyle=c;g.lineWidth=1;g.beginPath();g.moveTo(x,Y(a.h));g.lineTo(x,Y(a.l));g.stroke();const y1=Y(Math.max(a.o,a.c)),y2=Y(Math.min(a.o,a.c));g.fillStyle=c;g.fillRect(x-w/2,y1,w,Math.max(1,y2-y1))}}
+ else poly(i=>A[i].c,A[end-1].c>=A[start].c?C.up:C.dn,2);
+ if(st.ma5)poly(i=>m5[i],'#e08a00',1.4);if(st.ma20)poly(i=>m20[i],'#2b5cd6',1.4);
+ const hv=st.hover;
+ if(vh){const vt=top+ph+6;let mv=1;for(let i=start;i<end;i++)mv=Math.max(mv,A[i].v);const w=Math.max(1,Math.min(16,bw*.68));
+  g.strokeStyle=C.line;g.beginPath();g.moveTo(pl,vt+.5);g.lineTo(W-pr,vt+.5);g.stroke();
+  for(let i=start;i<end;i++){const a=A[i],h=a.v/mv*(vh-16);g.fillStyle=alpha(a.c>=a.o?C.up:C.dn,i===hv?.95:.5);g.fillRect(X(i)-w/2,vt+vh-h,w,h)}
+  const vi=hv??end-1;g.fillStyle=C.ink;g.textAlign='left';g.font='bold 12px "Noto Sans TC",sans-serif';g.fillText(`成交量 ${A[vi].v.toLocaleString()} 張`,pl+4,vt+10)}
+ g.fillStyle=C.mut;g.font='11px Archivo, sans-serif';g.textAlign='center';const step=Math.ceil(cnt/(nar?4:7));
+ for(let i=start;i<end;i+=step)g.fillText(cnt>200?DD[i].slice(2,7).replace('-','/'):DD[i].slice(5).replace('-','/'),Math.max(18,Math.min(W-pr-18,X(i))),H-xh/2);
+ if(hv!=null){const x=Math.round(X(hv))+.5,a=A[hv],y=Math.round(Y(a.c))+.5;g.strokeStyle=alpha(C.ink,.5);g.setLineDash([3,3]);g.beginPath();g.moveTo(x,top);g.lineTo(x,H-xh);g.moveTo(pl,y);g.lineTo(W-pr,y);g.stroke();g.setLineDash([]);
+  g.fillStyle=C.ink;g.fillRect(W-pr,y-9,pr,18);g.fillStyle=C.bg;g.textAlign='left';g.fillText(fmtP(k,a.c),W-pr+5,y)}
+ const i=hv??end-1,a=A[i],p=A[i-1]||a,ch=a.c-p.c,c=cls(ch);
+ $('#cinfo').innerHTML=`<b>${DD[i]}</b><span>開 <i class="num">${fmtP(k,a.o)}</i></span><span>高 <i class="num up">${fmtP(k,a.h)}</i></span><span>低 <i class="num dn">${fmtP(k,a.l)}</i></span><span>收 <i class="num ${c}">${fmtP(k,a.c)}</i></span><span class="num ${c}">${sgn(ch/p.c*100)}%</span>`+(st.ma5&&m5[i]?`<span style="color:#e08a00">MA5 ${fmtP(k,m5[i])}</span>`:'')+(st.ma20&&m20[i]?`<span style="color:#2b5cd6">MA20 ${fmtP(k,m20[i])}</span>`:'');
+ const t=$('#ctip');if(hv==null){t.hidden=true;return}
+ t.innerHTML=`<b>${DD[hv]}</b><br>開 ${fmtP(k,a.o)}　高 ${fmtP(k,a.h)}<br>低 ${fmtP(k,a.l)}　收 <span class="${c}">${fmtP(k,a.c)}</span><br>量 ${a.v.toLocaleString()} 張`;
+ t.hidden=false;const tw=t.offsetWidth,th=t.offsetHeight;let tx=st.px+16;if(tx+tw>W-4)tx=st.px-16-tw;t.style.left=Math.max(4,tx)+'px';t.style.top=Math.max(4,Math.min(H-th-4,st.py-th/2))+'px'}
+const cv=$('#cv'),pos=e=>{const r=cv.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
+cv.addEventListener('pointerdown',e=>{const[x]=pos(e);drag={x,off:st.off};try{cv.setPointerCapture(e.pointerId)}catch(_){}});
+cv.addEventListener('pointermove',e=>{if(!G)return;const[x,y]=pos(e);if(drag)st.off=Math.max(0,Math.min(G.n-G.cnt,drag.off+Math.round((x-drag.x)/G.bw)));const i=G.start+Math.floor((x-G.pl)/G.bw);st.hover=i>=G.start&&i<G.end?i:null;st.px=x;st.py=y;draw()});
+cv.addEventListener('pointerup',()=>{drag=null});cv.addEventListener('pointercancel',()=>{drag=null;st.hover=null;draw()});
+cv.addEventListener('pointerleave',()=>{if(!drag){st.hover=null;draw()}});
+const roC=new ResizeObserver(()=>draw());roC.observe($('#cfig'));
+
+/* monthly revenue (demo) */
+const REV={};
+function rev(k){if(REAL)return ST[k].rev||[];if(REV[k])return REV[k];const r=rng(+k*31+7),base=ST[k].d[N-1].c*ST[k].bv*(.02+r()*.06)/1e5,gr=.004+r()*.035,out=[];const m0=new Date(today.getFullYear(),today.getMonth()-36,1);let lv=base*Math.exp(-gr*36);
+ for(let i=0;i<36;i++){lv*=Math.exp(gr+gs(r)*.07);const d=new Date(m0.getFullYear(),m0.getMonth()+i,1);out.push({m:`${d.getFullYear()}/${pad2(d.getMonth()+1)}`,v:lv*(1+(d.getMonth()===1?-.12:d.getMonth()>=9?.06:0))})}
+ return REV[k]=out}
+function drawRev(){const s=$('#rsvg'),W=s.clientWidth,H=s.clientHeight;if(!W||!cur)return;const R=rev(cur),L=R.slice(-24),o=R.length-L.length;if(!L.length){s.innerHTML='';$('#r-sum').textContent='目前沒有月營收資料。';return}
+ const yoy=L.map((x,i)=>{const b=R[o+i-12];return b&&b.v>0?(x.v/b.v-1)*100:null});
+ const pl=6,pr=W<520?40:48,pt=14,pb=22,cw=W-pl-pr,bw=cw/L.length,mv=Math.max(...L.map(x=>x.v))*1.1,ymx=Math.max(20,...yoy.filter(v=>v!=null).map(Math.abs))*1.15;
+ const Y=v=>pt+(1-v/mv)*(H-pt-pb),Z=v=>pt+(.5-v/ymx/2)*(H-pt-pb),X=i=>pl+bw*(i+.5);
+ let h=`<line x1="${pl}" x2="${W-pr}" y1="${Z(0)}" y2="${Z(0)}" stroke="var(--line)" stroke-dasharray="3 3"/>`;
+ h+=L.map((x,i)=>`<rect x="${X(i)-bw*.35}" y="${Y(x.v)}" width="${bw*.7}" height="${H-pb-Y(x.v)}" fill="var(--ink)" opacity="${i===L.length-1?1:.28}"><title>${x.m} ${x.v.toFixed(1)} 億${yoy[i]==null?'':`，年增 ${sgn(yoy[i])}%`}</title></rect>`).join('');
+ h+=`<polyline fill="none" stroke="var(--up)" stroke-width="2" points="${yoy.map((v,i)=>v==null?'':`${X(i).toFixed(1)},${Z(v).toFixed(1)}`).join(' ')}"/>`;
+ h+=[ymx*.8,0,-ymx*.8].map(v=>`<text x="${W-pr+6}" y="${Z(v)+4}" font-size="11" fill="var(--up)" font-family="Archivo, sans-serif">${v>0?'+':''}${v.toFixed(0)}%</text>`).join('');
+ const step=W<520?6:4;h+=L.map((x,i)=>i%step===(L.length-1)%step?`<text x="${X(i)}" y="${H-6}" font-size="11" text-anchor="middle" fill="var(--mut)" font-family="Archivo, sans-serif">${x.m.slice(2)}</text>`:'').join('');
+ s.innerHTML=h;const la=L[L.length-1],ly=yoy[yoy.length-1];$('#r-sum').innerHTML=`最新 ${la.m}：<b class="num">${la.v.toFixed(1)} 億</b>`+(ly==null?'':`，年增 <b class="num ${cls(ly)}">${sgn(ly)}%</b>`)+(REAL?'':'（示範數據）')}
+const roR=new ResizeObserver(()=>drawRev());roR.observe($('#rfig'));
+
+/* AI */
+let ac=null;
+function brief(k){const s=ST[k],A=s.d,L=A.length,q=Q(k),m20=sma(A,20),R=rev(k).slice(-12);
+ return`${s.name}(${k})\n所屬題材與角色：\n${s.in.map(x=>`・${x.tn}／${x.tier}：${x.role}`).join('\n')}\n查證說明（${s.ck}，真實公開資訊）：${s.ev}\n\n${REAL?`以下為 ${REAL.date} 收盤的真實資料（FinMind）`:'以下為網站示範模擬數據'}：\n價格 ${fmtP(k,q.p)}，今日 ${sgn(q.pct)}%`+(L>61?`，MA20 ${fmtP(k,m20[L-1])}，近60日 ${sgn((A[L-1].c/A[L-61].c-1)*100)}%`:'')+`\n近12月營收（億）：${R.map(x=>x.m+' '+x.v.toFixed(1)).join('、')}`}
+const SYS='你是台股產業研究員，用繁體中文回答，台股慣例紅漲綠跌。題材角色與查證說明是真實公開資訊；價格與營收依資料段落標示為真實或示範數據，分析時要照標示看待。條列重點、約 250 字，不用 Markdown 標題，最後一行寫「僅供參考，不構成投資建議」。\n\n';
+async function runAI(prompt){const out=$('#ai-out'),sm=await smP;if(!sm){out.textContent='這個檢視無法使用 AI 解讀，請在 claude.ai 打開此頁。';return}
+ if(ac)ac.abort();ac=new AbortController();out.textContent='整理中…';
+ try{const r=await sm(prompt,{signal:ac.signal,modelTier:'default',onText:({text})=>{out.textContent=text}});out.textContent=r.text}
+ catch(e){if(e&&e.name==='AbortError')return;out.textContent=e&&e.code==='not_granted'?'需要先允許這個頁面使用 Claude 才能解讀。':e&&e.code==='rate_limited'?'請求太頻繁，請稍等一下再試。':'無法取得解讀：'+((e&&e.message)||'未知錯誤')}}
+$('#ai-role').onclick=()=>runAI(SYS+'請說明這家公司在各題材的產業定位：它賺的是哪一段的錢、受惠的邏輯、和同題材公司相比的位置。\n\n'+brief(cur));
+$('#ai-risk').onclick=()=>runAI(SYS+'請列出這家公司在這些題材中最需要注意的風險：題材是否已反映在營收、客戶集中、競爭、查證說明裡的疑點。\n\n'+brief(cur));
+
+/* live ticks (demo) */
+function live(set){for(const el of $$('[data-q]')){const k=el.dataset.q;if(!set.has(k))continue;const f=el.dataset.f,q=Q(k),old=el._p??q.p;el.textContent=txt(k,f);el.classList.toggle('up',q.ch>0);el.classList.toggle('dn',q.ch<0);
+ if(f==='p'&&q.p!==old){el.classList.remove('fu','fd');void el.offsetWidth;el.classList.add(q.p>old?'fu':'fd')}el._p=q.p}
+ for(const el of $$('[data-tp]')){const v=tq(THEMES.find(t=>t.id===el.dataset.tp)).pct;el.textContent=sgn(v)+'%';el.classList.toggle('up',v>0);el.classList.toggle('dn',v<0)}}
+const RR=Math.random;
+setInterval(()=>{if(document.hidden||REAL)return;const ch=new Set();for(const k of [...CODES,...Object.keys(IDX)]){const s=S(k);if(RR()<.6)continue;const a=s.d[N-1],pc=s.d[N-2].c;let c=a.c*(1+gs(RR)*(IDX[k]?.0006:.0024));c=Math.min(pc*1.1,Math.max(pc*.9,c));a.c=c;a.h=Math.max(a.h,c);a.l=Math.min(a.l,c);a.v+=Math.round((s.bv||1000)*RR()*.004);ch.add(k)}
+ live(ch);if(view==='stock')draw()},2000);
+
+/* router */
+let view='home';
+function route(){let h=location.hash.slice(1),v='home';
+ if(h.startsWith('theme-')&&THEMES.some(t=>t.id===h.slice(6))){topic=h.slice(6);v='map'}else if(h==='map')v='map';
+ else if(h.startsWith('stock-')&&ST[h.slice(6)])v='stock';else if(h==='stocks'||h==='watch')v='stocks';
+ if(st.big&&v!=='stock')setBig(false);view=v;
+ ['home','map','stock','stocks'].forEach(x=>$('#v-'+x).hidden=x!==v);
+ const navKey=v==='stock'?'':v==='stocks'?(h==='watch'?'watch':'stocks'):v;
+ $$('#nav a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+navKey));
+ if(v==='home')renderHome();if(v==='map')renderMap();if(v==='stocks'){listWatch=h==='watch';renderList()}if(v==='stock')renderStock(h.slice(6));window.scrollTo(0,0)}
+async function boot(){
+ try{const r=await fetch('data/summary.json',{cache:'no-cache'});if(r.ok){const j=await r.json();if(j&&j.stocks&&j.date){REAL=j;
+  const bar=x=>[{o:x.pc,h:x.pc,l:x.pc,c:x.pc,v:0},{o:x.o,h:x.h,l:x.l,c:x.c,v:x.v}];
+  for(const k of CODES){const x=j.stocks[k],s=ST[k];s.full=false;s.rev=null;if(x&&x.c>0&&x.pc>0){s.d=bar(x);s.ds=[x.pd||'',j.date]}else{s.d=null;s.ds=null}}
+  for(const k of Object.keys(IDX)){const x=j.index&&j.index[k];if(x&&x.c>0&&x.pc>0)IDX[k].d=bar(x);else delete IDX[k]}
+  $('#demo').textContent=`收盤資料：${j.date}（來源 FinMind，整理自證交所、櫃買中心）。題材、角色與查證說明整理於 2026-12-08。僅供研究參考，不構成投資建議。`;
+  $('#foot').textContent=`噴發漲漲不停｜題材資料：15 個題材、${CODES.length} 家公司，2026-12-08 查證；收盤價與月營收每個交易日自動更新，最新 ${j.date}。資料可能有誤或延遲。僅供研究參考，不構成投資建議。`;
+  $('#ai-hint').textContent='把這檔的題材角色、查證說明和最新收盤資料交給 Claude 整理重點（只能在 claude.ai 裡使用）。'}}}catch(e){}
+ renderTape();addEventListener('hashchange',route);route()}
+boot();
+}
+</script>
+</body></html>
