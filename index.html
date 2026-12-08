@@ -28,6 +28,20 @@ button{min-height:44px;padding:0 14px;border:1.5px solid var(--ink);background:v
 button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--up);outline-offset:2px}
 select,input{min-height:44px;padding:8px 10px;border:1.5px solid var(--line);background:var(--bg);border-radius:2px}
 .scroll{overflow-x:auto}
+.top{position:relative}
+.qw{margin-left:auto}
+.qbtn,.qx{width:44px;height:44px;border:0;background:none;color:var(--ink);display:grid;place-items:center;cursor:pointer;padding:0;font:inherit}
+.qbox{display:none;align-items:center;gap:4px;position:absolute;inset:0;padding:0 max(5vw,16px);background:var(--bg);z-index:2}
+.qw.open .qbox{display:flex}
+.qbox input{flex:1;height:40px;border:2px solid var(--ink);border-radius:0;padding:0 12px;font:16px "Noto Sans TC",sans-serif;background:var(--bg);color:var(--ink);outline:none}
+.qbox input::-webkit-search-cancel-button{display:none}
+.qres{position:absolute;top:100%;left:max(5vw,16px);right:max(5vw,16px);background:var(--bg);border:2px solid var(--ink);border-top:0;z-index:30;max-height:70vh;overflow:auto;box-shadow:0 8px 24px rgb(0 0 0/.18)}
+.qr{display:grid;grid-template-columns:auto 1fr auto auto;grid-template-areas:"c n p x" "c t p x";column-gap:12px;align-items:center;padding:8px 12px;min-height:52px;text-decoration:none;color:inherit;border-top:1px solid var(--line)}
+.qr:first-child{border-top:0}.qr.on,.qr:hover{background:var(--pan)}
+.qr>.mut:first-child{grid-area:c;font-size:13px}.qr b{grid-area:n;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.qr .qt{grid-area:t;font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.qr [data-f=p]{grid-area:p;text-align:right}.qr [data-f=pct]{grid-area:x;text-align:right;min-width:64px}
+.qn{margin:0;padding:14px 12px;font-size:14px}
+@media(min-width:900px){.qbtn,.qx{display:none}.qbox{display:flex;position:static;padding:0;background:none}.qbox input{width:260px;flex:none;height:36px}.qres{left:auto;width:400px}}
 header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:3px solid var(--ink)}
 .top{display:flex;align-items:center;gap:8px 24px;padding:4px max(5vw,16px);flex-wrap:wrap}
 .brand{font:900 21px/1 "Noto Sans TC",sans-serif;display:flex;align-items:center;gap:8px;text-decoration:none;min-height:44px}
@@ -142,7 +156,10 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
 footer{border-top:3px solid var(--ink)}
 </style></head><body>
 <header>
- <div class="top"><a class="brand" href="#home"><i></i>噴發漲漲不停</a></div>
+ <div class="top"><a class="brand" href="#home"><i></i>噴發漲漲不停</a>
+  <div class="qw" id="q-wrap"><button class="qbtn" id="q-open" type="button" aria-label="搜尋股票"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
+  <div class="qbox"><input id="q-in" type="search" placeholder="搜尋代號或名稱" autocomplete="off" enterkeyhint="go" aria-label="搜尋股票" aria-controls="q-res"><button class="qx" id="q-x" type="button" aria-label="關閉搜尋">✕</button></div>
+  <div class="qres" id="q-res" role="listbox" hidden></div></div></div>
  <div class="tape"><div class="tape-in" id="tape"></div></div>
 </header>
 <div class="demo" id="demo">示範版：股價、漲跌與月營收是模擬數據，每 2 秒跳動；題材、角色與查證說明是 2026-12-08 整理的真實資料。僅供研究參考，不構成投資建議。</div>
@@ -433,6 +450,23 @@ setInterval(()=>{if(document.hidden||REAL)return;const ch=new Set();for(const k 
 
 /* router */
 let view='home';
+/* ---- search ---- */
+const qw=$('#q-wrap'),qi=$('#q-in'),qr=$('#q-res');let qsel=0,ql=[];
+const qrank=(k,q)=>{const n=ST[k].name.toLowerCase();return k===q?0:k.startsWith(q)?1:n===q?2:n.startsWith(q)?3:(k.includes(q)||n.includes(q))?4:9};
+function qrun(){const q=qi.value.trim().toLowerCase();if(!q){qr.hidden=true;ql=[];return}
+ ql=CODES.map(k=>[k,qrank(k,q)]).filter(x=>x[1]<9).sort((a,b)=>a[1]-b[1]||pq(b[0])-pq(a[0])).slice(0,8).map(x=>x[0]);qsel=0;
+ qr.innerHTML=ql.length?ql.map((k,i)=>`<a class="qr${i?'':' on'}" href="#stock-${k}" data-k="${k}" role="option"><span class="num mut">${k}</span><b>${esc(ST[k].name)}</b><span class="qt mut">${esc(ST[k].in.map(x=>x.tn).join('、'))}</span>${qs(k,'p')}${qs(k,'pct')}</a>`).join(''):'<p class="qn mut">找不到符合的股票</p>';qr.hidden=false}
+function qmark(){$$('#q-res .qr').forEach((a,i)=>a.classList.toggle('on',i===qsel))}
+function qclose(){qw.classList.remove('open');qr.hidden=true;qi.value='';ql=[];qi.blur()}
+function qgo(k){qclose();location.hash='stock-'+k}
+$('#q-open').addEventListener('click',()=>{qw.classList.add('open');qi.focus()});
+$('#q-x').addEventListener('click',qclose);
+qi.addEventListener('input',qrun);qi.addEventListener('focus',qrun);
+qi.addEventListener('keydown',e=>{if(e.key==='Escape'){qclose();return}if(!ql.length)return;
+ if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();qsel=(qsel+(e.key==='ArrowDown'?1:-1)+ql.length)%ql.length;qmark()}
+ else if(e.key==='Enter'){e.preventDefault();qgo(ql[qsel])}});
+qr.addEventListener('click',e=>{const a=e.target.closest('[data-k]');if(a){e.preventDefault();qgo(a.dataset.k)}});
+document.addEventListener('click',e=>{if(!qw.contains(e.target)){qr.hidden=true;if(!qi.value)qw.classList.remove('open')}});
 function route(){let h=location.hash.slice(1),v='home';
  if(h.startsWith('theme-')&&THEMES.some(t=>t.id===h.slice(6))){topic=h.slice(6);v='map'}else if(h==='map')v='map';
  else if(h.startsWith('stock-')&&ST[h.slice(6)])v='stock';else if(h==='stocks'||h==='watch')v='stocks';
