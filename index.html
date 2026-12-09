@@ -199,6 +199,32 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
 .tfig{height:620px}@media(max-width:600px){.tfig{height:540px}}
 .rvl{display:flex;flex-wrap:wrap;gap:2px 12px;width:100%;font-size:13px}.rvl i,.rvd{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:4px}
 #t-river .fchart{touch-action:pan-y}
+/* research tab */
+.rintro{border:1px solid var(--line);padding:12px 14px;margin-top:14px;font-size:14px}.rintro b{font-size:15px}.rintro p{margin:6px 0 2px;color:var(--mut);line-height:1.7}.rintro p.clamp{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.lnk{border:0;background:none;padding:0;min-height:32px;color:var(--mut);font-size:13px;text-decoration:underline}
+.rpick{display:flex;align-items:center;gap:8px;margin-top:14px}.rpick .mchips{flex:1;min-width:0}.rtrkb{flex:none;min-height:36px;font-size:14px;border-color:var(--line)}.rpick:empty{display:none}
+.rcard{position:relative}.rcard h3{margin:4px 0 12px;font-size:19px}
+.rtag{display:flex;justify-content:space-between;font-size:13px;color:var(--mut)}.rtag span:first-child{font-weight:600;color:var(--ink)}
+.rkick{margin:8px 0 2px;font-size:13px;color:var(--mut);font-weight:600}.rh{margin:4px 0 8px;font-size:clamp(22px,4.6vw,30px);line-height:1.3}.rsub{margin:0;font-size:15px;color:var(--mut);max-width:60ch;line-height:1.7}
+.rwarn{margin:12px 0 0;padding:8px 12px;background:var(--pan);font-size:13px;color:var(--mut)}
+.rsts{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:10px;margin-top:6px}
+.rst{border-left:3px solid var(--ink);padding:6px 12px}.rst b{display:block;font-size:13px;font-weight:500;color:var(--mut)}.rst>span{display:block;font:700 28px Archivo,"Noto Sans TC",sans-serif;margin:2px 0}.rst small{display:block;font-size:12px;color:var(--mut)}.rst em{display:inline-block;margin-top:4px;font-style:normal;font-size:12px;font-weight:700;padding:1px 6px;border:1.5px solid var(--line)}
+.rkp{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:8px 16px;margin-top:14px;padding-top:10px;border-top:1px solid var(--line)}.rkp b{display:block;font-size:13px;font-weight:500;color:var(--mut)}.rkp .num{font:700 20px Archivo,"Noto Sans TC",sans-serif}.rkp small{display:block;font-size:12px;color:var(--mut)}
+.rsrc{margin:10px 0 0;font-size:12px;color:var(--mut)}.rnote{margin:10px 0 0;padding:8px 12px;border-left:3px solid var(--line);font-size:14px}
+.rbar{list-style:none;padding:0;margin:0}.rbar li{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:6px 0;font-size:14px}.rbar li i{grid-column:1/-1;height:10px;background:var(--s1);border-radius:0 4px 4px 0}.rbar small{font-size:12px}
+.rsay{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:10px 20px}.rsay h4{margin:0 0 4px;font-size:15px}.rsay ul,.rli,.rcmp{margin:0;padding-left:1.2em;font-size:15px;line-height:1.7}
+.rcmp li{margin:4px 0}
+.rrow{display:grid;grid-template-columns:6.5em 1fr auto;align-items:center;gap:8px;font-size:13px;margin:4px 0}.rrow i{height:12px;background:var(--s1);border-radius:0 4px 4px 0}
+.rtrk{border-top:3px solid var(--ink);margin-top:22px;padding-top:10px}.rh3{font-size:17px;margin:20px 0 8px}
+.rtw{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:12px}.rtb{border:1px solid var(--line);padding:10px 14px}.rtb>b{display:block;font-size:14px;margin-bottom:4px}.rtb small{display:block;font-size:12px;color:var(--mut);margin-top:4px}.rbig{display:block;font:700 28px Archivo,sans-serif}
+.rq{border-left:3px solid var(--line);padding:4px 12px;margin:8px 0;font-size:14px}.rq.new{border-left-color:var(--s1)}.rq p{margin:4px 0}.rq ul{margin:4px 0;padding-left:1.2em}
+.rflow{list-style:none;padding:0;margin:0;counter-reset:f}.rflow li{counter-increment:f;border:1px solid var(--line);padding:10px 14px 10px 44px;position:relative;margin-bottom:8px}.rflow li::before{content:counter(f);position:absolute;left:12px;top:10px;width:22px;height:22px;border-radius:50%;background:var(--ink);color:var(--bg);font:700 13px/22px Archivo,sans-serif;text-align:center}.rflow b,.rgrid b{display:block;font-size:15px}.rflow span,.rgrid span{font-size:14px;color:var(--mut)}
+.rgrid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:8px}.rgrid li{border:1px solid var(--line);padding:10px 14px}
+.rmini{margin-bottom:12px}.rmini>b{font-size:14px}.rmb{display:flex;gap:6px;align-items:flex-end;margin-top:6px}.rmb>div{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:12px}.rmb i{width:70%;max-width:40px;background:color-mix(in srgb,var(--mut) 45%,transparent);border-radius:4px 4px 0 0}.rmb i.on{background:var(--s1)}.rmb small{color:var(--mut)}
+.rtl{list-style:none;padding:0;margin:0;border-left:2px solid var(--line)}.rtl li{position:relative;padding:4px 0 10px 18px;font-size:14px}.rtl li::before{content:"";position:absolute;left:-6px;top:9px;width:10px;height:10px;border-radius:50%;background:var(--s1)}.rtl b{display:block}
+.rpipe{border:1px solid var(--line);padding:10px 14px;margin-bottom:8px}.rpipe>b{font-size:15px}.rpipe p{margin:4px 0 0;font-size:14px}.rwatch{color:var(--mut)}
+.rstg{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;margin-top:8px}.rstg span{font-size:12px;text-align:center;padding-bottom:4px;border-bottom:5px solid var(--line);color:var(--mut)}.rstg span.on{border-bottom-color:var(--s1);color:var(--ink);font-weight:600}
+.rnone{margin-top:20px}
 /* stock tabs */
 .stags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .stags span,.stags button{min-height:30px;display:inline-flex;align-items:center;padding:0 10px;border:1.5px solid var(--up);color:var(--up);font:600 13px "Noto Sans TC",sans-serif;background:var(--bg);border-radius:2px}
@@ -362,7 +388,11 @@ footer{border-top:3px solid var(--ink)}
   <div class="fcard" id="t-river" hidden></div>
  </div>
  <div class="tp" data-tab="res" role="tabpanel" hidden>
-  <p class="todo" id="ai-none">研究圖表內容規劃中。</p>
+  <div class="fsub" id="r-sub" role="tablist"><button data-r="call" role="tab">法說解析</button><button data-r="deep" role="tab">深度圖解</button></div>
+  <div class="rintro" id="r-intro"></div>
+  <div class="rpick" id="r-pick"></div>
+  <div id="r-body"></div>
+  <p id="ai-none" hidden></p>
   <div class="ai" id="ai-box" hidden><h2>AI 解讀</h2><p class="note" id="ai-hint">把這檔的題材角色、查證說明和近期走勢交給 Claude 整理重點。</p>
    <div class="bar"><button id="ai-role">產業定位</button><button id="ai-risk">風險檢查</button></div>
    <div class="out" id="ai-out"></div></div>
@@ -569,7 +599,7 @@ let cur=null;
 function renderStock(k){cur=k;const s=ST[k];
  $('#s-code').textContent=k;$('#s-name').textContent=s.name;$('#s-px').innerHTML=qs(k,'p');$('#s-ch').innerHTML=qs(k,'ch')+'　'+qs(k,'pct');
  const b=$('#s-star');b.setAttribute('aria-pressed',watch.includes(k));b.textContent=watch.includes(k)?'★ 已在自選':'★ 加入自選';
- $('#ai-out').textContent='';st.off=0;st.hover=null;st.tmp=null;st.draw=null;st.rvSel=null;st.rvAll=false;TX.key='';syncCtl();renderAnalysis(k);renderBasic(k);showTab(tab);
+ $('#ai-out').textContent='';st.off=0;st.hover=null;st.tmp=null;st.draw=null;st.rvSel=null;st.rvAll=false;TX.key='';RS.ci=0;RS.trk=false;syncCtl();renderAnalysis(k);renderBasic(k);showTab(tab);
  if(REAL&&!s.full){$('#cinfo').textContent='載入歷史資料中…';G=null;$('#cv').getContext('2d').clearRect(0,0,9999,9999);
   fetch(`data/stock/${k}.json`,{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject(new Error(r.status))).then(j=>{s.ds=j.ds;s.d=j.d.map(([o,h,l,c,v])=>({o,h,l,c,v}));s.rev=(j.rev||[]).map(([m,v])=>({m,v}));s.full=true;const x=REAL.stocks[k];if(x&&x.d&&x.c>0&&(!s.ds.length||x.d>s.ds[s.ds.length-1])){s.ds.push(x.d);s.d.push({o:x.o,h:x.h,l:x.l,c:x.c,v:x.v})}if(x&&x.rev_m&&x.rev&&(!s.rev.length||x.rev_m>s.rev[s.rev.length-1].m))s.rev.push({m:x.rev_m,v:x.rev});if(cur===k){draw();if(tab==='fin')renderFin()}})
   .catch(()=>{if(cur!==k)return;const x=REAL.stocks[k];s.rev=x&&x.rev_m&&x.rev?[{m:x.rev_m,v:x.rev}]:[];if(s.d){draw();if(tab==='fin')renderFin();$('#cinfo').insertAdjacentHTML('afterbegin','<span class="mut">K 線歷史陸續補齊中，目前只有最新一天。</span>　')}else $('#cinfo').textContent='這檔今天沒有成交資料。'});return}
@@ -856,7 +886,7 @@ function showTab(x){const v=visT();if(!v.includes(x))x=v.includes(TS.home)?TS.ho
  $('#s-tabs').innerHTML=v.map(t=>`<button role="tab" type="button" data-tb="${t}" aria-selected="${t===x}" tabindex="${t===x?0:-1}">${TN[t]}</button>`).join('');
  $$('#v-stock .tp').forEach(p=>p.hidden=p.dataset.tab!==x);
  const c=$('#s-tabs'),b=c.querySelector('[aria-selected=true]');if(b)c.scrollLeft=b.offsetLeft-c.clientWidth/2+b.offsetWidth/2;
- if(x==='tech'){syncCtl();st.sub==='k'?draw():renderRiver()}if(x==='fin')renderFin();if(x==='chip'){loadChip(cur);renderChip()}}
+ if(x==='tech'){syncCtl();st.sub==='k'?draw():renderRiver()}if(x==='fin')renderFin();if(x==='chip'){loadChip(cur);renderChip()}if(x==='res')renderRes()}
 const hh=()=>$('header').offsetHeight;
 const setHH=()=>document.documentElement.style.setProperty('--hh',hh()+'px');setHH();addEventListener('resize',setHH);
 const tabTop=()=>$('#s-tab0').getBoundingClientRect().top;
@@ -889,7 +919,7 @@ function renderBasic(k){
  compCard(k);finBlock(k);gqBlock(k);mopsBlock(k);renderTags(k);renderWL(k);
  $('#s-mini').innerHTML=`<b>${esc(ST[k].name)}</b> ${qs(k,'p')} ${qs(k,'pct')}`;
  if(COMP===undefined)loadComp().then(()=>{if(cur===k){compCard(k);finBlock(k)}});
- if(!isETF(k)&&FIN[k]===undefined){FIN[k]='p';getJ(`data/fin/${k}.json`).then(j=>{FIN[k]=j||{q:[]};if(cur===k){finBlock(k);gqBlock(k);renderTags(k);if(tab==='fin')renderFin();if(tab==='tech'){TX.key='';draw();renderRiver()}}})}
+ if(!isETF(k)&&FIN[k]===undefined){FIN[k]='p';getJ(`data/fin/${k}.json`).then(j=>{FIN[k]=j||{q:[]};if(cur===k){finBlock(k);gqBlock(k);renderTags(k);if(tab==='fin')renderFin();if(tab==='tech'){TX.key='';draw();renderRiver()}if(tab==='res')renderRes()}})}
  if(MOPS[k]===undefined){MOPS[k]='p';getJ(`data/mops/${k}.json`).then(j=>{MOPS[k]=j||{a:[]};if(cur===k)mopsBlock(k)})}}
 function compCard(k){const s=ST[k],c=COMP&&COMP[k],w=c&&c[3]?String(c[3]).trim():'',href=w?(/^https?:\/\//i.test(w)?w:'https://'+w):'';
  const rows=[['市值',COMP===undefined?'…':yi(mcap(k))],['產業分類',s.ind?`${s.mk==='L'?'上市':'上櫃'}・${esc(s.ind)}`:(isETF(k)?'ETF':'—')],['成立年份',c&&c[2]?esc(c[2])+' 年':'—'],['董事長',c&&c[0]?esc(c[0]):'—'],['總部',c&&c[1]?esc(c[1]):'—'],['官方網站',href?`<a href="${esc(href)}" target="_blank" rel="noopener">${esc(w.replace(/^https?:\/\//i,'').replace(/\/$/,''))}</a>`:'—']];
@@ -1155,6 +1185,82 @@ $('#v-stock').addEventListener('click',e=>{const t=e.target.closest('[data-cs],[
 $('#c-body').addEventListener('change',e=>{const s=e.target.closest('[data-cv]');if(!s)return;let v=+s.value;if(s.dataset.cv==='small'){CS.small=v;if(CS.bigT<v)CS.bigT=v}else{CS.bigT=v;if(CS.small>v)CS.small=v}renderChip()});
 $('#c-body').addEventListener('pointerdown',fPick);$('#c-body').addEventListener('pointermove',e=>{if(e.pointerType==='mouse')fPick(e)});
 new ResizeObserver(()=>{if(tab==='chip')for(const id in FC)if(id[0]==='c'&&FC[id])fDraw(id)}).observe($('#c-body'));
+/* research tab */
+const RES={},RS={sub:'call',ci:0,trk:false,intro:false};let resL=null,resP=null;
+const loadResL=()=>resP||(resP=getJ('data/res/_list.json').then(j=>resL=new Set(Array.isArray(j)?j:[])));
+function loadRes(k){if(k in RES)return;RES[k]='p';loadResL().then(()=>{if(!resL.has(k)){RES[k]=null;if(cur===k&&tab==='res')renderRes();return}getJ(`data/res/${k}.json`).then(j=>{RES[k]=j;if(cur===k&&tab==='res')renderRes()})});
+ if(!(k in DEEP)){DEEP[k]=null;loadDeepL().then(()=>{if(deepL.has(k))getJ(`data/deep/${k}.json`).then(j=>{if(j){DEEP[k]=j;if(cur===k&&tab==='res')renderRes()}})})}}
+const qLab=d=>`${d.slice(0,4)}Q${Math.ceil(+d.slice(5,7)/3)}`,qZh=d=>`${d.slice(0,4)} 年第${'一二三四'[Math.ceil(+d.slice(5,7)/3)-1]}季`;
+const pctS=(v,d=1)=>v==null||!isFinite(v)?'—':(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(d)+'%',ppS=v=>v==null||!isFinite(v)?'—':(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(2)+' 個百分點';
+const yiR=v=>(v/1e5).toFixed(2); // 千元 → 億元
+/* 季報數字：營收、毛利率、營益率、EPS */
+function rq(k){const q=finQ(k)||[];return q.filter(r=>r[1]).map(r=>({d:r[0],rev:r[1],gm:r[2]!=null?r[2]/r[1]*100:null,om:r[3]!=null?r[3]/r[1]*100:null,eps:r[8]}))}
+const rCard=(i,n,tag,title,body,cls='')=>`<section class="fcard rcard ${cls}"><div class="rtag"><span>${tag}</span><span class="num">${i} / ${n}</span></div>${title?`<h3>${title}</h3>`:''}${body}</section>`;
+const bigStat=(lab,val,sub,bd)=>`<div class="rst"><b>${lab}</b><span class="num">${val}</span>${sub?`<small>${sub}</small>`:''}${bd?`<em>${bd}</em>`:''}</div>`;
+function callCards(k,c,prev){const Q=rq(k),i=Q.findIndex(x=>x.d===c.q),x=Q[i],ly=i>=4?Q[i-4]:null,lq=i>=1?Q[i-1]:null,cards=[];
+ const src=`<p class="rsrc">資料來源：${c.src&&c.src.length?esc(c.src[0][0]):'公開報導'}（${c.d.replace(/-/g,'/')}）</p>`;
+ cards.push(['',`<p class="rkick">${esc(ST[k].name)}（${k}）${qZh(c.q)}法說會解析</p><h2 class="rh">${esc(c.t)}</h2><p class="rsub">${esc(c.sub||'')}</p><p class="rwarn">本整理的數字取自公司財報與法說會的公開報導，不含任何預測、推估、買賣評等或目標價。</p>`]);
+ if(x){let b=`<div class="rsts">`+bigStat(`${qLab(c.q)} 營收（億元）`,yiR(x.rev),ly?`${qLab(ly.d)} 為 ${yiR(ly.rev)}`:'',ly?`年增 ${pctS((x.rev/ly.rev-1)*100)}`:'')+
+   bigStat(`${qLab(c.q)} 毛利率`,x.gm==null?'—':x.gm.toFixed(1)+'%',lq&&lq.gm!=null?`上季 ${lq.gm.toFixed(1)}%`:'',lq&&x.gm!=null&&lq.gm!=null?`季增 ${ppS(x.gm-lq.gm)}`:'')+
+   bigStat(`${qLab(c.q)} 營業利益率`,x.om==null?'—':x.om.toFixed(1)+'%',ly&&ly.om!=null?`去年同期 ${ly.om.toFixed(1)}%`:'','')+
+   bigStat(`${qLab(c.q)} 每股盈餘`,x.eps==null?'—':x.eps.toFixed(2)+' 元',ly&&ly.eps!=null?`去年同期 ${ly.eps.toFixed(2)} 元`:'','')+`</div>`;
+  if(c.kp&&c.kp.length)b+=`<div class="rkp">${c.kp.map(([a,v,n])=>`<div><b>${esc(a)}</b><span class="num">${esc(v)}</span><small>${esc(n||'')}</small></div>`).join('')}</div>`;
+  cards.push(['本季關鍵數據',b+`<p class="rsrc">營收、毛利率、營益率、EPS 取自公司財報；其餘取自法說會報導。</p>`])}
+ else if(c.kp&&c.kp.length)cards.push(['本季關鍵數據',`<div class="rkp">${c.kp.map(([a,v,n])=>`<div><b>${esc(a)}</b><span class="num">${esc(v)}</span><small>${esc(n||'')}</small></div>`).join('')}</div>`]);
+ if(c.mix){const mx=Math.max(...c.mix.r.map(r=>r[1]));cards.push([c.mix.t,`<ul class="rbar">${c.mix.r.map(([n,v,y])=>`<li><span>${esc(n)}</span><b class="num">${v}%${y?` <small class="${/^[+]/.test(y)&&y!=='+0%'?'up':/^[−-]/.test(y)?'dn':'mut'}">${esc(y)}</small>`:''}</b><i style="width:${v/mx*100}%"></i></li>`).join('')}</ul>`+(c.mix.n?`<p class="rnote">${esc(c.mix.n)}</p>`:'')])}
+ if(i>=0){const s=Q.slice(Math.max(0,i-4),i+1);cards.push(['五季財務軌跡',`<div class="ftbl"><table class="tbl"><thead><tr><th></th>${s.map(r=>`<th class="r">${qLab(r.d).slice(2)}</th>`).join('')}</tr></thead><tbody>`+
+  `<tr><td>營收（億元）</td>${s.map(r=>`<td class="r num">${yiR(r.rev)}</td>`).join('')}</tr><tr><td>毛利率</td>${s.map(r=>`<td class="r num">${r.gm==null?'—':r.gm.toFixed(1)+'%'}</td>`).join('')}</tr>`+
+  `<tr><td>營益率</td>${s.map(r=>`<td class="r num">${r.om==null?'—':r.om.toFixed(1)+'%'}</td>`).join('')}</tr><tr><td>EPS（元）</td>${s.map(r=>`<td class="r num">${r.eps==null?'—':r.eps.toFixed(2)}</td>`).join('')}</tr></tbody></table></div><p class="rsrc">來源：公司財報（FinMind 整理）。</p>`])}
+ if(i>=0){const y1=+c.q.slice(0,4),ys=[y1-4,y1-3,y1-2,y1-1],agg=y=>{const r=Q.filter(q=>q.d.slice(0,4)==y&&q.d<=c.q);if(!r.length)return null;const rv=r.reduce((a,b)=>a+b.rev,0),g=r.every(b=>b.gm!=null)?r.reduce((a,b)=>a+b.gm*b.rev/100,0)/rv*100:null;return{rv,g,n:r.length}};
+  const cols=ys.map(y=>[String(y),agg(y)]).filter(([,a])=>a&&a.n===4),cy=agg(y1);if(cy)cols.push([`${y1} 前${'一二三四'[cy.n-1]}季`,cy]);
+  if(cols.length>1){const ly4=cols.length>1&&cols[cols.length-2][1];cards.push(['年度營收與毛利率',`<div class="ftbl"><table class="tbl"><thead><tr><th></th>${cols.map(([y])=>`<th class="r">${y}</th>`).join('')}</tr></thead><tbody><tr><td>營收（億元）</td>${cols.map(([,a])=>`<td class="r num">${(a.rv/1e5).toFixed(1)}</td>`).join('')}</tr><tr><td>毛利率</td>${cols.map(([,a])=>`<td class="r num">${a.g==null?'—':a.g.toFixed(1)+'%'}</td>`).join('')}</tr></tbody></table></div>`+
+   (cy&&cy.n<4&&ly4&&ly4.n===4?`<p class="rnote">${y1} 前${'一二三四'[cy.n-1]}季營收已達 ${y1-1} 全年的 <b>${(cy.rv/ly4.rv*100).toFixed(0)}%</b>（自算）。</p>`:'')+`<p class="rsrc">來源：公司財報；年度數字為各季加總。</p>`])}}
+ if(c.say&&c.say.length)cards.push(['公司怎麼說',`<div class="rsay">${c.say.map(([h,a])=>`<div><h4>${esc(h)}</h4><ul>${a.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`).join('')}</div><p class="rnote">以上是公司在法說會上的說法，未經本站推估。</p>`]);
+ if(c.risk&&c.risk.length)cards.push(['公司提到的風險與變數',`<ul class="rli">${c.risk.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`]);
+ if(c.chg&&c.chg.length&&prev)cards.push([`跟上一場（${prev.d.replace(/-/g,'/')}）比`,`<ul class="rcmp">${c.chg.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`]);
+ cards.push(['資料來源與免責聲明',`<ul class="rli">${(c.src||[]).map(([t,u])=>`<li>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t)}</li>`).join('')}<li>財務數字：公司財報（FinMind 整理）</li></ul><p class="rnote">本頁由本站整理公開報導與財報，未逐頁對照公司簡報原件，可能有疏漏；數字以公司公告為準。不構成投資建議。</p>`]);
+ const n=cards.length,tag=`${c.d.replace(/-/g,'/')} 法說解析`;return cards.map(([t,b],j)=>rCard(j+1,n,tag,t?esc(t):'',b,j?'':'rcover')).join('')}
+function trackHTML(k,R){const Q=rq(k),calls=R.calls.slice().reverse(),rows=calls.map(c=>Q.find(x=>x.d===c.q)).filter(Boolean),mx=Math.max(1,...rows.map(r=>r.rev));
+ let h=`<div class="rtrk"><div class="fch"><h2>${esc(ST[k].name)} 法說會季度軌跡</h2><button class="tg" id="r-trk-x">關閉 ✕</button></div><p class="note">${calls.length} 場法說會：${calls.map(c=>qZh(c.q)).join(' → ')}</p>`;
+ if(rows.length>1){const a=rows[0],b=rows[rows.length-1];
+  h+=`<h3 class="rh3">${rows.length} 期走勢</h3><div class="rtw"><div class="rtb"><b>營收</b>${rows.map(r=>`<div class="rrow"><span>${qZh(r.d).replace(' 年','')}</span><i style="width:${r.rev/mx*100}%"></i><span class="num">${yiR(r.rev)} 億</span></div>`).join('')}<small>最新一季比上一季 ${pctS((b.rev/rows[rows.length-2].rev-1)*100)}</small></div>`+
+   `<div class="rtb"><b>毛利率</b><span class="num rbig">${b.gm==null?'—':b.gm.toFixed(1)+'%'}</span><small class="num">${rows.map(r=>r.gm==null?'—':r.gm.toFixed(1)).join(' → ')}</small><small>${a.gm!=null&&b.gm!=null?`比 ${qLab(a.d)} ${ppS(b.gm-a.gm)}`:''}</small></div></div>`}
+ h+=`<h3 class="rh3">每季重點</h3>`+calls.map((c,j)=>`<div class="rq${j===calls.length-1?' new':''}"><b>${qZh(c.q)}・${c.d.replace(/-/g,'/')}${j===calls.length-1?'（最新）':''}</b><p>${esc(c.t)}</p><ul>${(c.say||[]).map(([hh,a])=>`<li>${esc(hh)}：${esc(a[0])}</li>`).join('')}</ul></div>`).join('');
+ const ch=R.calls.filter(c=>c.chg&&c.chg.length);if(ch.length)h+=`<h3 class="rh3">公司改了什麼說法</h3>`+ch.map(c=>`<div class="rq"><b>${c.d.replace(/-/g,'/')} 這一場</b><ul>${c.chg.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`).join('');
+ return h+'</div>'}
+/* 深度圖解 */
+const STAGES=['研發','驗證','試產','量產'];
+function deepCards(k,R){const dp=DEEP[k],d=dp&&(dp._||dp[Object.keys(dp)[0]]),Q=rq(k),cards=[];if(!d)return'';
+ const x=Q[Q.length-1],ly=Q.length>4?Q[Q.length-5]:null;
+ let cov=`<p class="rkick">公司深度圖解｜${esc(ST[k].name)} ${k}</p><h2 class="rh">${esc(d.pos?d.pos[0]:'')}${d.pos?'：':''}${esc((d.pos&&d.pos[1])||'')}</h2><p class="rsub">${esc(d.sum||'')}</p>`;
+ if(x)cov+=`<div class="rsts">`+bigStat(`${qLab(x.d)} 營收`,yiR(x.rev)+' 億',ly?`年增 ${pctS((x.rev/ly.rev-1)*100)}`:'','')+bigStat(`${qLab(x.d)} 毛利率`,x.gm==null?'—':x.gm.toFixed(1)+'%','','')+bigStat(`${qLab(x.d)} EPS`,x.eps==null?'—':x.eps.toFixed(2)+' 元','','')+`</div>`;
+ cards.push(['',cov]);
+ if(d.prod)cards.push(['怎麼賺錢：主要產品',`<ol class="rflow">${d.prod.map(([a,b])=>`<li><b>${esc(a)}</b><span>${esc(b)}</span></li>`).join('')}</ol>`]);
+ if(d.cust)cards.push(['賣給誰：主要客戶',`<ul class="rgrid">${d.cust.map(([a,b])=>`<li><b>${esc(a)}</b><span>${esc(b)}</span></li>`).join('')}</ul><p class="rnote">客戶名稱多為媒體與法人報導，公司通常不具名。</p>`]);
+ if(d.tech)cards.push(['技術與競爭優勢',`<ul class="rgrid">${d.tech.map(([a,b])=>`<li><b>${esc(a)}</b><span>${esc(b)}</span></li>`).join('')}</ul>`]);
+ if(Q.length>=4){const s=Q.slice(-6),bars=(f,lab)=>{const v=s.map(f),m=Math.max(...v.filter(z=>z!=null),1),mn=Math.min(0,...v.filter(z=>z!=null));return`<div class="rmini"><b>${lab}</b><div class="rmb">${s.map((r,j)=>`<div><span class="num">${v[j]==null?'—':v[j].toFixed(1)}</span><i style="height:${v[j]==null?0:Math.max(2,(v[j]-mn)/(m-mn)*70)}px"${j===s.length-1?' class="on"':''}></i><small>${qLab(r.d).slice(2)}</small></div>`).join('')}</div></div>`};
+  cards.push(['近六季獲利能力',bars(r=>r.gm,'毛利率 %')+bars(r=>r.om,'營業利益率 %')+`<p class="rsrc">來源：公司財報（FinMind 整理）。</p>`])}
+ if(R&&R.tl&&R.tl.length)cards.push(['擴產與籌資時間軸',`<ol class="rtl">${R.tl.map(([a,b])=>`<li><b class="num">${esc(a)}</b><span>${esc(b)}</span></li>`).join('')}</ol>`]);
+ if(R&&R.pipe&&R.pipe.length)cards.push(['還在路上的產品線',R.pipe.map(([n,sg,no,w])=>{const si=STAGES.indexOf(sg);return`<div class="rpipe"><b>${esc(n)}</b><div class="rstg">${STAGES.map((z,j)=>`<span class="${j<=si?'on':''}">${z}</span>`).join('')}</div><p>${esc(no)}</p>${w?`<p class="rwatch">下一個觀察點：${esc(w)}</p>`:''}</div>`}).join('')+`<p class="rnote">進度依公司公開說法整理，不代表能否成功。</p>`]);
+ if(d.s)cards.push(['優勢、弱點、機會、威脅',`<div class="swot">${[['S','優勢',d.s],['W','弱點',d.w],['O','機會',d.o],['T','威脅',d.t]].map(([c,h,a])=>`<div class="${c}"><h4>${h}</h4><ul>${(a||[]).map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`).join('')}</div>`]);
+ cards.push(['資料來源',`<p class="rnote">公司定位、產品、客戶與優劣勢取自產業分頁的查證整理（${esc(d.ck||'')}）；財務數字取自公司財報；時間軸與產品線取自法說會報導。不構成投資建議。</p>`]);
+ const n=cards.length;return cards.map(([t,b],j)=>rCard(j+1,n,'深度圖解',t?esc(t):'',b,j?'':'rcover')).join('')}
+function renderRes(){const k=cur,box=$('#r-body');if(!k||!box)return;loadRes(k);
+ $$('#r-sub button').forEach(b=>b.setAttribute('aria-selected',b.dataset.r===RS.sub));
+ $('#r-intro').innerHTML=RS.sub==='call'?`<b>本站整理：法說解析</b><p${RS.intro?'':' class="clamp"'}>由本站整理的法人說明會解析。財務數字取自公司財報，公司說法取自法說會的公開報導並附上出處與日期；不含任何預測、推估、買賣評等或目標價。</p><button class="lnk" id="r-more">${RS.intro?'收合 ▲':'展開 ▼'}</button>`:
+  `<b>本站整理：深度圖解</b><p${RS.intro?'':' class="clamp"'}>這家公司做什麼、賣給誰、技術在哪、近幾季獲利能力，以及擴產和新產品走到哪一步。內容取自產業分頁的查證整理、財報與法說會報導，每段標註出處。</p><button class="lnk" id="r-more">${RS.intro?'收合 ▲':'展開 ▼'}</button>`;
+ $('#r-more').onclick=()=>{RS.intro=!RS.intro;renderRes()};
+ const R=RES[k];
+ if(R==='p'||(DEEP[k]===null&&deepL==null)){box.innerHTML='<p class="mut" style="margin-top:20px">載入中…</p>';$('#r-pick').innerHTML='';return}
+ if(RS.sub==='deep'){$('#r-pick').innerHTML='';const h=deepCards(k,R);box.innerHTML=h||`<p class="mut rnone">${isETF(k)?'ETF 沒有公司深度圖解。':'這家公司的深度圖解還沒做，目前先涵蓋題材裡的 125 家公司。'}</p>`;return}
+ if(!R||!R.calls||!R.calls.length){$('#r-pick').innerHTML='';box.innerHTML=`<p class="mut rnone">${isETF(k)?'ETF 沒有法說會。':'這家公司的法說會解析還沒做，目前先涵蓋題材裡的 125 家公司。'}</p>`;return}
+ RS.ci=Math.min(RS.ci,R.calls.length-1);
+ $('#r-pick').innerHTML=`<div class="mchips">${R.calls.map((c,j)=>`<button data-ci="${j}" aria-pressed="${!RS.trk&&j===RS.ci}">${c.d.replace(/-/g,'/')}</button>`).join('')}</div><button class="tg rtrkb" id="r-trk" aria-pressed="${RS.trk}">📈 季度軌跡</button>`;
+ $$('#r-pick [data-ci]').forEach(b=>b.onclick=()=>{RS.ci=+b.dataset.ci;RS.trk=false;renderRes()});
+ $('#r-trk').onclick=()=>{RS.trk=!RS.trk;renderRes()};
+ if(RS.trk){box.innerHTML=trackHTML(k,R);$('#r-trk-x').onclick=()=>{RS.trk=false;renderRes()};return}
+ box.innerHTML=callCards(k,R.calls[RS.ci],R.calls[RS.ci+1])}
+$('#r-sub').onclick=e=>{const b=e.target.closest('[data-r]');if(b){RS.sub=b.dataset.r;RS.trk=false;RS.intro=false;renderRes()}};
 $('#f-sub').addEventListener('click',e=>{const b=e.target.closest('[data-fs]');if(!b)return;FS.sub=b.dataset.fs;renderFin()});
 $('#f-body').addEventListener('click',e=>{const b=e.target.closest('[data-fm]');if(b){const[k,v]=b.dataset.fm.split(':');FS.mode[k]=v;FS.sel[k]=null;renderFin();return}
  const tr=e.target.closest('tr[data-ri]');if(tr){const id=tr.closest('.fcard').id.slice(3),c=FC[id];if(!c)return;const n=c.D.per.length;for(let i=0;i<n;i++)if(c.D.rsel(i)===+tr.dataset.ri){FS.sel[c.D.key]=i;fDraw(id);return}}});
