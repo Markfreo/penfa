@@ -21,11 +21,13 @@ import json
 import os
 import re
 import sys
+import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fetch_data import ROOT, QuotaExceeded, get, save  # noqa: E402
 from fetch_market import OT, TW, fetch, num, roc  # noqa: E402
 
+FIN_MIN = int(os.environ.get("FIN_MIN", "40"))  # 每次最多跑幾分鐘，避免超過排程時限
 FIN_N = int(os.environ.get("FIN_N", "140"))  # 每次幾檔（每檔 4 次請求，FinMind 免費額度每小時 600 次）
 MOPS_KEEP = 40
 CAT_RULES = [
@@ -168,8 +170,12 @@ def fin():
     todo = todo[:FIN_N]
     print(f"季報：缺 {len(need)} 檔、需更新 {len(stale)} 檔，這次處理 {len(todo)} 檔")
     ok = 0
+    t0 = time.time()
     try:
         for i, c in enumerate(todo, 1):
+            if time.time() - t0 > FIN_MIN * 60:
+                print(f"已跑 {FIN_MIN} 分鐘，先停在這裡，下次繼續")
+                break
             r = fin_one(c, FIN_START)
             if r is None:
                 continue

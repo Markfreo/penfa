@@ -33,7 +33,7 @@ from fetch_data import ROOT, save  # noqa: E402
 D = os.path.join(ROOT, "data", "chip")
 KEEP = int(os.environ.get("CHIP_KEEP", "130"))
 DAYS = int(os.environ.get("CHIP_DAYS", "130"))
-NEW = int(os.environ.get("CHIP_NEW", "25"))
+NEW = int(os.environ.get("CHIP_NEW", "20"))
 H_KEEP = 26
 UA = {"User-Agent": "Mozilla/5.0 (penfa data bot)", "Accept": "application/json,text/csv,*/*"}
 
@@ -44,7 +44,7 @@ def get(url, raw=False):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
                 b = r.read()
-            time.sleep(2.2)  # 證交所要求放慢查詢速度
+            time.sleep(3.2)  # 證交所查太快會被暫時擋下
             if raw:
                 return b
             return json.loads(b.decode("utf-8-sig"))
@@ -77,8 +77,13 @@ def day(d):
     if t86 is None:
         return None
     if t86.get("stat") != "OK" or not t86.get("data"):
-        # 沒開市或還沒公布：用當天收盤資料判斷是否有開市
-        return {} if d < dt.date.today() else None
+        # 沒開市或還沒公布；過去的日子再用融資融券確認一次，兩份都沒有才當作沒開市
+        if d >= dt.date.today():
+            return None
+        mg0 = get(f"{tw}/marginTrading/MI_MARGN?date={ymd}&selectType=ALL&response=json")
+        if mg0 is None:
+            return None
+        return {} if mg0.get("stat") != "OK" else None
     rows = {}
     for r in t86["data"]:
         c = r[0].strip()
@@ -212,7 +217,9 @@ def main():
             rows = day(d)
             new += 1
             if rows is None:
-                print(f"{d} 資料還沒齊，下次再試")
+                print(f"{d} 資料還沒齊或抓取失敗，這次先停，下次再試")
+                if d < today:
+                    break
             elif not rows:
                 print(f"{d} 沒有開市")
                 done.add(d.isoformat())
