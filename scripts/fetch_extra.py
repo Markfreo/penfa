@@ -1,0 +1,155 @@
+"""個股頁「基本」分頁用的資料。
+
+用法：
+  python scripts/fetch_extra.py daily        公司基本資料＋重大訊息（證交所、櫃買中心開放資料，每次執行都跑）
+  FINMIND_TOKEN=… python scripts/fetch_extra.py fin   季報（FinMind，分批輪流更新）
+
+輸出：
+  data/company.json         {代號: [董事長, 總部, 成立年, 網址, 已發行股數]}
+  data/mops/<代號>.json      {"u": 更新日, "a": [[日期, 時間, 主旨, 類別, 說明], …]}，新的在前
+  data/fin/<代號>.json       {"u": 檢查日, "q": [[季底日, 營收, 毛利, 營業利益, 業外, 稅前, 所得稅, 稅後, EPS, 應收帳款, 存貨, 累計營業現金流], …]}
+                             金額單位：千元；營業現金流為當年度累計（財報原樣）
+開放資料的重大訊息只提供最近一個營業日，所以每天累積，不回補過去。
+"""
+import datetime as dt
+import glob
+import json
+import os
+import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from fetch_data import ROOT, QuotaExceeded, get, save  # noqa: E402
+from fetch_market import OT, TW, fetch, num, roc  # noqa: E402
+
+FIN_N = int(os.environ.get("FIN_N", "180"))  # 每次幾檔（每檔 3 次請求，FinMind 免費額度每小時 600 次）
+MOPS_KEEP = 40
+CAT_RULES = [
+    ("澄清回應", r"澄清|媒體報導|報導|回應|說明.*新聞"),
+    ("財務數據", r"營收|財務報告|財報|自結|盈餘|股利|配息|除息|除權|每股|損益|背書保證|資金貸與|財務預測"),
+    ("重大事件", r"取得|處分|建廠|擴廠|廠房|投資|合併|收購|分割|訴訟|契約|簽訂|增資|減資|私募|公司債|設備|停工|災|罰|更名"),
+    ("公司治理", r"董事|股東|法說|說明會|經理人|會計師|稽核|章程|審計委員|薪資報酬|發言人|庫藏股|主管"),
+]
+
+
+def cat_of(subject):
+    for name, pat in CAT_RULES:
+        if re.search(pat, subject):
+            return name
+    return "重大事件"
+
+
+def hhmm(t):
+    t = str(t).strip().zfill(6)
+    return f"{t[:2]}:{t[2:4]}"
+
+
+def daily():
+    os.makedirs(os.path.join(ROOT, "data", "mops"), exist_ok=True)
+    # 1) 公司基本資料
+    comp = {}
+    for d in fetch(f"{TW}/opendata/t187ap03_L"):
+        y = str(d.get("成立日期", "")).strip()
+        comp[d["公司代號"].strip()] = [d.get("董事長", "").strip(), d.get("住址", "").strip(), y[:4] if len(y) == 8 else "",
+                                    d.get("網址", "").strip(), int(num(d.get("已發行普通股數或TDR原股發行股數")) or 0)]
+    for d in fetch(f"{OT}/mopsfin_t187ap03_O"):
+        y = str(d.get("DateOfIncorporation", "")).strip()
+        comp[d["SecuritiesCompanyCode"].strip()] = [d.get("Chairman", "").strip(), d.get("Address", "").strip(), y[:4] if len(y) == 8 else "",
+                                                 d.get("WebAddress", "").strip(), int(num(d.get("IssueShares")) or 0)]
+    save(os.path.join(ROOT, "data", "company.json"), comp)
+
+    # 2) 重大訊息：累積到每檔的檔案
+    rows = []
+    for d in fetch(f"{TW}/opendata/t187ap04_L"):
+        rows.append((d["公司代號"].strip(), d.get("發言日期"), d.get("發言時間"), d.get("主旨 ") or d.get("主旨") or "", d.get("說明", "")))
+    for d in fetch(f"{OT}/mopsfin_t187ap04_O"):
+        rows.append((d["SecuritiesCompanyCode"].strip(), d.get("發言日期"), d.get("發言時間"), d.get("主旨", ""), d.get("說明", "")))
+    by = {}
+    for code, day, tm, subj, body in rows:
+        day = roc(day)
+        if not day:
+            continue
+        subj = re.sub(r"\s+", " ", str(subj)).strip()
+        body = re.sub(r"[ \t]*\r?\n", "\n", str(body)).strip()
+        by.setdefault(code, []).append([day, hhmm(tm), subj, cat_of(subj), body])
+    today = dt.date.today().isoformat()
+    cut = (dt.date.today() - dt.timedelta(days=365)).isoformat()
+    for code, new in by.items():
+        p = os.path.join(ROOT, "data", "mops", f"{code}.json")
+        old = json.load(open(p, encoding="utf-8"))["a"] if os.path.exists(p) else []
+        seen, out = set(), []
+        for a in sorted(new + old, key=lambda a: (a[0], a[1]), reverse=True):
+            key = (a[0], a[1], a[2])
+            if key in seen or a[0] < cut:
+                continue
+            seen.add(key)
+            out.append(a)
+        save(p, {"u": today, "a": out[:MOPS_KEEP]})
+    print(f"公司基本資料 {len(comp)} 家；重大訊息 {len(rows)} 則（{len(by)} 家）")
+
+
+def fin_one(code, start):
+    inc = get("TaiwanStockFinancialStatements", code, start)
+    if inc is None:
+        return None
+    bal = get("TaiwanStockBalanceSheet", code, start) or []
+    cf = get("TaiwanStockCashFlowsStatement", code, start) or []
+    q = {}
+    for rows, keys in ((inc, {"Revenue": 1, "GrossProfit": 2, "OperatingIncome": 3, "TotalNonoperatingIncomeAndExpense": 4,
+                              "PreTaxIncome": 5, "TAX": 6, "IncomeAfterTaxes": 7, "EPS": 8}),
+                       (bal, {"AccountsReceivableNet": 9, "Inventories": 10}),
+                       (cf, {"CashFlowsFromOperatingActivities": 11})):
+        for r in rows:
+            i = keys.get(r["type"])
+            if i is None:
+                continue
+            row = q.setdefault(r["date"], [r["date"]] + [None] * 11)
+            v = r["value"]
+            row[i] = round(v, 2) if i == 8 else round(v / 1000)
+    return [q[k] for k in sorted(q)][-8:]
+
+
+def stale_days(today):
+    # 財報公布期（3–5、8、11 月）每 5 天重抓一次，其他時間 30 天
+    return 5 if today.month in (3, 4, 5, 8, 11) else 30
+
+
+def fin():
+    d = os.path.join(ROOT, "data", "fin")
+    os.makedirs(d, exist_ok=True)
+    uni = json.load(open(os.path.join(ROOT, "data", "universe.json"), encoding="utf-8"))["s"]
+    codes = [c for c, _, _, ind in uni if ind != "ETF" and not c.startswith("00")]
+    today = dt.date.today()
+    lim = stale_days(today)
+    need, stale = [], []
+    for c in codes:
+        p = os.path.join(d, f"{c}.json")
+        if not os.path.exists(p):
+            need.append(c)
+            continue
+        u = json.load(open(p, encoding="utf-8")).get("u", "2000-01-01")
+        age = (today - dt.date.fromisoformat(u)).days
+        if age >= lim:
+            stale.append((age, c))
+    todo = need + [c for _, c in sorted(stale, reverse=True)]
+    todo = todo[:FIN_N]
+    start = f"{today.year - 2}-01-01"
+    print(f"季報：缺 {len(need)} 檔、需更新 {len(stale)} 檔，這次處理 {len(todo)} 檔")
+    ok = 0
+    try:
+        for i, c in enumerate(todo, 1):
+            q = fin_one(c, start)
+            if q is None:
+                continue
+            save(os.path.join(d, f"{c}.json"), {"u": today.isoformat(), "q": q})
+            ok += 1
+            if i % 40 == 0:
+                print(f"  {i}/{len(todo)}")
+    except QuotaExceeded as e:
+        print(f"::warning::FinMind 額度用完（{e}），這次完成 {ok} 檔，下次繼續")
+    print(f"季報完成 {ok} 檔，目前共 {len(glob.glob(os.path.join(d, '*.json')))} 檔")
+
+
+if __name__ == "__main__":
+    mode = sys.argv[1] if len(sys.argv) > 1 else "daily"
+    (fin if mode == "fin" else daily)()
