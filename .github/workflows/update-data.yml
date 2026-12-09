@@ -9,9 +9,9 @@ on:
   workflow_dispatch:
     inputs:
       batch:
-        description: "要跑哪一批（1＝題材 125 家，2＝其餘概念股，3＝全部上市櫃與 ETF，4＝季報與籌碼，5＝只跑籌碼）"
+        description: "要跑哪一批（1＝題材 125 家，2＝其餘概念股，3＝全部上市櫃與 ETF，4＝季報與籌碼，5＝只跑籌碼，6＝只跑新聞）"
         type: choice
-        options: ["3", "2", "1", "4", "5"]
+        options: ["3", "2", "1", "4", "5", "6"]
         default: "3"
   push:
     branches: [main]
@@ -36,7 +36,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: 抓資料
-        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.batch == '5') }}
+        if: ${{ !(github.event_name == 'workflow_dispatch' && (inputs.batch == '5' || inputs.batch == '6')) }}
         env:
           FINMIND_TOKEN: ${{ secrets.FINMIND_TOKEN }}
           BATCH: ${{ github.event_name == 'workflow_dispatch' && inputs.batch || (github.event.schedule == '23 7 * * 1-5' && '1' || github.event.schedule == '23 9 * * 1-5' && '2' || github.event.schedule == '23 13-21 * * *' && '4' || '3') }}
@@ -45,7 +45,7 @@ jobs:
           elif [ "$BATCH" = "3" ]; then python scripts/fetch_market.py
           else python scripts/fetch_data.py "$BATCH"; fi
       - name: 公司基本資料與重大訊息
-        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.batch == '5') }}
+        if: ${{ !(github.event_name == 'workflow_dispatch' && (inputs.batch == '5' || inputs.batch == '6')) }}
         continue-on-error: true
         run: python scripts/fetch_extra.py daily
       - name: 有變動就提交
@@ -77,4 +77,25 @@ jobs:
           git add data/chip
           if git diff --cached --quiet; then echo "資料沒有變動"; exit 0; fi
           git commit -m "chore: 更新籌碼資料 $(TZ=Asia/Taipei date +%F)"
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 10; done
+
+  news:
+    # 新聞（Google 新聞 RSS）：下午第 1 批與夜間每小時那幾次排程、手動 6 才跑
+    if: ${{ github.event.schedule == '23 7 * * 1-5' || github.event.schedule == '23 13-21 * * *' || (github.event_name == 'workflow_dispatch' && inputs.batch == '6') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 抓新聞
+        run: python scripts/fetch_news.py
+      - name: 有變動就提交
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/news
+          if git diff --cached --quiet; then echo "資料沒有變動"; exit 0; fi
+          git commit -m "chore: 更新新聞 $(TZ=Asia/Taipei date +%F)"
           for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 10; done

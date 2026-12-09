@@ -199,6 +199,24 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
 .tfig{height:620px}@media(max-width:600px){.tfig{height:540px}}
 .rvl{display:flex;flex-wrap:wrap;gap:2px 12px;width:100%;font-size:13px}.rvl i,.rvd{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:4px}
 #t-river .fchart{touch-action:pan-y}
+/* news tab */
+.nhd{display:flex;justify-content:space-between;align-items:center;margin:4px 0 12px}
+.nsb{border:2px solid var(--ink);background:var(--bg);color:var(--ink);padding:6px 12px;font:inherit;font-weight:700;cursor:pointer}
+.nlist{list-style:none;margin:0;padding:0}
+.nlist li{border-top:1px solid var(--line,#ddd)}.nlist li:last-child{border-bottom:1px solid var(--line,#ddd)}
+.nlist a{display:flex;gap:12px;justify-content:space-between;padding:14px 2px;color:inherit;text-decoration:none}
+.nlist a:hover .nt,.nlist a:focus-visible .nt{text-decoration:underline}
+.nt{display:block;font-weight:700;font-size:16px;line-height:1.5}
+.nm{display:block;margin-top:4px;font-size:13px;color:var(--mut,#666)}
+.nx{flex:none;color:var(--mut,#666);font-size:14px;padding-top:3px}
+#n-more button{display:block;width:100%;margin:14px 0;padding:12px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+.nsl{list-style:none;margin:8px 0;padding:0;max-height:55vh;overflow:auto}
+.nsl label{display:flex;align-items:center;gap:10px;padding:9px 2px;border-bottom:1px solid var(--line,#ddd);cursor:pointer}
+.nsl input{width:18px;height:18px;accent-color:var(--ink)}
+.nsl span{flex:1}.nsl b{font-weight:400;color:var(--mut,#666)}
+.nsf{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.nsf button{padding:10px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+.nsf .pri{background:var(--ink);color:var(--bg)}
 /* research tab */
 .rintro{border:1px solid var(--line);padding:12px 14px;margin-top:14px;font-size:14px}.rintro b{font-size:15px}.rintro p{margin:6px 0 2px;color:var(--mut);line-height:1.7}.rintro p.clamp{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .lnk{border:0;background:none;padding:0;min-height:32px;color:var(--mut);font-size:13px;text-decoration:underline}
@@ -398,7 +416,18 @@ footer{border-top:3px solid var(--ink)}
    <div class="out" id="ai-out"></div></div>
  </div>
 
- <div class="tp" data-tab="news" role="tabpanel" hidden><p class="todo">相關新聞內容規劃中。</p></div>
+ <div class="tp" data-tab="news" role="tabpanel" hidden>
+  <div class="nhd"><span class="mut" id="n-cnt"></span><button type="button" class="nsb" id="n-src">⚙ 新聞來源</button></div>
+  <ul class="nlist" id="n-list"></ul>
+  <div id="n-more"></div>
+  <p class="note">本站僅彙整公開新聞的標題、來源與時間，並提供原文連結，內容與權利歸原作者所有；不保證即時、正確或完整，也不構成投資建議。</p>
+  <dialog class="tset" id="n-dlg" aria-labelledby="n-dh">
+   <div class="tsh"><h2 id="n-dh">新聞來源</h2><button type="button" class="tx" id="n-x" aria-label="關閉">✕</button></div>
+   <p class="note">取消勾選不想看的來源，設定會套用到所有公司。右邊數字是這家公司的新聞則數。</p>
+   <ul class="nsl" id="n-sl"></ul>
+   <div class="nsf"><button type="button" id="n-all">全部顯示</button><button type="button" class="pri" id="n-ok">完成</button></div>
+  </dialog>
+ </div>
 
  <div class="swl" id="s-wl"></div>
 
@@ -886,7 +915,7 @@ function showTab(x){const v=visT();if(!v.includes(x))x=v.includes(TS.home)?TS.ho
  $('#s-tabs').innerHTML=v.map(t=>`<button role="tab" type="button" data-tb="${t}" aria-selected="${t===x}" tabindex="${t===x?0:-1}">${TN[t]}</button>`).join('');
  $$('#v-stock .tp').forEach(p=>p.hidden=p.dataset.tab!==x);
  const c=$('#s-tabs'),b=c.querySelector('[aria-selected=true]');if(b)c.scrollLeft=b.offsetLeft-c.clientWidth/2+b.offsetWidth/2;
- if(x==='tech'){syncCtl();st.sub==='k'?draw():renderRiver()}if(x==='fin')renderFin();if(x==='chip'){loadChip(cur);renderChip()}if(x==='res')renderRes()}
+ if(x==='tech'){syncCtl();st.sub==='k'?draw():renderRiver()}if(x==='fin')renderFin();if(x==='chip'){loadChip(cur);renderChip()}if(x==='res')renderRes();if(x==='news')renderNews()}
 const hh=()=>$('header').offsetHeight;
 const setHH=()=>document.documentElement.style.setProperty('--hh',hh()+'px');setHH();addEventListener('resize',setHH);
 const tabTop=()=>$('#s-tab0').getBoundingClientRect().top;
@@ -1263,6 +1292,29 @@ function renderRes(){const k=cur,box=$('#r-body');if(!k||!box)return;loadRes(k);
  if(RS.trk){box.innerHTML=trackHTML(k,R);$('#r-trk-x').onclick=()=>{RS.trk=false;renderRes()};return}
  box.innerHTML=callCards(k,R.calls[RS.ci],R.calls[RS.ci+1])}
 $('#r-sub').onclick=e=>{const b=e.target.closest('[data-r]');if(b){RS.sub=b.dataset.r;RS.trk=false;RS.intro=false;renderRes()}};
+/* news tab */
+const NEWS={};let NH=[];try{NH=JSON.parse(localStorage.getItem('penfa-news-hide')||'[]')}catch(e){}
+const saveNH=()=>{try{localStorage.setItem('penfa-news-hide',JSON.stringify(NH))}catch(e){}};
+const NS={k:null,n:20};
+function loadNews(k){if(k in NEWS)return;NEWS[k]='p';getJ(`data/news/${k}.json`).then(j=>{NEWS[k]=j;if(cur===k&&tab==='news')renderNews()})}
+function nTime(s){const y=+s.slice(0,4),m=+s.slice(5,7),d=+s.slice(8,10),h=+s.slice(11,13),mi=s.slice(14,16);
+ return `${y!==new Date().getFullYear()?y+'/':''}${m}/${d} ${h<12?'上午':'下午'}${String(h%12||12).padStart(2,'0')}:${mi}`}
+function renderNews(){const k=cur;if(!k)return;loadNews(k);if(NS.k!==k){NS.k=k;NS.n=20}
+ const J=NEWS[k],L=$('#n-list');
+ if(J==='p'){$('#n-cnt').textContent='';L.innerHTML='<li class="mut" style="padding:14px 0">讀取中…</li>';$('#n-more').innerHTML='';return}
+ if(!J||!J.a||!J.a.length){$('#n-cnt').textContent='共 0 則';L.innerHTML=`<li class="mut" style="padding:14px 0">${J?'近一年沒有找到這檔的相關新聞。':'這檔的新聞還沒抓到，系統每天會輪流補上。'}</li>`;$('#n-more').innerHTML='';$('#n-src').hidden=!J;return}
+ $('#n-src').hidden=false;
+ const hid=new Set(NH),a=J.a.filter(x=>!hid.has(x[2]));
+ $('#n-cnt').textContent=`共 ${a.length} 則`+(a.length<J.a.length?`（已隱藏 ${J.a.length-a.length} 則）`:'');
+ L.innerHTML=a.slice(0,NS.n).map(([t,ti,s,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener noreferrer"><span><span class="nt">${esc(ti)}</span><span class="nm">${esc(s)} · ${nTime(t)}</span></span><span class="nx" aria-hidden="true">↗</span></a></li>`).join('')||'<li class="mut" style="padding:14px 0">勾選的來源都沒有新聞，可在「新聞來源」打開更多來源。</li>';
+ const r=a.length-NS.n;$('#n-more').innerHTML=r>0?`<button type="button" id="n-mb">顯示更多（還有 ${r} 則）</button>`:''}
+function renderNsl(){const J=NEWS[cur];if(!J||!J.a)return;const c={};J.a.forEach(x=>c[x[2]]=(c[x[2]]||0)+1);
+ const hid=new Set(NH);$('#n-sl').innerHTML=Object.entries(c).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).map(([s,n])=>`<li><label><input type="checkbox" data-s="${esc(s)}"${hid.has(s)?'':' checked'}><span>${esc(s)}</span><b class="num">${n}</b></label></li>`).join('')}
+$('#n-more').addEventListener('click',e=>{if(e.target.id==='n-mb'){NS.n+=20;renderNews()}});
+$('#n-src').addEventListener('click',()=>{renderNsl();$('#n-dlg').showModal()});
+$('#n-sl').addEventListener('change',e=>{const s=e.target.dataset.s;if(s==null)return;NH=NH.filter(x=>x!==s);if(!e.target.checked)NH.push(s);saveNH();renderNews()});
+$('#n-all').addEventListener('click',()=>{NH=[];saveNH();renderNsl();renderNews()});
+$('#n-ok').addEventListener('click',()=>$('#n-dlg').close());$('#n-x').addEventListener('click',()=>$('#n-dlg').close());
 $('#f-sub').addEventListener('click',e=>{const b=e.target.closest('[data-fs]');if(!b)return;FS.sub=b.dataset.fs;renderFin()});
 $('#f-body').addEventListener('click',e=>{const b=e.target.closest('[data-fm]');if(b){const[k,v]=b.dataset.fm.split(':');FS.mode[k]=v;FS.sel[k]=null;renderFin();return}
  const tr=e.target.closest('tr[data-ri]');if(tr){const id=tr.closest('.fcard').id.slice(3),c=FC[id];if(!c)return;const n=c.D.per.length;for(let i=0;i<n;i++)if(c.D.rsel(i)===+tr.dataset.ri){FS.sel[c.D.key]=i;fDraw(id);return}}});
