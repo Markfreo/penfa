@@ -4,13 +4,14 @@ on:
   schedule:
     - cron: "23 7 * * 1-5" # 第 1 批：台灣時間平日 15:23，題材 125 家＋指數
     - cron: "23 9 * * 1-5" # 第 2 批：台灣時間平日 17:23，其餘概念股（FinMind 每小時 600 次額度）
+    - cron: "23 11 * * 1-5" # 第 3 批：台灣時間平日 19:23，全部上市櫃與 ETF（證交所、櫃買開放資料＋補 K 線歷史）
   workflow_dispatch:
     inputs:
       batch:
-        description: "要跑哪一批（1＝題材 125 家，2＝其餘概念股）"
+        description: "要跑哪一批（1＝題材 125 家，2＝其餘概念股，3＝全部上市櫃與 ETF）"
         type: choice
-        options: ["2", "1"]
-        default: "2"
+        options: ["3", "2", "1"]
+        default: "3"
   push:
     branches: [main]
     paths:
@@ -33,11 +34,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: 從 FinMind 抓資料
+      - name: 抓資料
         env:
           FINMIND_TOKEN: ${{ secrets.FINMIND_TOKEN }}
-          BATCH: ${{ github.event_name == 'workflow_dispatch' && inputs.batch || (github.event.schedule == '23 7 * * 1-5' && '1' || '2') }}
-        run: python scripts/fetch_data.py "$BATCH"
+          BATCH: ${{ github.event_name == 'workflow_dispatch' && inputs.batch || (github.event.schedule == '23 7 * * 1-5' && '1' || github.event.schedule == '23 9 * * 1-5' && '2' || '3') }}
+        run: |
+          if [ "$BATCH" = "3" ]; then python scripts/fetch_market.py; else python scripts/fetch_data.py "$BATCH"; fi
       - name: 有變動就提交
         run: |
           git config user.name "github-actions[bot]"

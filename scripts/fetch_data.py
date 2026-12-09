@@ -121,10 +121,9 @@ def main(batch):
     sp = os.path.join(ROOT, "data", "summary.json")
     if os.path.exists(sp):
         old = json.load(open(sp, encoding="utf-8"))
-    keep = set(theme) | set(extra)
-    # 先沿用上一次的資料，這一批抓到的再覆蓋；另一批的股票就不會被洗掉
+    # 先沿用上一次的資料，這一批抓到的再覆蓋；其他批（含全市場）的股票就不會被洗掉
     summary = {"date": None, "generated": dt.datetime.utcnow().isoformat(timespec="seconds") + "Z",
-               "stocks": {k: v for k, v in old.get("stocks", {}).items() if k in keep},
+               "stocks": dict(old.get("stocks", {})),
                "index": old.get("index", {})}
 
     ok = 0
