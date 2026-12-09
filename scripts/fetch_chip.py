@@ -10,7 +10,7 @@
 
 輸出 data/chip/<代號>.json：
   "u": 更新日
-  "d": [[日期, 外資買, 外資賣, 投信買, 投信賣, 自營買, 自營賣, 融資餘額, 融券餘額, 借券賣出餘額, 借券當日賣出, 借券當日還券, 外資持股, 外資持股比率%], …]
+  "d": [[日期, 外資買進, 外資買賣超, 投信買進, 投信買賣超, 自營買進, 自營買賣超, 融資餘額, 融券餘額, 借券賣出餘額, 借券當日賣出, 借券當日還券, 外資持股, 外資持股比率%], …]
        單位：張；外資含外資自營商；自營商含自行買賣與避險；最近 CHIP_KEEP 個交易日
   "h": [[週資料日, [各級人數 ×15], [各級占比% ×15]], …]   集保股權分散 15 級，最近 26 週
   "ins": {"m": 資料年月, "p": [[姓名, 職稱, 目前持股(股), 選任時持股(股), 設質比例%], …]}
@@ -82,8 +82,8 @@ def day(d):
     rows = {}
     for r in t86["data"]:
         c = r[0].strip()
-        rows[c] = [lot(n(r[2]) + n(r[5])), lot(n(r[3]) + n(r[6])), lot(r[8]), lot(r[9]),
-                   lot(n(r[12]) + n(r[15])), lot(n(r[13]) + n(r[16])), None, None, None, None, None, None, None]
+        rows[c] = [lot(n(r[2]) + n(r[5])), lot(n(r[4]) + n(r[7])), lot(r[8]), lot(r[10]),
+                   lot(n(r[12]) + n(r[15])), lot(r[11]), None, None, None, None, None, None, None]
     o3 = get(f"{ot}/insti/dailyTrade?type=Daily&sect=EW&date={slash}&response=json")
     mg = get(f"{tw}/marginTrading/MI_MARGN?date={ymd}&selectType=ALL&response=json")
     sb = get(f"{tw}/marginTrading/TWT93U?date={ymd}&response=json")
@@ -100,7 +100,7 @@ def day(d):
     if not (o3d and mgd and sbd and omd and osd):
         return None
     for r in o3d:
-        rows[r[0].strip()] = [lot(r[8]), lot(r[9]), lot(r[11]), lot(r[12]), lot(r[20]), lot(r[21]), None, None, None, None, None, None, None]
+        rows[r[0].strip()] = [lot(r[8]), lot(r[10]), lot(r[11]), lot(r[13]), lot(r[20]), lot(r[22]), None, None, None, None, None, None, None]
     for data, im, is_ in ((mgd, 6, 12), (omd, 6, 14)):
         for r in data:
             x = rows.get(r[0].strip())
