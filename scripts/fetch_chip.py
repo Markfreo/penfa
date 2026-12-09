@@ -67,6 +67,9 @@ def lot(s):
     return round(n(s) / 1000)
 
 
+PARTIAL = set()  # 只有三大法人、資券還沒公布的日子（不記入 _dates.json，下次重抓）
+
+
 def day(d):
     """回傳 {代號: [外資買, 外資賣, 投信買, 投信賣, 自營買, 自營賣, 融資, 融券, 借券餘額, 借券賣出, 借券還券]}；
     沒開市回傳 {}，資料還沒出來或抓失敗回傳 None。"""
@@ -96,14 +99,23 @@ def day(d):
     osb = get(f"{ot}/margin/sbl?date={slash}&response=json")
     try:
         o3d = o3["tables"][0]["data"]
+    except Exception:
+        return None
+    if not o3d:
+        return None
+    try:
         mgd = [t for t in mg["tables"] if "代號" in (t.get("fields") or [])][0]["data"]
         sbd = sb["data"]
         omd = om["tables"][0]["data"]
         osd = osb["tables"][0]["data"]
     except Exception:
-        return None
-    if not (o3d and mgd and sbd and omd and osd):
-        return None
+        mgd = sbd = omd = osd = None
+    if not (mgd and sbd and omd and osd):
+        # 三大法人通常下午就公布，融資融券、借券要到晚上；當天先存法人，資券留空，下次再補
+        if d < dt.date.today():
+            return None
+        mgd = sbd = omd = osd = []
+        PARTIAL.add(d.isoformat())
     for r in o3d:
         rows[r[0].strip()] = [lot(r[8]), lot(r[10]), lot(r[11]), lot(r[13]), lot(r[20]), lot(r[22]), None, None, None, None, None, None, None]
     for data, im, is_ in ((mgd, 6, 12), (omd, 6, 14)):
@@ -230,9 +242,12 @@ def main():
                         continue
                     j = F(c)
                     j["d"] = [r for r in j["d"] if r[0] != ds] + [[ds] + x]
-                done.add(ds)
+                if ds in PARTIAL:
+                    print(f"{d} 先收錄三大法人 {len(rows)} 檔，融資融券與借券還沒公布，下次補")
+                else:
+                    done.add(ds)
+                    print(f"{d} 收錄 {len(rows)} 檔")
                 got += 1
-                print(f"{d} 收錄 {len(rows)} 檔")
         elif d.isoformat() in done and d.weekday() < 5:
             got += 1
         d -= dt.timedelta(days=1)
