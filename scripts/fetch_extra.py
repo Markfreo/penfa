@@ -13,6 +13,8 @@
                               "dv": [[所屬年度, 現金股利, 股票股利, 發放次數], …]}
                              2016 年起；金額單位千元；營業現金流與資本支出為當年度累計（財報原樣），資本支出記正數
                              股利的所屬年度是盈餘年度（例如 114 年度盈餘在 2026 年發放，記為 2025）
+                              "w": [[週最後交易日, 開, 高, 低, 收, 量(張)], …] 近 5 年週 K
+                              "m": [[年月, 開, 高, 低, 收, 量(張)], …] 2016 年起月 K（技術分頁的長週期與本益比河流圖用）
 開放資料的重大訊息只提供最近一個營業日，所以每天累積，不回補過去。
 """
 import datetime as dt
@@ -28,7 +30,7 @@ from fetch_data import ROOT, QuotaExceeded, get, save  # noqa: E402
 from fetch_market import OT, TW, fetch, num, roc  # noqa: E402
 
 FIN_MIN = int(os.environ.get("FIN_MIN", "40"))  # 每次最多跑幾分鐘，避免超過排程時限
-FIN_N = int(os.environ.get("FIN_N", "140"))  # 每次幾檔（每檔 4 次請求，FinMind 免費額度每小時 600 次）
+FIN_N = int(os.environ.get("FIN_N", "115"))  # 每次幾檔（每檔 5 次請求，FinMind 免費額度每小時 600 次）
 MOPS_KEEP = 40
 CAT_RULES = [
     ("澄清回應", r"澄清|媒體報導|報導|回應|說明.*新聞"),
@@ -94,7 +96,7 @@ def daily():
     print(f"公司基本資料 {len(comp)} 家；重大訊息 {len(rows)} 則（{len(by)} 家）")
 
 
-FIN_V = 2
+FIN_V = 3
 FIN_START = "2016-01-01"
 
 
@@ -105,6 +107,7 @@ def fin_one(code, start):
     bal = get("TaiwanStockBalanceSheet", code, start) or []
     cf = get("TaiwanStockCashFlowsStatement", code, start) or []
     dv = get("TaiwanStockDividend", code, start) or []
+    px = get("TaiwanStockPrice", code, start) or []
     q = {}
     for rows, keys in ((inc, {"Revenue": 1, "GrossProfit": 2, "OperatingIncome": 3, "TotalNonoperatingIncomeAndExpense": 4,
                               "PreTaxIncome": 5, "TAX": 6, "IncomeAfterTaxes": 7, "EPS": 8,
@@ -119,7 +122,30 @@ def fin_one(code, start):
             row = q.setdefault(r["date"], [r["date"]] + [None] * 18)
             v = r["value"]
             row[i] = round(v, 2) if i == 8 else abs(round(v / 1000)) if i == 18 else round(v / 1000)
-    return [q[k] for k in sorted(q)], dividends(dv)
+    return [q[k] for k in sorted(q)], dividends(dv), *long_bars(px)
+
+
+def long_bars(rows):
+    """日 K 合成週 K（近 5 年）與月 K（全部）。"""
+    w, m = {}, {}
+    cut = (dt.date.today() - dt.timedelta(days=5 * 366)).isoformat()
+    for r in sorted(rows, key=lambda r: r["date"]):
+        c = r.get("close")
+        if not c:
+            continue
+        d = r["date"]
+        o, h, l, v = r.get("open") or c, r.get("max") or c, r.get("min") or c, round((r.get("Trading_Volume") or 0) / 1000)
+        y, wk, _ = dt.date.fromisoformat(d).isocalendar()
+        for bag, key, keep in ((w, (y, wk), d >= cut), (m, d[:7], True)):
+            if not keep:
+                continue
+            b = bag.get(key)
+            if b is None:
+                bag[key] = [d, o, h, l, c, v]
+            else:
+                b[0], b[2], b[3], b[4], b[5] = d, max(b[2], h), min(b[3], l), c, b[5] + v
+    mm = [[k] + b[1:] for k, b in sorted(m.items())]
+    return [w[k] for k in sorted(w)], mm
 
 
 def dividends(rows):
@@ -179,7 +205,7 @@ def fin():
             r = fin_one(c, FIN_START)
             if r is None:
                 continue
-            save(os.path.join(d, f"{c}.json"), {"u": today.isoformat(), "v": FIN_V, "q": r[0], "dv": r[1]})
+            save(os.path.join(d, f"{c}.json"), {"u": today.isoformat(), "v": FIN_V, "q": r[0], "dv": r[1], "w": r[2], "m": r[3]})
             ok += 1
             if i % 40 == 0:
                 print(f"  {i}/{len(todo)}")
