@@ -203,6 +203,20 @@ body{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
 .sw i{position:absolute;inset:0;border-radius:13px;background:var(--line);pointer-events:none;transition:background .15s}.sw i::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:var(--bg);transition:transform .15s}
 .sw input:checked+i{background:var(--ink)}.sw input:checked+i::after{transform:translateX(20px)}.sw input:focus-visible+i{outline:3px solid var(--up);outline-offset:2px}
 .tsf{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.tsf .note{flex:1;min-width:14em;margin:0}
+.icard{border:1.5px solid var(--ink);margin-top:10px}
+.ihd{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px;border-left:6px solid var(--up)}
+.ihd.mid{border-left-color:#c77d12}.ihd.low{border-left-color:var(--mut)}
+.ihd h3{margin:0;font-size:20px}.ihd h3 a,.ihd h3 button{color:inherit;text-decoration:none;border:0;background:none;padding:0;min-height:0;font:inherit;cursor:pointer}
+.ihd .tier{display:inline-block;margin-top:4px;font-size:13px;color:var(--mut);border:1px solid var(--line);padding:0 6px}
+.rel{flex:none;font-weight:700;font-size:14px;padding:6px 12px;background:var(--up);color:#fff}.rel.mid{background:#c77d12}.rel.low{background:var(--mut)}
+.isec{padding:12px 16px;border-top:1px solid var(--line)}
+.isec h4{margin:0 0 6px;font-size:14px;color:var(--mut);font-weight:600}
+.isec ul{margin:0;padding-left:1.2em}.isec li{margin:3px 0}
+.isec dl{margin:0}.isec dt{font-weight:700;margin-top:8px}.isec dt:first-child{margin-top:0}.isec dd{margin:2px 0 0;color:var(--mut);font-size:15px}
+.swot{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0}
+.swot>div{padding:12px 16px;border-top:1px solid var(--line)}
+.swot h4{margin:0 0 6px;font-size:15px}.swot .S h4{color:var(--dn)}.swot .W h4{color:#c77d12}.swot .O h4{color:#2f6fd6}.swot .T h4{color:var(--up)}
+.swot ul{margin:0;padding-left:1.2em;font-size:15px}.swot li{margin:4px 0}
 /* stocks */
 .bar{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
 .lsel{margin-bottom:0}.lsel select{flex:1 1 0;max-width:220px}.lsel select[hidden]{display:none}
@@ -262,11 +276,9 @@ footer{border-top:3px solid var(--ink)}
  </div>
 
  <div class="tp" data-tab="ind" role="tabpanel" hidden>
-  <h2 class="sec" id="s-rh">所屬題材</h2><div class="roles" id="s-roles"></div><div class="ev" id="s-ev"></div>
-  <h2 class="sec" style="margin-top:28px">公司簡介</h2>
-  <div class="prof" id="s-prof"></div>
-  <h2 class="sec" style="margin-top:28px">同族群比較</h2>
-  <div class="chips" id="s-pth" style="margin-top:8px"></div>
+  <div class="mchips" id="i-ch" role="group" aria-label="所屬題材與分類"></div>
+  <div id="i-card"></div>
+  <h2 class="sec" style="margin-top:28px" id="i-ph">同族群比較</h2>
   <div class="scroll"><table class="tbl peer" id="s-peer"></table></div>
  </div>
 
@@ -335,7 +347,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const smP=window.claude&&window.claude.use?window.claude.use('sample').catch(()=>null):Promise.resolve(null);
 /* ---- data ---- */
 const ST={};
-THEMES.forEach(t=>t.tiers.forEach((tr,ti)=>tr.stocks.forEach(s=>{const o=ST[s.code]=ST[s.code]||{code:s.code,name:s.name,ev:s.evidence,ck:s.checked,in:[]};o.in.push({t:t.id,tn:t.name,tier:tr.name,role:s.role})})));
+THEMES.forEach(t=>t.tiers.forEach((tr,ti)=>tr.stocks.forEach(s=>{const o=ST[s.code]=ST[s.code]||{code:s.code,name:s.name,ev:s.evidence,ck:s.checked,in:[]};o.in.push({t:t.id,tn:t.name,tier:tr.name,role:s.role,ev:s.evidence,ti})})));
 const CODES=Object.keys(ST).sort();
 const CMAP={};CONCEPTS.forEach(c=>{CMAP[c.id]=c;c.s.forEach(([code,name])=>{const o=ST[code]=ST[code]||{code,name,ev:null,ck:null,in:[]};(o.cin=o.cin||[]).push({c:c.id,cn:c.name})})});
 Object.values(ST).forEach(o=>{o.cin=o.cin||[]});
@@ -465,12 +477,37 @@ function renderAnalysis(k){const m=M(k)||{},p=Q(k).p;
   .map(([a,b,c])=>`<div><b>${a}</b><span class="v num">${b}</span>${c?`<br><small>${esc(c)}</small>`:''}</div>`).join('');
  let pos='';if(m.hi52>m.lo52&&isFinite(p)){const x=Math.max(0,Math.min(1,(p-m.lo52)/(m.hi52-m.lo52)))*100;pos=`<div><div class="rng"><i style="left:${x}%"></i><span class="num" style="left:${Math.max(8,Math.min(92,x))}%">${fmtP(k,p)}</span></div><div class="rlab"><span>52 週低 <b class="num">${fmtP(k,m.lo52)}</b></span><span>52 週高 <b class="num">${fmtP(k,m.hi52)}</b></span></div></div>`}
  $('#s-pos').innerHTML=(pos||'<div class="mut">資料不足</div>')+`<div class="rets">${[['近 1 月',m.r1m],['近 3 月',m.r3m],['近 6 月',m.r6m]].map(([a,v])=>`<div><b>${a}</b><span class="v num">${pv(v)}</span></div>`).join('')}</div>`+(m.ma20?`<div class="ma">月線 MA20 <b class="num">${fmtP(k,m.ma20)}</b>　季線 MA60 <b class="num">${m.ma60?fmtP(k,m.ma60):'—'}</b>　收盤${p>=m.ma20?'在月線之上':'在月線之下'}</div>`:'');
- const pf=PROFILES[k];$('#s-prof').innerHTML=pf?(isETF(k)?['追蹤指數','成分特色','優點','需要注意']:['主要產品','主要客戶','競爭優勢','需要注意']).map((l,i)=>[l,[pf.products,pf.customers,pf.strengths,pf.risks][i]]).map(([a,b])=>`<div><b>${a}</b>${esc(b)}</div>`).join('')+(pf.checked?`<p class="note" style="grid-column:1/-1">整理於 ${esc(pf.checked)}，來源為公開資訊。</p>`:''):`<p class="mut">${ST[k].in.length?'公司簡介整理中，確認後上線。':isETF(k)?'ETF 簡介整理中。':'公司簡介整理中，確認後上線。'}</p>`;
+
  const grp=groups(k);if(!grp.some(g=>g.id===peerT))peerT=grp[0].id;
- $('#s-pth').innerHTML=grp.length>1?grp.map(g=>`<button data-pt="${g.id}" aria-pressed="${g.id===peerT}">${esc(g.name)}</button>`).join(''):'';
+
+ renderInd(k);
  let ps=peersOf(peerT).sort((a,b)=>((M(b)||{}).r3m??-1e9)-((M(a)||{}).r3m??-1e9));const tot=ps.length;if(tot>40){ps=ps.slice(0,40);if(!ps.includes(k))ps.push(k)}
  $('#s-peer').innerHTML=`<thead><tr><th>公司</th><th class="r">價格</th><th class="r">今日</th><th class="r">近 3 月</th><th class="r">營收年增</th><th class="r">本益比</th></tr></thead><tbody>`+ps.map(x=>{const q=M(x)||{};return`<tr data-k="${x}" class="${x===k?'me':''}"><td><b>${esc(ST[x].name)}</b> <span class="mut num">${x}</span></td><td class="r">${qs(x,'p')}</td><td class="r">${qs(x,'pct')}</td><td class="r num">${pv(q.r3m)}</td><td class="r num">${pv(q.rev_yoy)}</td><td class="r num">${q.per>0?q.per.toFixed(1):'—'}</td></tr>`}).join('')+'</tbody>'+(tot>40?`<caption class="note" style="caption-side:bottom;text-align:left">共 ${tot} 檔，只列近 3 月表現前 40 名。</caption>`:'')}
-$('#s-pth').addEventListener('click',e=>{const b=e.target.closest('[data-pt]');if(b){peerT=b.dataset.pt;renderAnalysis(cur)}});
+const DEEP={};let deepL=null,deepP=null;
+const loadDeepL=()=>deepP||(deepP=getJ('data/deep/_list.json').then(j=>deepL=new Set(Array.isArray(j)?j:[])));
+function renderInd(k){const s=ST[k],etf=isETF(k),grp=groups(k).filter((g,i,a)=>a.findIndex(x=>x.name===g.name)===i);
+ $('#i-ch').innerHTML=grp.map(g=>`<button type="button" data-pt="${esc(g.id)}" aria-pressed="${g.id===peerT}">${esc(g.name)}</button>`).join('');
+ const g=grp.find(x=>x.id===peerT);if(!g){$('#i-card').innerHTML='<p class="mut">沒有所屬題材或分類。</p>';return}
+ const th=s.in.find(x=>x.t===g.id),cc=(s.cin||[]).find(x=>x.c===g.id),pf=PROFILES[k],dp=DEEP[k]||null,d=dp&&(dp[g.id]||dp._)||null;
+ const lv=th?'':cc?'mid':'low',rl=th?'高關聯度':cc?'中關聯度':'所屬類股';
+ const link=th?`<a href="#theme-${th.t}">${esc(g.name)} ↗</a>`:`<button type="button" data-cc="${esc(g.id)}">${esc(g.name)} ↗</button>`;
+ const sub=th?`<span class="tier">${esc(th.tier)}</span>`:cc?'<span class="tier">概念股</span>':`<span class="tier">${s.mk==='L'?'上市':'上櫃'}類股</span>`;
+ const sp=x=>String(x||'').split(/[；;]/).map(v=>v.trim()).filter(Boolean),ul=a=>`<ul>${[].concat(a).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`,dl=a=>`<dl>${a.map(([n,x])=>`<dt>${esc(n)}</dt>${x?`<dd>${esc(x)}</dd>`:''}`).join('')}</dl>`;
+ const L=etf?['追蹤指數','成分特色','優點','需要注意']:['主要產品','主要客戶','競爭優勢','需要注意'];let b='';
+ const sumT=d&&d.sum?d.sum:th?th.role+(th.ev?`。${th.ev}`:''):'';
+ if(sumT)b+=`<div class="isec"><h4>重點整理</h4><p style="margin:0">${esc(sumT)}</p></div>`;
+ if(d&&d.pos)b+=`<div class="isec"><h4>市場定位</h4><b>${esc(d.pos[0])}</b><p style="margin:4px 0 0;color:var(--mut)">${esc(d.pos[1])}</p></div>`;
+ if(d&&d.tech)b+=`<div class="isec"><h4>技術重心</h4><dl>${d.tech.map(([h,a])=>`<dt>${esc(h)}</dt><dd>${ul(a)}</dd>`).join('')}</dl></div>`;
+ if(d&&d.prod)b+=`<div class="isec"><h4>主要產品</h4>${dl(d.prod)}</div>`;else if(pf)b+=`<div class="isec"><h4>${L[0]}</h4>${ul(sp(pf.products))}</div>`;
+ if(d&&d.cust)b+=`<div class="isec"><h4>主要客戶</h4>${dl(d.cust)}</div>`;else if(pf)b+=`<div class="isec"><h4>${L[1]}</h4>${ul(sp(pf.customers))}</div>`;
+ if(d&&(d.s||d.w||d.o||d.t))b+=`<div class="swot">${[['S','優勢 (S)',d.s],['W','劣勢 (W)',d.w],['O','機會 (O)',d.o],['T','威脅 (T)',d.t]].filter(x=>x[2]&&x[2].length).map(([c,h,a])=>`<div class="${c}"><h4>${h}</h4>${ul(a)}</div>`).join('')}</div>`;
+ else if(pf)b+=`<div class="swot"><div class="S"><h4>${L[2]}</h4>${ul(sp(pf.strengths))}</div><div class="T"><h4>${L[3]}</h4>${ul(sp(pf.risks))}</div></div>`;
+ if(!b)b=`<div class="isec mut">${etf?'ETF 簡介整理中。':'公司簡介整理中，確認後上線。'}</div>`;
+ const ck=d&&d.ck||pf&&pf.checked;
+ $('#i-card').innerHTML=`<div class="icard"><div class="ihd ${lv}"><div><h3>${link}</h3>${sub}</div><span class="rel ${lv}">${rl}</span></div>${b}</div>`+(ck?`<p class="note">整理於 ${esc(ck)}，來源為公開新聞、法說會與財報。</p>`:'');
+ $('#i-ph').textContent=`同族群比較・${g.name}`;
+ if(!(k in DEEP)){DEEP[k]=null;loadDeepL().then(()=>{if(deepL.has(k))getJ(`data/deep/${k}.json`).then(j=>{if(j){DEEP[k]=j;if(cur===k)renderInd(k)}})})}}
+$('#i-ch').addEventListener('click',e=>{const b=e.target.closest('[data-pt]');if(b){peerT=b.dataset.pt;renderAnalysis(cur)}});
 $('#s-peer').addEventListener('click',e=>{const t=e.target.closest('[data-k]');if(t&&t.dataset.k!==cur)location.hash='stock-'+t.dataset.k});
 smP.then(sm=>{if(sm){$('#ai-box').hidden=false;$('#ai-none').hidden=true}});
 
@@ -482,9 +519,6 @@ const saveC=()=>{try{const{mode,range,ma5,ma20,vol}=st;localStorage.setItem('pen
 function renderStock(k){cur=k;const s=ST[k];
  $('#s-code').textContent=k;$('#s-name').textContent=s.name;$('#s-px').innerHTML=qs(k,'p');$('#s-ch').innerHTML=qs(k,'ch')+'　'+qs(k,'pct');
  const b=$('#s-star');b.setAttribute('aria-pressed',watch.includes(k));b.textContent=watch.includes(k)?'★ 已在自選':'★ 加入自選';
- $('#s-rh').textContent=s.in.length?'所屬題材':'所屬分類';
- $('#s-roles').innerHTML=`<div class="cins">${s.ind?`<span class="mut">${s.mk==='L'?'上市':'上櫃'}</span><button type="button" data-cc="${s.mk}:${esc(s.ind)}">${esc(s.ind)}</button>`:''}${s.cin.length?`<span class="mut">概念股</span>${s.cin.map(x=>`<button type="button" data-cc="${x.c}">${esc(x.cn)}</button>`).join('')}`:''}</div>`+s.in.map(x=>`<a class="role" href="#theme-${x.t}"><span class="tl">${esc(x.tn)}・${esc(x.tier)}</span><br><b>${esc(x.role)}</b> <span style="float:right">${tpS(x.t)}</span></a>`).join('');
- $('#s-ev').style.display=s.ev?'':'none';$('#s-ev').innerHTML=s.ev?`<b>查證（${esc(s.ck)}）</b>　${esc(s.ev)}`:'';
  $('#ai-out').textContent='';st.off=0;syncCtl();renderAnalysis(k);renderBasic(k);showTab(tab);
  if(REAL&&!s.full){$('#cinfo').textContent='載入歷史資料中…';$('#r-sum').textContent='';$('#rsvg').innerHTML='';G=null;$('#cv').getContext('2d').clearRect(0,0,9999,9999);
   fetch(`data/stock/${k}.json`,{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject(new Error(r.status))).then(j=>{s.ds=j.ds;s.d=j.d.map(([o,h,l,c,v])=>({o,h,l,c,v}));s.rev=(j.rev||[]).map(([m,v])=>({m,v}));s.full=true;const x=REAL.stocks[k];if(x&&x.d&&x.c>0&&(!s.ds.length||x.d>s.ds[s.ds.length-1])){s.ds.push(x.d);s.d.push({o:x.o,h:x.h,l:x.l,c:x.c,v:x.v})}if(x&&x.rev_m&&x.rev&&(!s.rev.length||x.rev_m>s.rev[s.rev.length-1].m))s.rev.push({m:x.rev_m,v:x.rev});if(cur===k){draw();drawRev()}})
@@ -611,7 +645,7 @@ qr.addEventListener('click',e=>{e.stopPropagation();const t=e.target.closest('bu
  if(d.l1){qn.l1=d.l1;qn.c=null}else if(d.l2){qn.l2=d.l2;qn.c=null}else if(d.c){qi.value='';qn.l1='tw';qn.l2=l2Of(d.c);qn.c=d.c}else if(d.back)qn.c=null;
  qbrowse();qr.scrollTop=0});
 document.addEventListener('click',e=>{if(!qw.contains(e.target)){qr.hidden=true;if(!qi.value)qw.classList.remove('open')}});
-$('#s-roles').addEventListener('click',e=>{const b=e.target.closest('[data-cc]');if(b){e.stopPropagation();qopenC(b.dataset.cc)}});
+$('#i-card').addEventListener('click',e=>{const b=e.target.closest('[data-cc]');if(b){e.stopPropagation();qopenC(b.dataset.cc)}});
 /* stock tabs */
 const TABS=[['basic','基本'],['ind','產業'],['fin','財務'],['chip','籌碼'],['tech','技術'],['res','研究'],['news','新聞']],TN=Object.fromEntries(TABS);
 const TDEF={order:TABS.map(t=>t[0]),hidden:[],home:'basic'};
