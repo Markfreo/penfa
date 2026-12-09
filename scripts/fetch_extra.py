@@ -7,8 +7,12 @@
 輸出：
   data/company.json         {代號: [董事長, 總部, 成立年, 網址, 已發行股數]}
   data/mops/<代號>.json      {"u": 更新日, "a": [[日期, 時間, 主旨, 類別, 說明], …]}，新的在前
-  data/fin/<代號>.json       {"u": 檢查日, "q": [[季底日, 營收, 毛利, 營業利益, 業外, 稅前, 所得稅, 稅後, EPS, 應收帳款, 存貨, 累計營業現金流], …]}
-                             金額單位：千元；營業現金流為當年度累計（財報原樣）
+  data/fin/<代號>.json       {"u": 檢查日, "v": 2,
+                              "q": [[季底日, 營收, 毛利, 營業利益, 業外, 稅前, 所得稅, 稅後, EPS, 應收帳款, 存貨, 累計營業現金流,
+                                     歸屬母公司淨利, 總資產, 權益總計, 歸屬母公司權益, 流動資產, 流動負債, 累計資本支出], …],
+                              "dv": [[所屬年度, 現金股利, 股票股利, 發放次數], …]}
+                             2016 年起；金額單位千元；營業現金流與資本支出為當年度累計（財報原樣），資本支出記正數
+                             股利的所屬年度是盈餘年度（例如 114 年度盈餘在 2026 年發放，記為 2025）
 開放資料的重大訊息只提供最近一個營業日，所以每天累積，不回補過去。
 """
 import datetime as dt
@@ -22,7 +26,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fetch_data import ROOT, QuotaExceeded, get, save  # noqa: E402
 from fetch_market import OT, TW, fetch, num, roc  # noqa: E402
 
-FIN_N = int(os.environ.get("FIN_N", "180"))  # 每次幾檔（每檔 3 次請求，FinMind 免費額度每小時 600 次）
+FIN_N = int(os.environ.get("FIN_N", "140"))  # 每次幾檔（每檔 4 次請求，FinMind 免費額度每小時 600 次）
 MOPS_KEEP = 40
 CAT_RULES = [
     ("澄清回應", r"澄清|媒體報導|報導|回應|說明.*新聞"),
@@ -88,25 +92,50 @@ def daily():
     print(f"公司基本資料 {len(comp)} 家；重大訊息 {len(rows)} 則（{len(by)} 家）")
 
 
+FIN_V = 2
+FIN_START = "2016-01-01"
+
+
 def fin_one(code, start):
     inc = get("TaiwanStockFinancialStatements", code, start)
     if inc is None:
         return None
     bal = get("TaiwanStockBalanceSheet", code, start) or []
     cf = get("TaiwanStockCashFlowsStatement", code, start) or []
+    dv = get("TaiwanStockDividend", code, start) or []
     q = {}
     for rows, keys in ((inc, {"Revenue": 1, "GrossProfit": 2, "OperatingIncome": 3, "TotalNonoperatingIncomeAndExpense": 4,
-                              "PreTaxIncome": 5, "TAX": 6, "IncomeAfterTaxes": 7, "EPS": 8}),
-                       (bal, {"AccountsReceivableNet": 9, "Inventories": 10}),
-                       (cf, {"CashFlowsFromOperatingActivities": 11})):
+                              "PreTaxIncome": 5, "TAX": 6, "IncomeAfterTaxes": 7, "EPS": 8,
+                              "EquityAttributableToOwnersOfParent": 12}),
+                       (bal, {"AccountsReceivableNet": 9, "Inventories": 10, "TotalAssets": 13, "Equity": 14,
+                              "EquityAttributableToOwnersOfParent": 15, "CurrentAssets": 16, "CurrentLiabilities": 17}),
+                       (cf, {"CashFlowsFromOperatingActivities": 11, "PropertyAndPlantAndEquipment": 18})):
         for r in rows:
             i = keys.get(r["type"])
             if i is None:
                 continue
-            row = q.setdefault(r["date"], [r["date"]] + [None] * 11)
+            row = q.setdefault(r["date"], [r["date"]] + [None] * 18)
             v = r["value"]
-            row[i] = round(v, 2) if i == 8 else round(v / 1000)
-    return [q[k] for k in sorted(q)][-8:]
+            row[i] = round(v, 2) if i == 8 else abs(round(v / 1000)) if i == 18 else round(v / 1000)
+    return [q[k] for k in sorted(q)], dividends(dv)
+
+
+def dividends(rows):
+    by = {}
+    for r in rows:
+        m = re.match(r"(\d+)年", str(r.get("year", "")))
+        if not m:
+            continue
+        cash = (r.get("CashEarningsDistribution") or 0) + (r.get("CashStatutorySurplus") or 0)
+        stock = (r.get("StockEarningsDistribution") or 0) + (r.get("StockStatutorySurplus") or 0)
+        if cash <= 0 and stock <= 0:
+            continue
+        y = int(m.group(1)) + 1911
+        a = by.setdefault(y, [y, 0.0, 0.0, 0])
+        a[1] += cash
+        a[2] += stock
+        a[3] += 1
+    return [[y, round(c, 4), round(s, 4), n] for y, c, s, n in (by[k] for k in sorted(by))]
 
 
 def stale_days(today):
@@ -127,21 +156,24 @@ def fin():
         if not os.path.exists(p):
             need.append(c)
             continue
-        u = json.load(open(p, encoding="utf-8")).get("u", "2000-01-01")
+        j = json.load(open(p, encoding="utf-8"))
+        if j.get("v") != FIN_V:
+            need.append(c)
+            continue
+        u = j.get("u", "2000-01-01")
         age = (today - dt.date.fromisoformat(u)).days
         if age >= lim:
             stale.append((age, c))
     todo = need + [c for _, c in sorted(stale, reverse=True)]
     todo = todo[:FIN_N]
-    start = f"{today.year - 2}-01-01"
     print(f"季報：缺 {len(need)} 檔、需更新 {len(stale)} 檔，這次處理 {len(todo)} 檔")
     ok = 0
     try:
         for i, c in enumerate(todo, 1):
-            q = fin_one(c, start)
-            if q is None:
+            r = fin_one(c, FIN_START)
+            if r is None:
                 continue
-            save(os.path.join(d, f"{c}.json"), {"u": today.isoformat(), "q": q})
+            save(os.path.join(d, f"{c}.json"), {"u": today.isoformat(), "v": FIN_V, "q": r[0], "dv": r[1]})
             ok += 1
             if i % 40 == 0:
                 print(f"  {i}/{len(todo)}")
