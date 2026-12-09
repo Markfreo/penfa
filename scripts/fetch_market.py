@@ -7,7 +7,9 @@
    每次最多 BACKFILL 檔（預設 240，每檔 2 次請求，不超過 FinMind 免費額度每小時 600 次）。
 題材與概念股的 307 檔由 fetch_data.py 用 FinMind 每天完整更新，這裡不覆蓋它們。
 """
+import csv
 import datetime as dt
+import io
 import json
 import os
 import sys
@@ -43,6 +45,33 @@ def fetch(url):
             last = e
             time.sleep(5 * (attempt + 1))
     raise RuntimeError(f"{url} 讀取失敗：{last}")
+
+
+def twse_day():
+    """上市當日行情：開放資料 API 常常要到隔天才更新，證交所網站的同一份資料當天下午就有，兩邊取日期新的。"""
+    api = []
+    try:
+        api = fetch(f"{TW}/exchangeReport/STOCK_DAY_ALL")
+    except RuntimeError as e:
+        print(f"::warning::{e}")
+    web = []
+    try:
+        req = urllib.request.Request("https://www.twse.com.tw/exchangeReport/STOCK_DAY_ALL?response=open_data",
+                                     headers={"User-Agent": "Mozilla/5.0 (penfa data bot)"})
+        with urllib.request.urlopen(req, timeout=90) as r:
+            rows = list(csv.reader(io.StringIO(r.read().decode("utf-8-sig"))))
+        head = rows[0]
+        if head[:2] == ["日期", "證券代號"]:
+            keys = ["Date", "Code", "Name", "TradeVolume", "TradeValue", "OpeningPrice", "HighestPrice", "LowestPrice", "ClosingPrice", "Change", "Transaction"]
+            web = [dict(zip(keys, x)) for x in rows[1:] if len(x) >= 11]
+    except Exception as e:  # noqa: BLE001
+        print(f"::warning::證交所網站當日行情讀取失敗：{e}")
+    da = max((str(x.get("Date", "")) for x in api), default="")
+    dw = max((str(x.get("Date", "")) for x in web), default="")
+    print(f"上市當日行情：開放資料 {roc(da) if da else '無'}、證交所網站 {roc(dw) if dw else '無'}")
+    if not api and not web:
+        raise RuntimeError("上市當日行情兩個來源都讀不到")
+    return web if dw > da else api
 
 
 def num(s):
@@ -150,7 +179,7 @@ def backfill(code, etf):
 
 def main():
     src = {
-        "twco": fetch(f"{TW}/opendata/t187ap03_L"), "twday": fetch(f"{TW}/exchangeReport/STOCK_DAY_ALL"),
+        "twco": fetch(f"{TW}/opendata/t187ap03_L"), "twday": twse_day(),
         "twper": fetch(f"{TW}/exchangeReport/BWIBBU_ALL"), "twrev": fetch(f"{TW}/opendata/t187ap05_L"),
         "otco": fetch(f"{OT}/mopsfin_t187ap03_O"), "otday": fetch(f"{OT}/tpex_mainboard_daily_close_quotes"),
         "otper": fetch(f"{OT}/tpex_mainboard_peratio_analysis"), "otrev": fetch(f"{OT}/mopsfin_t187ap05_O"),
@@ -191,8 +220,15 @@ def main():
     except QuotaExceeded as e:
         print(f"::warning::FinMind 額度用完（{e}），補了 {done} 檔，剩下的明天繼續")
 
-    # 2) 用今天的開放資料更新每一檔（題材與概念股除外）
-    ok = 0
+    # 2) 用今天的開放資料更新每一檔（題材與概念股除外），並把今天這根接到歷史檔
+    #    只有歷史檔最後一天正好是前一個交易日才接，避免中間缺天；缺的等 30 天一次的完整更新補回
+    ok = added = 0
+    qd = max((v["d"] for v in q.values() if v.get("d")), default="")
+    prev_day = ""
+    for k in list(core)[:80]:
+        h = load_hist(k)
+        if h:
+            prev_day = max([prev_day] + [d for d in h["ds"][-5:] if d < qd])
     for k in uni:
         if k in core or k not in q:
             continue
@@ -213,11 +249,18 @@ def main():
             continue
         stocks[k] = rec
         ok += 1
+        if h and prev_day and rec.get("d") == qd and h["ds"][-1] == prev_day:
+            h["ds"].append(qd)
+            h["d"].append([rec["o"], rec["h"], rec["l"], rec["c"], rec["v"]])
+            if len(h["ds"]) > 400:
+                h["ds"], h["d"] = h["ds"][-400:], h["d"][-400:]
+            save(os.path.join(ROOT, "data", "stock", f"{k}.json"), h)
+            added += 1
     dates = [s["d"] for s in stocks.values() if s.get("d")]
     summary["date"] = max(dates) if dates else summary.get("date")
     summary["generated"] = dt.datetime.utcnow().isoformat(timespec="seconds") + "Z"
     save(sp, summary)
-    print(f"完成：全市場更新 {ok} 檔，補歷史 {done} 檔，資料日期 {summary['date']}")
+    print(f"完成：全市場更新 {ok} 檔，歷史接上今天 {added} 檔，補歷史 {done} 檔，資料日期 {summary['date']}")
 
 
 if __name__ == "__main__":
