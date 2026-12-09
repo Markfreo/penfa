@@ -1199,7 +1199,7 @@ const rCard=(i,n,tag,title,body,cls='')=>`<section class="fcard rcard ${cls}"><d
 const bigStat=(lab,val,sub,bd)=>`<div class="rst"><b>${lab}</b><span class="num">${val}</span>${sub?`<small>${sub}</small>`:''}${bd?`<em>${bd}</em>`:''}</div>`;
 function callCards(k,c,prev){const Q=rq(k),i=Q.findIndex(x=>x.d===c.q),x=Q[i],ly=i>=4?Q[i-4]:null,lq=i>=1?Q[i-1]:null,cards=[];
  const src=`<p class="rsrc">資料來源：${c.src&&c.src.length?esc(c.src[0][0]):'公開報導'}（${c.d.replace(/-/g,'/')}）</p>`;
- cards.push(['',`<p class="rkick">${esc(ST[k].name)}（${k}）${qZh(c.q)}法說會解析</p><h2 class="rh">${esc(c.t)}</h2><p class="rsub">${esc(c.sub||'')}</p><p class="rwarn">本整理的數字取自公司財報與法說會的公開報導，不含任何預測、推估、買賣評等或目標價。</p>`]);
+ cards.push(['',`<p class="rkick">${esc(ST[k].name)}（${k}）${qZh(c.q)}${kLab(c)}</p><h2 class="rh">${esc(c.t)}</h2><p class="rsub">${esc(c.sub||'')}</p><p class="rwarn">本整理的數字取自公司財報與法說會的公開報導；標明「法人看法」的段落是券商或媒體的推估，不是公司說法。不含買賣評等或目標價。</p>`]);
  if(x){let b=`<div class="rsts">`+bigStat(`${qLab(c.q)} 營收（億元）`,yiR(x.rev),ly?`${qLab(ly.d)} 為 ${yiR(ly.rev)}`:'',ly?`年增 ${pctS((x.rev/ly.rev-1)*100)}`:'')+
    bigStat(`${qLab(c.q)} 毛利率`,x.gm==null?'—':x.gm.toFixed(1)+'%',lq&&lq.gm!=null?`上季 ${lq.gm.toFixed(1)}%`:'',lq&&x.gm!=null&&lq.gm!=null?`季增 ${ppS(x.gm-lq.gm)}`:'')+
    bigStat(`${qLab(c.q)} 營業利益率`,x.om==null?'—':x.om.toFixed(1)+'%',ly&&ly.om!=null?`去年同期 ${ly.om.toFixed(1)}%`:'','')+
@@ -1215,11 +1215,11 @@ function callCards(k,c,prev){const Q=rq(k),i=Q.findIndex(x=>x.d===c.q),x=Q[i],ly
   const cols=ys.map(y=>[String(y),agg(y)]).filter(([,a])=>a&&a.n===4),cy=agg(y1);if(cy)cols.push([`${y1} 前${'一二三四'[cy.n-1]}季`,cy]);
   if(cols.length>1){const ly4=cols.length>1&&cols[cols.length-2][1];cards.push(['年度營收與毛利率',`<div class="ftbl"><table class="tbl"><thead><tr><th></th>${cols.map(([y])=>`<th class="r">${y}</th>`).join('')}</tr></thead><tbody><tr><td>營收（億元）</td>${cols.map(([,a])=>`<td class="r num">${(a.rv/1e5).toFixed(1)}</td>`).join('')}</tr><tr><td>毛利率</td>${cols.map(([,a])=>`<td class="r num">${a.g==null?'—':a.g.toFixed(1)+'%'}</td>`).join('')}</tr></tbody></table></div>`+
    (cy&&cy.n<4&&ly4&&ly4.n===4?`<p class="rnote">${y1} 前${'一二三四'[cy.n-1]}季營收已達 ${y1-1} 全年的 <b>${(cy.rv/ly4.rv*100).toFixed(0)}%</b>（自算）。</p>`:'')+`<p class="rsrc">來源：公司財報；年度數字為各季加總。</p>`])}}
- if(c.say&&c.say.length)cards.push(['公司怎麼說',`<div class="rsay">${c.say.map(([h,a])=>`<div><h4>${esc(h)}</h4><ul>${a.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`).join('')}</div><p class="rnote">以上是公司在法說會上的說法，未經本站推估。</p>`]);
- if(c.risk&&c.risk.length)cards.push(['公司提到的風險與變數',`<ul class="rli">${c.risk.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`]);
+ if(c.say&&c.say.length)cards.push([c.k==='報導整理'?'報導重點':'公司怎麼說',`<div class="rsay">${c.say.map(([h,a])=>`<div><h4>${esc(h)}</h4><ul>${a.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`).join('')}</div><p class="rnote">${c.k==='報導整理'?'以上整理自財報與媒體報導，':'以上是公司在'+esc(c.k||'法說會')+'上的說法，'}${c.say.some(([h])=>/法人/.test(h))?'標明「法人看法」的是券商或媒體推估，':''}未經本站推估。</p>`]);
+ if(c.risk&&c.risk.length)cards.push([(c.k==='報導整理'?'風險與變數':'公司提到的風險與變數'),`<ul class="rli">${c.risk.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`]);
  if(c.chg&&c.chg.length&&prev)cards.push([`跟上一場（${prev.d.replace(/-/g,'/')}）比`,`<ul class="rcmp">${c.chg.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`]);
  cards.push(['資料來源與免責聲明',`<ul class="rli">${(c.src||[]).map(([t,u])=>`<li>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t)}</li>`).join('')}<li>財務數字：公司財報（FinMind 整理）</li></ul><p class="rnote">本頁由本站整理公開報導與財報，未逐頁對照公司簡報原件，可能有疏漏；數字以公司公告為準。不構成投資建議。</p>`]);
- const n=cards.length,tag=`${c.d.replace(/-/g,'/')} 法說解析`;return cards.map(([t,b],j)=>rCard(j+1,n,tag,t?esc(t):'',b,j?'':'rcover')).join('')}
+ const n=cards.length,tag=`${c.d.replace(/-/g,'/')} ${kLab(c)}`;return cards.map(([t,b],j)=>rCard(j+1,n,tag,t?esc(t):'',b,j?'':'rcover')).join('')}
 function trackHTML(k,R){const Q=rq(k),calls=R.calls.slice().reverse(),rows=calls.map(c=>Q.find(x=>x.d===c.q)).filter(Boolean),mx=Math.max(1,...rows.map(r=>r.rev));
  let h=`<div class="rtrk"><div class="fch"><h2>${esc(ST[k].name)} 法說會季度軌跡</h2><button class="tg" id="r-trk-x">關閉 ✕</button></div><p class="note">${calls.length} 場法說會：${calls.map(c=>qZh(c.q)).join(' → ')}</p>`;
  if(rows.length>1){const a=rows[0],b=rows[rows.length-1];
@@ -1245,14 +1245,16 @@ function deepCards(k,R){const dp=DEEP[k],d=dp&&(dp._||dp[Object.keys(dp)[0]]),Q=
  if(d.s)cards.push(['優勢、弱點、機會、威脅',`<div class="swot">${[['S','優勢',d.s],['W','弱點',d.w],['O','機會',d.o],['T','威脅',d.t]].map(([c,h,a])=>`<div class="${c}"><h4>${h}</h4><ul>${(a||[]).map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`).join('')}</div>`]);
  cards.push(['資料來源',`<p class="rnote">公司定位、產品、客戶與優劣勢取自產業分頁的查證整理（${esc(d.ck||'')}）；財務數字取自公司財報；時間軸與產品線取自法說會報導。不構成投資建議。</p>`]);
  const n=cards.length;return cards.map(([t,b],j)=>rCard(j+1,n,'深度圖解',t?esc(t):'',b,j?'':'rcover')).join('')}
+function kLab(c){const k=c.k||'法說會';return k==='報導整理'?'財報報導整理':k+'解析'}
 function renderRes(){const k=cur,box=$('#r-body');if(!k||!box)return;loadRes(k);
  $$('#r-sub button').forEach(b=>b.setAttribute('aria-selected',b.dataset.r===RS.sub));
- $('#r-intro').innerHTML=RS.sub==='call'?`<b>本站整理：法說解析</b><p${RS.intro?'':' class="clamp"'}>由本站整理的法人說明會解析。財務數字取自公司財報，公司說法取自法說會的公開報導並附上出處與日期；不含任何預測、推估、買賣評等或目標價。</p><button class="lnk" id="r-more">${RS.intro?'收合 ▲':'展開 ▼'}</button>`:
+ $('#r-intro').innerHTML=RS.sub==='call'?`<b>本站整理：法說解析</b><p${RS.intro?'':' class="clamp"'}>由本站整理的法人說明會解析。財務數字取自公司財報，公司說法取自法說會的公開報導並附上出處與日期；若找不到法說會，則以財報報導整理並標明；不含買賣評等或目標價。</p><button class="lnk" id="r-more">${RS.intro?'收合 ▲':'展開 ▼'}</button>`:
   `<b>本站整理：深度圖解</b><p${RS.intro?'':' class="clamp"'}>這家公司做什麼、賣給誰、技術在哪、近幾季獲利能力，以及擴產和新產品走到哪一步。內容取自產業分頁的查證整理、財報與法說會報導，每段標註出處。</p><button class="lnk" id="r-more">${RS.intro?'收合 ▲':'展開 ▼'}</button>`;
  $('#r-more').onclick=()=>{RS.intro=!RS.intro;renderRes()};
  const R=RES[k];
  if(R==='p'||(DEEP[k]===null&&deepL==null)){box.innerHTML='<p class="mut" style="margin-top:20px">載入中…</p>';$('#r-pick').innerHTML='';return}
  if(RS.sub==='deep'){$('#r-pick').innerHTML='';const h=deepCards(k,R);box.innerHTML=h||`<p class="mut rnone">${isETF(k)?'ETF 沒有公司深度圖解。':'這家公司的深度圖解還沒做，目前先涵蓋題材裡的 125 家公司。'}</p>`;return}
+ if(R&&R.nf){$('#r-pick').innerHTML='';box.innerHTML='<p class="mut rnone">查不到這家公司最近一季法說會的公開報導。</p>';return}
  if(!R||!R.calls||!R.calls.length){$('#r-pick').innerHTML='';box.innerHTML=`<p class="mut rnone">${isETF(k)?'ETF 沒有法說會。':'這家公司的法說會解析還沒做，目前先涵蓋題材裡的 125 家公司。'}</p>`;return}
  RS.ci=Math.min(RS.ci,R.calls.length-1);
  $('#r-pick').innerHTML=`<div class="mchips">${R.calls.map((c,j)=>`<button data-ci="${j}" aria-pressed="${!RS.trk&&j===RS.ci}">${c.d.replace(/-/g,'/')}</button>`).join('')}</div><button class="tg rtrkb" id="r-trk" aria-pressed="${RS.trk}">📈 季度軌跡</button>`;
