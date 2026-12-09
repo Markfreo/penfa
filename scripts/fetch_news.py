@@ -6,7 +6,7 @@
 輸出：
   data/news/<代號>.json   {"u": 更新時間, "a": [[台灣時間 YYYY-MM-DD HH:MM, 標題, 來源, 連結], …]}，新的在前
 
-每次執行：題材 125 家超過 6 小時沒更新就重抓，其他股票依最久沒更新的順序輪流抓。
+每次執行（每檔間隔 6 秒，被擋就等 90 秒重試，連續 3 次就停到下次）：題材 125 家超過 6 小時沒更新就重抓，其他股票依最久沒更新的順序輪流抓。
 新抓到的與舊的合併，同標題同來源只留一則，保留近一年、最多 300 則。
 不存新聞內文，連結指向原文。
 """
@@ -25,8 +25,10 @@ import xml.etree.ElementTree as ET
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fetch_data import ROOT, codes_from_index, save  # noqa: E402
 
-NEWS_MIN = float(os.environ.get("NEWS_MIN", "20"))  # 每次最多跑幾分鐘
-GAP = float(os.environ.get("NEWS_GAP", "1.0"))  # 兩次請求間隔秒數
+NEWS_MIN = float(os.environ.get("NEWS_MIN", "25"))  # 每次最多跑幾分鐘
+GAP = float(os.environ.get("NEWS_GAP", "6"))  # 兩次請求間隔秒數（Google 對頻繁請求會回 429）
+WAIT = 90  # 被擋時等幾秒再試
+TRIES = 3  # 同一檔連續被擋幾次就停
 KEEP = 300
 KEEP_DAYS = 365
 TZ = dt.timezone(dt.timedelta(hours=8))
@@ -108,7 +110,15 @@ def main():
                 print(f"已跑 {NEWS_MIN:g} 分鐘，先停在這裡，下次繼續")
                 break
             try:
-                new = fetch(names[c], c)
+                for k in range(TRIES):
+                    try:
+                        new = fetch(names[c], c)
+                        break
+                    except Blocked as e:
+                        if k == TRIES - 1 or time.time() - t0 + WAIT > NEWS_MIN * 60:
+                            raise
+                        print(f"  {c} 被擋（{e}），等 {WAIT} 秒再試")
+                        time.sleep(WAIT)
             except Blocked:
                 raise
             except Exception as e:  # 單檔失敗就跳過

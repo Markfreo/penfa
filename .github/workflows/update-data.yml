@@ -83,7 +83,7 @@ jobs:
     # 新聞（Google 新聞 RSS）：下午第 1 批與夜間每小時那幾次排程、手動 6 才跑
     if: ${{ github.event.schedule == '23 7 * * 1-5' || github.event.schedule == '23 13-21 * * *' || (github.event_name == 'workflow_dispatch' && inputs.batch == '6') }}
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
