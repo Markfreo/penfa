@@ -26,7 +26,7 @@ import sys
 import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from fetch_data import ROOT, QuotaExceeded, get, save  # noqa: E402
+from fetch_data import ROOT, QuotaExceeded, get, save, topic_codes  # noqa: E402
 from fetch_market import OT, TW, fetch, num, roc  # noqa: E402
 
 FIN_MIN = int(os.environ.get("FIN_MIN", "40"))  # 每次最多跑幾分鐘，避免超過排程時限
@@ -192,6 +192,8 @@ def fin():
         age = (today - dt.date.fromisoformat(u)).days
         if age >= lim:
             stale.append((age, c))
+    pri = set(topic_codes())  # 題材股先補
+    need.sort(key=lambda c: c not in pri)
     todo = need + [c for _, c in sorted(stale, reverse=True)]
     todo = todo[:FIN_N]
     print(f"季報：缺 {len(need)} 檔、需更新 {len(stale)} 檔，這次處理 {len(todo)} 檔")

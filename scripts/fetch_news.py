@@ -23,7 +23,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from fetch_data import ROOT, codes_from_index, save  # noqa: E402
+from fetch_data import ROOT, codes_from_index, save, topic_codes  # noqa: E402
 
 NEWS_MIN = float(os.environ.get("NEWS_MIN", "25"))  # 每次最多跑幾分鐘
 GAP = float(os.environ.get("NEWS_GAP", "6"))  # 兩次請求間隔秒數（Google 對頻繁請求會回 429）
@@ -100,6 +100,8 @@ def main():
     first = [c for c in theme if c in names and age_h(c) >= 6]
     rest = sorted((c for c in names if c not in set(theme)), key=age_h, reverse=True)
     rest = [c for c in rest if age_h(c) >= 20]
+    pri = set(topic_codes())  # 題材股先排
+    rest.sort(key=lambda c: c not in pri)
     todo = first + rest
     print(f"新聞：題材股 {len(first)} 檔、其他 {len(rest)} 檔待更新")
     ok = 0

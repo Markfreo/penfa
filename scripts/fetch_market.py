@@ -18,7 +18,7 @@ import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fetch_data import (ROOT, PRICE_START, REV_START, QuotaExceeded, bars, codes_from_index,  # noqa: E402
-                        get, last2, metrics, pct, save)
+                        get, last2, metrics, pct, save, topic_codes)
 
 TW = "https://openapi.twse.com.tw/v1"
 OT = "https://www.tpex.org.tw/openapi/v1"
@@ -208,7 +208,8 @@ def main():
         elif (today - dt.date.fromisoformat(h.get("updated") or h["ds"][-1])).days > REFRESH_DAYS:
             stale.append(k)
     amt = lambda k: -(q.get(k, {}).get("c", 0) * q.get(k, {}).get("v", 0))  # noqa: E731
-    todo = (sorted(need, key=amt) + sorted(stale, key=amt))[:BACKFILL]
+    pri = set(topic_codes())  # 題材股先補
+    todo = (sorted(need, key=lambda k: (k not in pri, amt(k))) + sorted(stale, key=amt))[:BACKFILL]
     print(f"缺歷史 {len(need)} 檔、需更新 {len(stale)} 檔，這次處理 {len(todo)} 檔")
     done = 0
     try:

@@ -34,6 +34,13 @@ def codes_from_index():
     return sorted(theme), sorted(concept - theme)
 
 
+def topic_codes():
+    """產業地圖 96 個細題材的成分股（index.html 裡的 TOPICS）。"""
+    html = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
+    m = re.search(r"const TOPICS=(\{.*?\});</script>", html, re.S)
+    return sorted({c for t in json.loads(m.group(1))["t"] for c, _ in t["s"]}) if m else []
+
+
 class QuotaExceeded(Exception):
     pass
 
