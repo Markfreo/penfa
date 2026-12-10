@@ -1,4 +1,5 @@
 name: 每日更新收盤資料
+run-name: ${{ (github.event_name == 'schedule' && format('排程 {0}', github.event.schedule)) || (inputs.sched && format('排程 {0}', inputs.sched)) || (github.event_name == 'workflow_dispatch' && format('手動第 {0} 批', inputs.batch)) || '程式更新後重抓' }}
 
 # 更新時間對齊 aistockmap.com 標示的時間（台灣時間）。GitHub 排程常晚 5～30 分鐘開始，所以都提前排。
 #   重大訊息    每日 12:00、17:00、20:00   → 11:37、16:47、19:07 各抓一次
@@ -10,6 +11,8 @@ name: 每日更新收盤資料
 #   季報、籌碼補漏、新聞（夜間輪流）       → 每天 22:23 到 05:23 每小時
 #   焦點頁產業新聞（Claude 整理）          暫停自動執行，只能手動選 8 觸發
 #   焦點頁彙整（指數、排行、條件選股）      每次收盤或籌碼更新後自動重算
+# GitHub 的 schedule 常延遲或被略過，所以另有「排程時鐘」（clock.yml）照下面的時間用 sched 參數觸發；
+# 同一個排程時段只會跑一次（下面 plan 會檢查標題相同的執行）。要暫停某個排程，在那行 cron 前面加 # 即可。
 on:
   schedule:
     - cron: "37 3 * * 1-5" # 11:37 重大訊息
@@ -29,6 +32,10 @@ on:
         type: choice
         options: ["3", "2", "1", "4", "5", "6", "7", "8", "9"]
         default: "3"
+      sched:
+        description: "排程時鐘用：要模擬哪一個排程（cron 字串），手動執行留空"
+        type: string
+        default: ""
   push:
     branches: [main]
     paths:
@@ -37,6 +44,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: update-data
@@ -58,8 +66,19 @@ jobs:
           EV: ${{ github.event_name }}
           SC: ${{ github.event.schedule }}
           IN: ${{ inputs.batch }}
+          SCHED: ${{ inputs.sched }}
+          GH_TOKEN: ${{ github.token }}
+          TITLE: ${{ github.event_name == 'schedule' && format('排程 {0}', github.event.schedule) || format('排程 {0}', inputs.sched) }}
         run: |
           batch=""; backfill="240"; chip=0; news=0; focus=0; fnews=0
+          if [ "$EV" = "workflow_dispatch" ] && [ -n "$SCHED" ]; then EV=schedule; SC="$SCHED"; fi
+          if [ "$EV" = "schedule" ]; then
+            # 排程與排程時鐘可能都觸發同一個時段，90 分鐘內已有同名執行就跳過
+            since=$(date -u -d '-90 min' +%Y-%m-%dT%H:%M:%SZ)
+            dup=$(gh api "repos/${{ github.repository }}/actions/workflows/update-data.yml/runs?per_page=100&created=>=$since" \
+              --jq "[.workflow_runs[]|select(.id < ${{ github.run_id }} and .display_title == env.TITLE and .conclusion != \"cancelled\")]|length" || echo 0)
+            if [ "${dup:-0}" != "0" ]; then echo "這個時段（$TITLE）已經跑過，跳過"; SC=skip; fi
+          fi
           if [ "$EV" = "workflow_dispatch" ]; then
             case "$IN" in
               1|2|3) batch="$IN" ;;

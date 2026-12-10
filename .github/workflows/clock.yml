@@ -1,0 +1,31 @@
+name: 排程時鐘
+
+# GitHub 的 schedule 常常延遲或被略過，這個時鐘在 Actions 裡常駐，照 update-data.yml 的排程時間觸發更新。
+# 每次跑約 5.5 小時，結束前自己再開下一個；另外每 2 小時用 schedule 補開一次，萬一接力斷掉也能接上。
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */2 * * *"
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  clock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    steps:
+      - uses: actions/checkout@v4
+      - name: 照排程觸發更新
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CLOCK_MIN: "330"
+        run: python scripts/schedule_clock.py
+      - name: 開下一個時鐘
+        if: ${{ always() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -f /tmp/clock_yield ]; then echo "已有較新的時鐘，不再接力"; exit 0; fi
+          gh workflow run clock.yml --ref main
