@@ -1,0 +1,50 @@
+name: 補個股新聞
+
+# 還沒有新聞檔的股票（含 ETF）用 Google 新聞 RSS 補齊，不佔 FinMind 額度，可以跟補季報同時跑。
+# 每輪最多 55 分鐘，一次最多 5 輪，每輪結束就提交；還沒補完就自己再開一次。被擋時等 10 分鐘再繼續。
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: news-backfill
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 分輪補新聞
+        env:
+          NEWS_MIN: "55"
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          left() { python -c "import json,os;u=json.load(open('data/universe.json'))['s'];print(sum(not os.path.exists(f'data/news/{c}.json') for c,*_ in u))"; }
+          for round in 1 2 3 4 5; do
+            before=$(left)
+            python scripts/fetch_news.py || true
+            git add data/news
+            if ! git diff --cached --quiet; then
+              git commit -qm "chore: 補個股新聞第 $round 輪"
+              for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q && break; sleep 15; done
+            fi
+            now=$(left)
+            echo "第 $round 輪結束，還缺 $now 檔（本輪前 $before 檔）"
+            if [ "$now" = "0" ]; then break; fi
+            if [ "$now" = "$before" ]; then echo "這輪沒有進度，可能被擋，等 10 分鐘"; sleep 600; fi
+          done
+          echo "LEFT=$(left)" >> "$GITHUB_ENV"
+      - name: 還沒補完就再開一次
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$LEFT" != "0" ]; then gh workflow run news-backfill.yml --ref main; fi
