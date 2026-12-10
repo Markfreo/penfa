@@ -30,6 +30,7 @@ from fetch_data import ROOT, QuotaExceeded, get, save, topic_codes  # noqa: E402
 from fetch_market import OT, TW, fetch, num, roc  # noqa: E402
 
 FIN_MIN = int(os.environ.get("FIN_MIN", "40"))  # 每次最多跑幾分鐘，避免超過排程時限
+FIN_LITE = os.environ.get("FIN_LITE") == "1"  # 快速補：缺季報的股票先只抓損益表（每檔 1 次請求），之後再完整補
 FIN_N = int(os.environ.get("FIN_N", "115"))  # 每次幾檔（每檔 5 次請求，FinMind 免費額度每小時 600 次）
 MOPS_KEEP = 40
 CAT_RULES = [
@@ -100,14 +101,17 @@ FIN_V = 3
 FIN_START = "2016-01-01"
 
 
-def fin_one(code, start):
+def fin_one(code, start, lite=False):
     inc = get("TaiwanStockFinancialStatements", code, start)
     if inc is None:
         return None
-    bal = get("TaiwanStockBalanceSheet", code, start) or []
-    cf = get("TaiwanStockCashFlowsStatement", code, start) or []
-    dv = get("TaiwanStockDividend", code, start) or []
-    px = get("TaiwanStockPrice", code, start) or []
+    if lite:
+        bal = cf = dv = px = []
+    else:
+        bal = get("TaiwanStockBalanceSheet", code, start) or []
+        cf = get("TaiwanStockCashFlowsStatement", code, start) or []
+        dv = get("TaiwanStockDividend", code, start) or []
+        px = get("TaiwanStockPrice", code, start) or []
     q = {}
     for rows, keys in ((inc, {"Revenue": 1, "GrossProfit": 2, "OperatingIncome": 3, "TotalNonoperatingIncomeAndExpense": 4,
                               "PreTaxIncome": 5, "TAX": 6, "IncomeAfterTaxes": 7, "EPS": 8,
@@ -189,12 +193,12 @@ def fin():
             need.append(c)
             continue
         u = j.get("u", "2000-01-01")
-        age = (today - dt.date.fromisoformat(u)).days
+        age = 9999 if j.get("lite") else (today - dt.date.fromisoformat(u)).days  # 快速補的檔案優先完整重抓
         if age >= lim:
             stale.append((age, c))
     pri = set(topic_codes())  # 題材股先補
     need.sort(key=lambda c: c not in pri)
-    todo = need + [c for _, c in sorted(stale, reverse=True)]
+    todo = need if FIN_LITE else need + [c for _, c in sorted(stale, reverse=True)]
     todo = todo[:FIN_N]
     print(f"季報：缺 {len(need)} 檔、需更新 {len(stale)} 檔，這次處理 {len(todo)} 檔")
     ok = 0
@@ -204,16 +208,22 @@ def fin():
             if time.time() - t0 > FIN_MIN * 60:
                 print(f"已跑 {FIN_MIN} 分鐘，先停在這裡，下次繼續")
                 break
-            r = fin_one(c, FIN_START)
+            r = fin_one(c, FIN_START, FIN_LITE)
             if r is None:
                 continue
-            save(os.path.join(d, f"{c}.json"), {"u": today.isoformat(), "v": FIN_V, "q": r[0], "dv": r[1], "w": r[2], "m": r[3]})
+            o = {"u": today.isoformat(), "v": FIN_V, "q": r[0], "dv": r[1], "w": r[2], "m": r[3]}
+            if FIN_LITE:
+                o["lite"] = 1
+            save(os.path.join(d, f"{c}.json"), o)
             ok += 1
             if i % 40 == 0:
                 print(f"  {i}/{len(todo)}")
     except QuotaExceeded as e:
         print(f"::warning::FinMind 額度用完（{e}），這次完成 {ok} 檔，下次繼續")
     print(f"季報完成 {ok} 檔，目前共 {len(glob.glob(os.path.join(d, '*.json')))} 檔")
+    if os.environ.get("FIN_LEFT"):  # 補季報流程用：還缺幾檔
+        left = len([c for c in codes if not os.path.exists(os.path.join(d, f"{c}.json"))])
+        open(os.environ["FIN_LEFT"], "w").write(str(left))
 
 
 if __name__ == "__main__":

@@ -1,0 +1,58 @@
+name: 補季報（快速）
+
+# 缺季報的股票先只抓損益表（每檔 1 次 FinMind 請求），讓 EPS、三率等條件選股涵蓋全部上市櫃。
+# 每輪用掉約一小時的免費額度，然後等額度恢復再跑下一輪；一次最多 5 輪，還沒補完就自己再開一次。
+# 資產負債表、現金流、股利與長週期 K 線由原本的夜間排程（每日更新收盤資料，第 4 批）陸續完整補上。
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: fin-backfill
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 分輪補季報
+        env:
+          FINMIND_TOKEN: ${{ secrets.FINMIND_TOKEN }}
+          FIN_LITE: "1"
+          FIN_N: "580"
+          FIN_MIN: "50"
+          FIN_LEFT: /tmp/fin_left
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          echo 1 > /tmp/fin_left
+          for round in 1 2 3 4 5; do
+            t0=$(date +%s)
+            python scripts/fetch_extra.py fin || true
+            git add data/fin
+            if ! git diff --cached --quiet; then
+              git commit -qm "chore: 補季報（快速）第 $round 輪"
+              for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q && break; sleep 15; done
+            fi
+            left=$(cat /tmp/fin_left)
+            echo "第 $round 輪結束，還缺 $left 檔"
+            if [ "$left" = "0" ]; then break; fi
+            if [ "$round" -lt 5 ]; then
+              wait=$((3720 - $(date +%s) + t0)); if [ "$wait" -gt 0 ]; then echo "等 $wait 秒讓額度恢復"; sleep "$wait"; fi
+            fi
+          done
+          echo "LEFT=$(cat /tmp/fin_left)" >> "$GITHUB_ENV"
+      - name: 還沒補完就再開一次，補完就重算焦點頁
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$LEFT" != "0" ]; then gh workflow run fin-backfill.yml --ref main
+          else gh workflow run update-data.yml --ref main -f batch=9; fi
