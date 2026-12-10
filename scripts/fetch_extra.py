@@ -101,8 +101,9 @@ FIN_V = 3
 FIN_START = "2016-01-01"
 
 
-def fin_one(code, start, lite=False):
-    inc = get("TaiwanStockFinancialStatements", code, start)
+def fin_one(code, start, lite=False, have=None):
+    # have：快速補留下的季報列（已有損益表），完整補時不再重抓損益表，省一次請求
+    inc = [] if have else get("TaiwanStockFinancialStatements", code, start)
     if inc is None:
         return None
     if lite:
@@ -112,7 +113,7 @@ def fin_one(code, start, lite=False):
         cf = get("TaiwanStockCashFlowsStatement", code, start) or []
         dv = get("TaiwanStockDividend", code, start) or []
         px = get("TaiwanStockPrice", code, start) or []
-    q = {}
+    q = {r[0]: list(r) for r in (have or [])}
     for rows, keys in ((inc, {"Revenue": 1, "GrossProfit": 2, "OperatingIncome": 3, "TotalNonoperatingIncomeAndExpense": 4,
                               "PreTaxIncome": 5, "TAX": 6, "IncomeAfterTaxes": 7, "EPS": 8,
                               "EquityAttributableToOwnersOfParent": 12}),
@@ -201,7 +202,14 @@ def fin():
     if FIN_LITE:
         todo = need
     elif os.environ.get("FIN_ONLY_LITE") == "1":
-        todo = need + [c for a, c in sorted(stale, reverse=True) if a == 9999]
+        # 只有損益表的檔案依近 20 日成交值由大到小補，常看的股票先完整
+        def amt(c):
+            try:
+                k = json.load(open(os.path.join(ROOT, "data", "stock", f"{c}.json"), encoding="utf-8"))["d"][-20:]
+                return sum(x[3] * x[4] for x in k)
+            except Exception:
+                return 0
+        todo = need + sorted((c for a, c in stale if a == 9999), key=lambda c: -amt(c))
     else:
         todo = need + [c for _, c in sorted(stale, reverse=True)]
     todo = todo[:FIN_N]
@@ -213,7 +221,14 @@ def fin():
             if time.time() - t0 > FIN_MIN * 60:
                 print(f"已跑 {FIN_MIN} 分鐘，先停在這裡，下次繼續")
                 break
-            r = fin_one(c, FIN_START, FIN_LITE)
+            have = None
+            if not FIN_LITE:
+                p = os.path.join(d, f"{c}.json")
+                if os.path.exists(p):
+                    j0 = json.load(open(p, encoding="utf-8"))
+                    if j0.get("lite") and j0.get("q"):
+                        have = j0["q"]
+            r = fin_one(c, FIN_START, FIN_LITE, have)
             if r is None:
                 continue
             o = {"u": today.isoformat(), "v": FIN_V, "q": r[0], "dv": r[1], "w": r[2], "m": r[3]}
