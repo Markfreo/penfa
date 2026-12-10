@@ -1,10 +1,17 @@
-name: 補季報（快速）
+name: 補季報
 
 # 缺季報的股票先只抓損益表（每檔 1 次 FinMind 請求），讓 EPS、三率等條件選股涵蓋全部上市櫃。
 # 每輪用掉約一小時的免費額度，然後等額度恢復再跑下一輪；一次最多 5 輪，還沒補完就自己再開一次。
 # 資產負債表、現金流、股利與長週期 K 線由原本的夜間排程（每日更新收盤資料，第 4 批）陸續完整補上。
+# mode=full：把快速補的檔案（只有損益表）補成完整資料（資產負債、現金流、股利、週月 K），每檔 4～5 次請求。
 on:
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "lite＝缺季報的先抓損益表；full＝把只有損益表的補成完整資料"
+        type: choice
+        options: ["full", "lite"]
+        default: "full"
 
 permissions:
   contents: write
@@ -26,8 +33,9 @@ jobs:
       - name: 分輪補季報
         env:
           FINMIND_TOKEN: ${{ secrets.FINMIND_TOKEN }}
-          FIN_LITE: "1"
-          FIN_N: "580"
+          FIN_LITE: ${{ inputs.mode == 'lite' && '1' || '0' }}
+          FIN_ONLY_LITE: "1"
+          FIN_N: ${{ inputs.mode == 'lite' && '580' || '150' }}
           FIN_MIN: "50"
           FIN_LEFT: /tmp/fin_left
         run: |
@@ -39,7 +47,7 @@ jobs:
             python scripts/fetch_extra.py fin || true
             git add data/fin
             if ! git diff --cached --quiet; then
-              git commit -qm "chore: 補季報（快速）第 $round 輪"
+              git commit -qm "chore: 補季報（${{ inputs.mode }}）第 $round 輪"
               for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q && break; sleep 15; done
             fi
             left=$(cat /tmp/fin_left)
@@ -54,5 +62,5 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ "$LEFT" != "0" ]; then gh workflow run fin-backfill.yml --ref main
+          if [ "$LEFT" != "0" ]; then gh workflow run fin-backfill.yml --ref main -f mode=${{ inputs.mode }}
           else gh workflow run update-data.yml --ref main -f batch=9; fi

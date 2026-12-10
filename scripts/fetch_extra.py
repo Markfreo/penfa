@@ -198,7 +198,12 @@ def fin():
             stale.append((age, c))
     pri = set(topic_codes())  # 題材股先補
     need.sort(key=lambda c: c not in pri)
-    todo = need if FIN_LITE else need + [c for _, c in sorted(stale, reverse=True)]
+    if FIN_LITE:
+        todo = need
+    elif os.environ.get("FIN_ONLY_LITE") == "1":
+        todo = need + [c for a, c in sorted(stale, reverse=True) if a == 9999]
+    else:
+        todo = need + [c for _, c in sorted(stale, reverse=True)]
     todo = todo[:FIN_N]
     print(f"季報：缺 {len(need)} 檔、需更新 {len(stale)} 檔，這次處理 {len(todo)} 檔")
     ok = 0
@@ -222,7 +227,12 @@ def fin():
         print(f"::warning::FinMind 額度用完（{e}），這次完成 {ok} 檔，下次繼續")
     print(f"季報完成 {ok} 檔，目前共 {len(glob.glob(os.path.join(d, '*.json')))} 檔")
     if os.environ.get("FIN_LEFT"):  # 補季報流程用：還缺幾檔
-        left = len([c for c in codes if not os.path.exists(os.path.join(d, f"{c}.json"))])
+        def lacking(c):
+            p = os.path.join(d, f"{c}.json")
+            if not os.path.exists(p):
+                return True
+            return not FIN_LITE and bool(json.load(open(p, encoding="utf-8")).get("lite"))
+        left = len([c for c in codes if lacking(c)])
         open(os.environ["FIN_LEFT"], "w").write(str(left))
 
 
