@@ -13,7 +13,7 @@ import re
 import subprocess
 import time
 
-REPO = os.environ["GITHUB_REPOSITORY"]
+REPO = os.environ.get("GITHUB_REPOSITORY", "")
 RUN_ID = int(os.environ.get("GITHUB_RUN_ID", "0"))
 CLOCK_MIN = float(os.environ.get("CLOCK_MIN", "330"))
 WINDOW = 60  # 排程時間過後幾分鐘內還會補觸發
@@ -54,10 +54,10 @@ def expand(field, lo, hi):
     return vals
 
 
-def due(cron, now):
-    """cron 在 now 之前 WINDOW 分鐘內的觸發時間（UTC），沒有就回傳 None。"""
+def due(cron, now, window=WINDOW):
+    """cron 在 now 之前 window 分鐘內的觸發時間（UTC），沒有就回傳 None。"""
     mi, ho, dom, mo, dow = cron.split()
-    for back in range(0, WINDOW + 1):
+    for back in range(0, window + 1):
         t = (now - dt.timedelta(minutes=back)).replace(second=0, microsecond=0)
         if (t.minute in expand(mi, 0, 59) and t.hour in expand(ho, 0, 23) and t.day in expand(dom, 1, 31)
                 and t.month in expand(mo, 1, 12) and (t.isoweekday() % 7) in expand(dow, 0, 6)):
@@ -112,4 +112,9 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    if len(sys.argv) > 2 and sys.argv[1] == "late":
+        # GitHub 的 schedule 遲到超過 90 分鐘就不算數（時鐘會在正確時間觸發），印出 1 表示遲到
+        print(0 if due(sys.argv[2], dt.datetime.now(dt.timezone.utc), 90) else 1)
+    else:
+        main()

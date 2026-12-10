@@ -61,6 +61,9 @@ jobs:
       focus: ${{ steps.p.outputs.focus }}
       fnews: ${{ steps.p.outputs.fnews }}
     steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts
       - id: p
         env:
           EV: ${{ github.event_name }}
@@ -71,8 +74,11 @@ jobs:
           TITLE: ${{ github.event_name == 'schedule' && format('排程 {0}', github.event.schedule) || format('排程 {0}', inputs.sched) }}
         run: |
           batch=""; backfill="240"; chip=0; news=0; focus=0; fnews=0
+          if [ "$EV" = "schedule" ] && [ "$(python3 scripts/schedule_clock.py late "$SC")" = "1" ]; then
+            echo "GitHub 排程（$SC）遲到超過 90 分鐘，跳過；正確時間由排程時鐘觸發"; SC=skip
+          fi
           if [ "$EV" = "workflow_dispatch" ] && [ -n "$SCHED" ]; then EV=schedule; SC="$SCHED"; fi
-          if [ "$EV" = "schedule" ]; then
+          if [ "$EV" = "schedule" ] && [ "$SC" != "skip" ]; then
             # 排程與排程時鐘可能都觸發同一個時段，90 分鐘內已有同名執行就跳過
             since=$(date -u -d '-90 min' +%Y-%m-%dT%H:%M:%SZ)
             dup=$(gh api "repos/${{ github.repository }}/actions/workflows/update-data.yml/runs?per_page=100&created=>=$since" \
