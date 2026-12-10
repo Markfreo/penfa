@@ -12,6 +12,7 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -61,6 +62,10 @@ def get(dataset, data_id, start):
             last = j.get("msg")
         except QuotaExceeded:
             raise
+        except urllib.error.HTTPError as e:  # 額度用完時 FinMind 直接回 HTTP 402，不要當成網路錯誤重試
+            if e.code in (402, 429):
+                raise QuotaExceeded(f"HTTP {e.code}")
+            last = e
         except Exception as e:  # 網路錯誤就重試
             last = e
         time.sleep(3 * (attempt + 1))
