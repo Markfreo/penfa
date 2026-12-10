@@ -29,6 +29,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           left() { python -c "import json,os;u=json.load(open('data/universe.json'))['s'];print(sum(not os.path.exists(f'data/news/{c}.json') for c,*_ in u))"; }
+          start=$(left)
           for round in 1 2 3 4 5; do
             before=$(left)
             python scripts/fetch_news.py || true
@@ -42,7 +43,10 @@ jobs:
             if [ "$now" = "0" ]; then break; fi
             if [ "$now" = "$before" ]; then echo "這輪沒有進度，可能被擋，等 10 分鐘"; sleep 600; fi
           done
-          echo "LEFT=$(left)" >> "$GITHUB_ENV"
+          end=$(left)
+          # 整次都沒有進度就不再自己重開，避免一直空轉
+          if [ "$end" = "$start" ]; then end=0; echo "整次沒有進度，停止接力"; fi
+          echo "LEFT=$end" >> "$GITHUB_ENV"
       - name: 還沒補完就再開一次
         env:
           GH_TOKEN: ${{ github.token }}
