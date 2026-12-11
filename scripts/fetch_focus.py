@@ -827,6 +827,46 @@ def main():
         f_by[gid], t_by[gid] = fs, ts
     out["th"] = {"d": last_chip, "f": f_by, "t": t_by}
 
+    # ---- 題材籌碼排行：題材內「近 5 個交易日合計買超」的公司比例，比全市場高多少（大戶：千張大戶持股比本週增加）
+    hd0 = max((j["h"][-1][0] for j in chips.values() if len(j.get("h") or []) >= 2), default="")
+    buyer = {"f": {}, "t": {}, "h": {}}
+    for code, j in chips.items():
+        if not re.fullmatch(r"[1-9]\d{3}", code):
+            continue
+        rows = chip_rows(j)
+        if len(rows) >= 5 and rows[-1][0] == last_chip:
+            buyer["f"][code] = sum(r[2] for r in rows[-5:]) > 0
+            buyer["t"][code] = sum(r[4] for r in rows[-5:]) > 0
+        hs = j.get("h") or []
+        if len(hs) >= 2 and hs[-1][0] == hd0:
+            buyer["h"][code] = hs[-1][2][14] > hs[-2][2][14]
+    tc = {"d": last_chip, "hd": hd0, "m": {}, "g": {}, "x": {}}
+    for k, m in buyer.items():
+        tc["m"][k] = r2(sum(m.values()) / len(m) * 100, 1) if m else None
+        rows, skip = [], 0
+        for gid, codes in groups.items():
+            have = [c for c in codes if c in m]
+            if len(have) < 8:
+                skip += 1
+                continue
+            b = sum(m[c] for c in have)
+            rows.append([gid, b, len(have), r2(b / len(have) * 100, 1)])
+        rows.sort(key=lambda x: (-x[3], -x[2]))
+        tc["g"][k], tc["x"][k] = rows, skip
+    out["tc"] = tc
+
+    # ---- 條件選股清單用的近 25 日收盤（小 K 線）
+    sp = {}
+    for arr in S.values():
+        for code, _ in arr:
+            if code not in sp and code in stocks:
+                sp[code] = [x[3] for x in stocks[code]["d"][-25:]]
+    for m in ev_dates.values():
+        for code in m:
+            if code not in sp and code in stocks:
+                sp[code] = [x[3] for x in stocks[code]["d"][-25:]]
+    out["sp"] = sp
+
     # ---- 市場數據排行
     rk = {"d": last_chip, "md": last_mg}
     lst = []

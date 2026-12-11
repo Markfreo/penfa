@@ -28,9 +28,9 @@ on:
   workflow_dispatch:
     inputs:
       batch:
-        description: "要跑哪一批（1＝題材 125 家，2＝其餘概念股，3＝全部上市櫃與 ETF，4＝季報與籌碼，5＝只跑籌碼，6＝只跑新聞，7＝只跑重大訊息，8＝焦點頁產業新聞，9＝只重算焦點頁）"
+        description: "要跑哪一批（1＝題材 125 家，2＝其餘概念股，3＝全部上市櫃與 ETF，4＝季報與籌碼，5＝只跑籌碼，6＝只跑新聞，7＝只跑重大訊息，8＝焦點頁產業新聞，9＝只重算焦點頁，10＝每日焦點題材（Claude 解析））"
         type: choice
-        options: ["3", "2", "1", "4", "5", "6", "7", "8", "9"]
+        options: ["3", "2", "1", "4", "5", "6", "7", "8", "9", "10"]
         default: "3"
       sched:
         description: "排程時鐘用：要模擬哪一個排程（cron 字串），手動執行留空"
@@ -60,6 +60,7 @@ jobs:
       news: ${{ steps.p.outputs.news }}
       focus: ${{ steps.p.outputs.focus }}
       fnews: ${{ steps.p.outputs.fnews }}
+      dpick: ${{ steps.p.outputs.dpick }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -73,7 +74,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TITLE: ${{ github.event_name == 'schedule' && format('排程 {0}', github.event.schedule) || format('排程 {0}', inputs.sched) }}
         run: |
-          batch=""; backfill="240"; chip=0; news=0; focus=0; fnews=0
+          batch=""; backfill="240"; chip=0; news=0; focus=0; fnews=0; dpick=0
           if [ "$EV" = "schedule" ] && [ "$(python3 scripts/schedule_clock.py late "$SC")" = "1" ]; then
             echo "GitHub 排程（$SC）遲到超過 90 分鐘，跳過；正確時間由排程時鐘觸發"; SC=skip
           fi
@@ -94,6 +95,7 @@ jobs:
               7) batch=m ;;
               8) fnews=1 ;;
               9) focus=1 ;;
+              10) dpick=1 ;;
             esac
           elif [ "$EV" = "push" ]; then
             batch=3
@@ -104,8 +106,8 @@ jobs:
               "37 6 * * 1-5") batch=3; backfill=0 ;;
               "37 7 * * 1-5") batch=1 ;;
               "47 8 * * 1-5") batch=2 ;;
-              "7 11 * * 1-5") batch=3; chip=1 ;;
-              "17 13 * * 1-5") chip=1 ;;
+              "7 11 * * 1-5") batch=3; chip=1; dpick=1 ;;
+              "17 13 * * 1-5") chip=1; dpick=1 ;;
               "23 14-21 * * *") batch=4; chip=1; news=1 ;;
               "37 0 * * 6") chip=1 ;;
               "47 2 * * *") fnews=1 ;;
@@ -113,8 +115,8 @@ jobs:
           fi
           # 收盤或籌碼有更新就重算焦點頁（只跑重大訊息的那幾次也重算，事件區要跟著更新）
           if [ -n "$batch" ] || [ "$chip" = "1" ]; then focus=1; fi
-          echo "batch=$batch backfill=$backfill chip=$chip news=$news focus=$focus fnews=$fnews"
-          { echo "batch=$batch"; echo "backfill=$backfill"; echo "chip=$chip"; echo "news=$news"; echo "focus=$focus"; echo "fnews=$fnews"; } >> "$GITHUB_OUTPUT"
+          echo "batch=$batch backfill=$backfill chip=$chip news=$news focus=$focus fnews=$fnews dpick=$dpick"
+          { echo "batch=$batch"; echo "backfill=$backfill"; echo "chip=$chip"; echo "news=$news"; echo "focus=$focus"; echo "fnews=$fnews"; echo "dpick=$dpick"; } >> "$GITHUB_OUTPUT"
 
   update:
     needs: plan
@@ -242,4 +244,34 @@ jobs:
           git add data/focus_news.json 2>/dev/null || true
           if git diff --cached --quiet; then echo "資料沒有變動"; exit 0; fi
           git commit -m "chore: 更新產業焦點新聞 $(TZ=Asia/Taipei date +%F)"
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 10; done
+
+  dpick:
+    # 每日焦點題材頁：三大法人公布後挑題材與代表公司，Claude 對照新聞寫解析（當天已有解析就跳過）
+    needs: [plan, update, chip, focus]
+    if: ${{ always() && needs.plan.outputs.dpick == '1' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 安裝 Anthropic SDK
+        run: pip install "anthropic>=2.18,<3"
+      - name: 取最新資料
+        run: git pull --rebase origin main
+      - name: 挑每日焦點題材
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python scripts/fetch_daily_pick.py
+      - name: 有變動就提交
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/daily.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "資料沒有變動"; exit 0; fi
+          git commit -m "chore: 更新每日焦點題材 $(TZ=Asia/Taipei date +%F)"
           for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 10; done
