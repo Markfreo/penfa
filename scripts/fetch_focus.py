@@ -102,6 +102,14 @@ def yahoo(sym, rng):
                 d = dt.datetime.fromtimestamp(t + off, dt.timezone.utc).strftime("%Y-%m-%d")
                 o = o if o is not None else c
                 rows.append([d, r2(o), r2(max(h or c, o, c)), r2(min(l or c, o, c)), r2(c)])
+            # Yahoo 有時當天日 K 的收盤是空的，最新價只放在 meta：補成當天這根
+            meta = r["meta"]
+            mp, mt = meta.get("regularMarketPrice"), meta.get("regularMarketTime")
+            if mp and mt:
+                md = dt.datetime.fromtimestamp(mt + off, dt.timezone.utc).strftime("%Y-%m-%d")
+                if not rows or md > rows[-1][0]:
+                    hi, lo = meta.get("regularMarketDayHigh") or mp, meta.get("regularMarketDayLow") or mp
+                    rows.append([md, r2(rows[-1][4] if rows else mp), r2(max(hi, mp)), r2(min(lo, mp)), r2(mp)])
             # 同一天重複（盤中）只留最後一筆
             out = {}
             for x in rows:

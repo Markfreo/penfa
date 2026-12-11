@@ -209,8 +209,16 @@ def main():
             stale.append(k)
     amt = lambda k: -(q.get(k, {}).get("c", 0) * q.get(k, {}).get("v", 0))  # noqa: E731
     pri = set(topic_codes())  # 題材股先補
-    todo = (sorted(need, key=lambda k: (k not in pri, amt(k))) + sorted(stale, key=amt))[:BACKFILL]
-    print(f"缺歷史 {len(need)} 檔、需更新 {len(stale)} 檔，這次處理 {len(todo)} 檔")
+    # 前一個交易日：所有歷史檔裡比今天行情日早的最近一天（只看題材股的話，題材股沒更新時會判錯）
+    qd = max((v["d"] for v in q.values() if v.get("d")), default="")
+    hist = {k: load_hist(k) for k in uni}
+    prev_day = max([""] + [d for h in hist.values() if h for d in h["ds"][-5:] if d < qd])
+    # 中間漏了交易日的（最後一天早於前一個交易日）：用 FinMind 重抓整段補回，3 天內重抓過的先不重抓
+    gap = [k for k, h in hist.items() if h and k not in core and k not in need and h["ds"][-1] < prev_day
+           and (today - dt.date.fromisoformat(h.get("updated") or "2000-01-01")).days >= 3]
+    stale = [k for k in stale if k not in gap]
+    todo = (sorted(need, key=lambda k: (k not in pri, amt(k))) + sorted(gap, key=amt) + sorted(stale, key=amt))[:BACKFILL]
+    print(f"前一個交易日 {prev_day}；缺歷史 {len(need)} 檔、漏天 {len(gap)} 檔、需更新 {len(stale)} 檔，這次處理 {len(todo)} 檔")
     done = 0
     try:
         for i, k in enumerate(todo, 1):
@@ -224,12 +232,6 @@ def main():
     # 2) 用今天的開放資料更新每一檔（題材與概念股除外），並把今天這根接到歷史檔
     #    只有歷史檔最後一天正好是前一個交易日才接，避免中間缺天；缺的等 30 天一次的完整更新補回
     ok = added = 0
-    qd = max((v["d"] for v in q.values() if v.get("d")), default="")
-    prev_day = ""
-    for k in list(core)[:80]:
-        h = load_hist(k)
-        if h:
-            prev_day = max([prev_day] + [d for d in h["ds"][-5:] if d < qd])
     for k in uni:
         if k in core or k not in q:
             continue
