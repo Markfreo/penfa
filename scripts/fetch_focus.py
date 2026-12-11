@@ -680,6 +680,13 @@ def events(names, chips, old):
 
 
 # ---------------------------------------------------------------- 主程式
+def topics_from_index():
+    """96 個細分題材（index.html 的 TOPICS），id 前面加 tp:，跟網頁的寫法一樣"""
+    html = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
+    t = json.loads(re.search(r"const TOPICS=(\{.*?\});", html, re.S).group(1))
+    return {"tp:" + x["id"]: sorted({c for c, *_ in x["s"]}) for x in t["t"]}
+
+
 def main():
     old = jload(OUT, {}) or {}
     names, summ, stocks, chips = load_all()
@@ -840,11 +847,19 @@ def main():
         hs = j.get("h") or []
         if len(hs) >= 2 and hs[-1][0] == hd0:
             buyer["h"][code] = hs[-1][2][14] > hs[-2][2][14]
+    # 每檔股票近 5 個交易日外資、投信合計買賣超（張），題材頁的成分股用
+    ci = {}
+    for code, j in chips.items():
+        rows = chip_rows(j)
+        if len(rows) >= 5 and rows[-1][0] == last_chip and re.fullmatch(r"[1-9]\d{3}", code):
+            ci[code] = [sum(r[2] for r in rows[-5:]), sum(r[4] for r in rows[-5:])]
+    out["ci"] = {"d": last_chip, "s": ci}
+    tgroups = topics_from_index()
     tc = {"d": last_chip, "hd": hd0, "m": {}, "g": {}, "x": {}}
     for k, m in buyer.items():
         tc["m"][k] = r2(sum(m.values()) / len(m) * 100, 1) if m else None
         rows, skip = [], 0
-        for gid, codes in groups.items():
+        for gid, codes in tgroups.items():
             have = [c for c in codes if c in m]
             if len(have) < 8:
                 skip += 1

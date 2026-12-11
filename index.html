@@ -352,7 +352,8 @@ footer{border-top:3px solid var(--ink)}
 .fcdp{padding:4px 26px 20px;border-top:1px solid var(--line)}
 @media(max-width:560px){.fcdb{gap:12px;padding:14px 16px;min-height:88px}.fcdb .fico{width:48px;height:48px;border-radius:14px}.fcdb .fico svg{width:24px;height:24px}.fcdt b{font-size:16px}.fcdt{font-size:13px}.fcdv b{font-size:22px}.fcdv small{font-size:12px}.fcdp{padding:4px 16px 16px}.fpick>h2 .fico{width:44px;height:44px;border-radius:12px}}
 .fcdb{text-decoration:none}a.fcd.fcdb{display:flex;border:1.5px solid var(--line);border-radius:22px;background:light-dark(#f7f8fb,#141416)}a.fcd.fcdb:hover{background:light-dark(#eef0f6,#1b1b1f)}
-.fpg{max-width:880px}.fback{display:inline-flex;align-items:center;gap:4px;min-height:40px;padding:0 14px 0 8px;border:1.5px solid var(--line);border-radius:999px;text-decoration:none;font-size:15px;margin:14px 0 10px}.fback svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}.fback:hover{background:var(--pan)}
+.fpg{max-width:880px}.tci{display:block;margin-top:2px;font-size:12px}.tci:empty{display:none}.tci b{font-weight:600}
+.fback{display:inline-flex;align-items:center;gap:4px;min-height:40px;padding:0 14px 0 8px;border:1.5px solid var(--line);border-radius:999px;text-decoration:none;font-size:15px;margin:14px 0 10px}.fback svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}.fback:hover{background:var(--pan)}
 .fpgh{display:flex;align-items:baseline;gap:10px;margin:6px 0 10px}.fpgh h1{font-size:26px}
 .ftabs{display:flex;gap:22px;border-bottom:1.5px solid var(--line);margin-bottom:12px;overflow-x:auto;scrollbar-width:none}.ftabs button{border:0;background:none;padding:0 2px;min-height:42px;font-size:16px;color:var(--mut);border-bottom:2.5px solid transparent;margin-bottom:-1.5px;border-radius:0;white-space:nowrap}.ftabs button[aria-selected=true]{color:light-dark(#5a5fd8,#a5a9ff);border-bottom-color:currentColor;font-weight:700}
 .dydays{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px;scrollbar-width:thin}.dydays a{flex:none;display:flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border:1.5px solid var(--line);border-radius:12px;text-decoration:none;font-size:14px;white-space:nowrap}.dydays a small{color:var(--mut);font-size:12px}.dydays a[aria-current]{background:light-dark(#5a5fd8,#7b7fe8);border-color:transparent;color:#fff}.dydays a[aria-current] small{color:inherit}
@@ -683,9 +684,11 @@ function renderMap(){
   $('#chain').style.setProperty('--n',1);
   const rows=t.s.filter(x=>ST[x[0]]).sort((a,b)=>pq(b[0])-pq(a[0]));
   const sib=tpOf(t.cat).filter(x=>x.id!==t.id);
-  $('#chain').innerHTML=`<div class="tier tpl"><h3><span>成分股（今日漲跌排序）</span></h3><div class="srows">${rows.map(([c,r])=>`<a class="srow" href="#stock-${c}"><span class="a"><span><b>${esc(ST[c].name)}</b> <span class="mut num">${c}</span></span><span>${qs(c,'p')} ${qs(c,'pct')}</span></span><span class="r">${esc(r)}</span></a>`).join('')}</div>
+  $('#chain').innerHTML=`<div class="tier tpl"><h3><span>成分股（今日漲跌排序）</span></h3><div class="srows">${rows.map(([c,r])=>`<a class="srow" href="#stock-${c}"><span class="a"><span><b>${esc(ST[c].name)}</b> <span class="mut num">${c}</span></span><span>${qs(c,'p')} ${qs(c,'pct')}</span></span><span class="r">${esc(r)}<span class="tci" data-ci="${c}"></span></span></a>`).join('')}</div>
    <div class="tpx">${TDEEP[t.id]?`<a href="#theme-${TDEEP[t.id]}">看「${esc(THEMES.find(x=>x.id===TDEEP[t.id]).name)}」上中下游產業鏈 →</a>`:''}${sib.length?`<span class="mut">同類題材：</span>${sib.map(x=>`<a href="#tp-${x.id}">${esc(x.name)}</a>`).join('、')}`:''}</div></div>`;
-  $('#t-note').textContent='成分股與角色整理於 2026-12-09，依公司公開資訊歸類，僅供研究參考。點公司看個股頁。'}
+  $('#t-note').textContent='成分股與角色整理於 2026-12-09，依公司公開資訊歸類，僅供研究參考。外資、投信為近 5 個交易日合計買賣超（張）。點公司看個股頁。';
+  fzLoad().then(()=>{const ci=FZ.j&&FZ.j.ci;if(!ci||view!=='map'||mmode!=='tp')return;const f=v=>`<b class="num ${cls(v)}">${v>0?'+':''}${fN(v,0)}</b>`;
+   $$('#chain [data-ci]').forEach(e=>{const x=ci.s[e.dataset.ci];e.innerHTML=x?`外資 ${f(x[0])}　投信 ${f(x[1])}`:''})})}
  else{const t=THEMES.find(x=>x.id===topic),q=tq(t),tp=TOPICS.t.find(x=>TDEEP[x.id]===t.id);
   $('#t-name').textContent=t.name;$('#t-desc').innerHTML=(tp?`<span class="mut">${esc(tp.cat)}｜產業鏈深度整理｜</span>`:'')+esc(t.desc);$('#t-pct').innerHTML=tpS(t.id);$('#t-cnt').textContent=`${q.ks.length} 檔・${q.up} 漲 ${q.dn} 跌・平均漲跌幅`;
   $('#chain').style.setProperty('--n',Math.min(4,t.tiers.length));
@@ -1599,9 +1602,9 @@ const nm=k=>ST[k]?ST[k].name:k;
 const fDate=s=>s?s.slice(5).replace('-','/'):'';
 const WK='日一二三四五六';
 const fDay=s=>{if(!s)return'';const d=new Date(s+'T12:00:00');return`${d.getMonth()+1}/${d.getDate()}（${WK[d.getDay()]}）`};
-const gName=id=>{const t=THEMES.find(x=>x.id===id);if(t)return t.name;return CMAP[id]?CMAP[id].name:id};
+const gName=id=>{if(id.startsWith('tp:')&&TP[id.slice(3)])return TP[id.slice(3)].name;const t=THEMES.find(x=>x.id===id);if(t)return t.name;return CMAP[id]?CMAP[id].name:id};
 const gCodes=id=>{const t=THEMES.find(x=>x.id===id);if(t)return[...new Set(t.tiers.flatMap(x=>x.stocks.map(s=>s.code)))];return CMAP[id]?CMAP[id].s.map(x=>x[0]):[]};
-const gHref=id=>THEMES.some(x=>x.id===id)?'#theme-'+id:null;
+const gHref=id=>{if(id.startsWith('tp:')){const t=id.slice(3);return TDEEP[t]?'#theme-'+TDEEP[t]:TP[t]?'#tp-'+t:null}return THEMES.some(x=>x.id===id)?'#theme-'+id:null};
 const gStat=id=>{const ps=gCodes(id).map(k=>Q(k).pct).filter(isFinite);return{n:ps.length,up:ps.filter(x=>x>0).length,pct:ps.length?ps.reduce((a,b)=>a+b,0)/ps.length:NaN}};
 async function fzLoad(){if(FZ.load)return FZ.load;FZ.load=(async()=>{
  const get=async u=>{try{const r=await fetch(u,{cache:'no-cache'});return r.ok?await r.json():null}catch(e){return null}};
