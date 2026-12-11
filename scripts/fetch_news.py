@@ -15,6 +15,7 @@ import email.utils
 import glob
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -49,6 +50,7 @@ def fetch(name, code):
         if e.code in (403, 429, 503):
             raise Blocked(f"HTTP {e.code}")
         raise
+    body = re.sub(rb"[\x00-\x08\x0b\x0c\x0e-\x1f]", b"", body)  # 有些 RSS 夾帶 XML 不允許的控制字元
     out = []
     for it in ET.fromstring(body).iter("item"):
         title = (it.findtext("title") or "").strip()
