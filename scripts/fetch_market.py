@@ -259,6 +259,19 @@ def main():
                 h["ds"], h["d"] = h["ds"][-400:], h["d"][-400:]
             save(os.path.join(ROOT, "data", "stock", f"{k}.json"), h)
             added += 1
+    # 題材與概念股平常由 fetch_data.py 用 FinMind 更新；額度用完時 K 線會停住，這裡用開放資料先接上今天這根
+    #（同樣只在前一天剛好是前一個交易日時接；之後 FinMind 抓到時會整段覆蓋）
+    core_added = 0
+    for k in core:
+        h = hist.get(k)
+        r = q.get(k)
+        if h and r and r.get("d") == qd and h["ds"][-1] == prev_day and r.get("c"):
+            h["ds"].append(qd)
+            h["d"].append([r.get("o") or r["c"], r.get("h") or r["c"], r.get("l") or r["c"], r["c"], r.get("v") or 0])
+            save(os.path.join(ROOT, "data", "stock", f"{k}.json"), h)
+            core_added += 1
+    if core_added:
+        print(f"題材與概念股 K 線用開放資料接上今天 {core_added} 檔")
     dates = [s["d"] for s in stocks.values() if s.get("d")]
     summary["date"] = max(dates) if dates else summary.get("date")
     summary["generated"] = dt.datetime.utcnow().isoformat(timespec="seconds") + "Z"
