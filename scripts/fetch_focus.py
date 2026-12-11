@@ -932,6 +932,49 @@ def main():
     rk["big"] = big[:20]
     rk["big_dn"] = sorted(big, key=lambda y: y[1] or 0)[:20]
     out["rk"] = rk
+
+    # ---- 強勢股：日／週／月（1、5、20 個交易日）漲幅前 100 名，普通股，最後一天成交 100 張以上
+    st = {"dt": last_date}
+    for key, nd in (("d", 1), ("w", 5), ("m", 20)):
+        arr = []
+        for code, j in stocks.items():
+            if not re.fullmatch(r"[1-9]\d{3}", code) or j["ds"][-1] != last_date or len(j["d"]) <= nd:
+                continue
+            c0, c1, v = j["d"][-1 - nd][3], j["d"][-1][3], j["d"][-1][4]
+            if c0 and c1 and (v or 0) >= 100:
+                arr.append([code, r2((c1 / c0 - 1) * 100, 1)])
+        arr.sort(key=lambda x: -x[1])
+        st[key] = arr[:100]
+        if nd == 5 and len(stocks.get("2330", {}).get("ds", [])) > 5:
+            st["wf"] = stocks["2330"]["ds"][-6]
+        if nd == 20 and len(stocks.get("2330", {}).get("ds", [])) > 20:
+            st["mf"] = stocks["2330"]["ds"][-21]
+    out["st"] = st
+
+    # ---- 大戶進出：持股 200／400／800／1000 張以上的大戶，持股比例 1～4 週變化（集保每週資料）
+    lv = {"200": 10, "400": 11, "800": 13, "1000": 14}
+    hds = sorted({h[0] for j in chips.values() for h in (j.get("h") or [])})
+    bh = {"ds": hds[-5:], "g": {}}
+    for w in range(1, 5):
+        if len(hds) < w + 1:
+            continue
+        d1, d0 = hds[-1], hds[-1 - w]
+        for th, i in lv.items():
+            arr = []
+            for code, j in chips.items():
+                if not re.fullmatch(r"[1-9]\d{3}", code):
+                    continue
+                hm = {h[0]: h for h in (j.get("h") or [])}
+                if d1 not in hm or d0 not in hm:
+                    continue
+                a, b = sum(hm[d1][2][i:]), sum(hm[d0][2][i:])
+                rows = chip_rows(j)
+                tot = rows[-1][12] / rows[-1][13] * 100 if rows and rows[-1][13] else 0
+                arr.append([code, r2(a - b), r2(b), r2(a), round((a - b) / 100 * tot)])
+            arr.sort(key=lambda x: -x[1])
+            bh["g"][f"{th}_{w}"] = {"up": [x for x in arr[:50] if x[1] > 0],
+                                    "dn": [x for x in sorted(arr, key=lambda x: x[1])[:50] if x[1] < 0]}
+    out["bh"] = bh
     out["ev"] = ev
     save(OUT, out)
     print("條件數", len(S), "選股母體", len(tech_res), {k: len(v) for k, v in S.items()})

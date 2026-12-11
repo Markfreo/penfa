@@ -163,11 +163,13 @@ jobs:
           python-version: "3.12"
       - name: 抓籌碼
         run: python scripts/fetch_chip.py
+      - name: 抓全市場法人與資券金額
+        run: python scripts/fetch_market_totals.py --max 60
       - name: 有變動就提交
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/chip
+          git add data/chip data/market.json
           if git diff --cached --quiet; then echo "資料沒有變動"; exit 0; fi
           git commit -m "chore: 更新籌碼資料 $(TZ=Asia/Taipei date +%F)"
           for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 10; done
