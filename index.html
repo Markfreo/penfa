@@ -46,8 +46,8 @@ select,input{min-height:44px;padding:8px 10px;border:1.5px solid var(--line);bac
 .qtabs.q2{position:static;gap:4px;padding:0 6px}.qtabs.q2 button{flex:none;padding:0 12px;min-height:40px;font-size:14px}
 .qcat{padding:10px 10px 0;font-size:13px;font-weight:700;color:var(--mut)}.qcat+.qcg{padding-top:6px}
 .qcg{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:6px;padding:10px}
-.qcg button{display:flex;justify-content:space-between;align-items:center;gap:6px;min-height:44px;padding:6px 10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:14px "Noto Sans TC",sans-serif;cursor:pointer;text-align:left}
-.qcg button:hover,.qcr:hover{background:var(--pan)}.qcg b{font-weight:600}
+.qcg button,.qcg a.qub{display:flex;justify-content:space-between;align-items:center;gap:6px;min-height:44px;padding:6px 10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:14px "Noto Sans TC",sans-serif;cursor:pointer;text-align:left}
+.qcg button:hover,.qcg a.qub:hover,.qcr:hover{background:var(--pan)}.qcg b{font-weight:600}
 .qch{display:flex;align-items:center;gap:10px;padding:4px 12px 4px 4px;border-bottom:1px solid var(--line);flex-wrap:wrap}
 .qch button{min-height:40px;border:0;background:none;color:var(--ink);font:600 14px "Noto Sans TC",sans-serif;cursor:pointer;padding:0 8px}.qch .mut{font-size:12px}
 .qcr{display:flex;gap:10px;align-items:center;width:100%;min-height:48px;padding:8px 12px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);font:15px "Noto Sans TC",sans-serif;cursor:pointer;text-align:left}.qcr .num{margin-left:auto}.qcr>.mut:first-child{font-size:12px}
@@ -371,6 +371,7 @@ footer{border-top:3px solid var(--ink)}
 .mkr .nm b{font-size:15px}.mkr .nm small{color:var(--mut);margin-left:4px}.mkr .sb{display:block;font-size:12px;color:var(--mut);margin-top:2px}.mkr .sb b{font-size:13px;margin-right:6px}.mkr .px{text-align:right;line-height:1.35}.mkr .px>span{display:block}
 .mkf{display:block;font-size:13px;margin-top:8px;color:var(--mut)}
 .hback{display:inline-flex;align-items:center;gap:2px;min-height:38px;padding:0 12px 0 4px;margin-right:-14px;border:1.5px solid var(--line);border-radius:999px;background:none;color:inherit;font-size:15px;cursor:pointer}.hback[hidden]{display:none}.hback svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4}.hback:hover{background:var(--pan)}
+.qcg a.qub{text-decoration:none}a.qcr{text-decoration:none}
 .mktab{display:inline-flex;border:1.5px solid var(--ink);border-radius:2px;margin:0 0 12px}.mktab a{min-height:38px;padding:0 18px;display:flex;align-items:center;text-decoration:none;font-weight:700;font-size:15px}.mktab a[aria-current]{background:var(--ink);color:var(--bg)}
 #u-rng{margin-top:16px}#u-chart .mch{max-width:620px}.utp{text-decoration:none}
 .fback{display:inline-flex;align-items:center;gap:4px;min-height:40px;padding:0 14px 0 8px;border:1.5px solid var(--line);border-radius:999px;text-decoration:none;font-size:15px;margin:14px 0 10px}.fback svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}.fback:hover{background:var(--pan)}
@@ -422,7 +423,7 @@ footer{border-top:3px solid var(--ink)}
 <header>
  <div class="top"><button class="hback" id="hback" type="button" aria-label="返回上一頁" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>返回</button><a class="brand" href="#home"><i></i>噴發漲漲不停</a>
   <div class="qw" id="q-wrap"><button class="qbtn" id="q-open" type="button" aria-label="搜尋股票"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
-  <div class="qbox"><input id="q-in" type="search" placeholder="搜尋代號或名稱" autocomplete="off" enterkeyhint="go" aria-label="搜尋股票" aria-controls="q-res"><button class="qx" id="q-x" type="button" aria-label="關閉搜尋">✕</button></div>
+  <div class="qbox"><input id="q-in" type="search" placeholder="搜尋代號或名稱（台股、美股）" autocomplete="off" enterkeyhint="go" aria-label="搜尋股票" aria-controls="q-res"><button class="qx" id="q-x" type="button" aria-label="關閉搜尋">✕</button></div>
   <div class="qres" id="q-res" role="listbox" hidden></div></div></div>
  <div class="tape"><div class="tape-in" id="tape"></div></div>
 </header>
@@ -1073,11 +1074,17 @@ const qw=$('#q-wrap'),qi=$('#q-in'),qr=$('#q-res');let qsel=0,ql=[];const qn={l1
 const qrank=(k,q)=>{const n=ST[k].name.toLowerCase();return k===q?0:k.startsWith(q)?1:n===q?2:n.startsWith(q)?3:(k.includes(q)||n.includes(q))?4:9};
 const qsub=k=>{const s=ST[k];return(s.tin.length?s.tin.map(x=>x.tn):s.in.length?s.in.map(x=>x.tn):s.cin.length?s.cin.map(x=>x.cn):s.ind?[s.ind]:[]).join('、')};
 const qrow=(k,i)=>`<a class="qr${i===0?' on':''}" href="#stock-${k}" data-k="${k}" role="option"><span class="num mut">${k}</span><b>${esc(ST[k].name)}</b><span class="qt mut">${esc(qsub(k))}</span>${qs(k,'p')}${qs(k,'pct')}</a>`;
+const uqrank=(k,q)=>{const t=k.toLowerCase(),n=uNm(k).toLowerCase();return t===q?0:t.startsWith(q)?1:n===q?2:n.startsWith(q)?3:(t.includes(q)||n.includes(q))?4:9};
+const uqsub=k=>US.t.t.filter(t=>t.s.some(x=>x[0]===k)).map(t=>t.name).join('、');
+const uqrow=(k,i)=>`<a class="qr${i===0?' on':''}" href="#us-${k}" data-k="us:${k}" role="option"><span class="num mut">${k}</span><b>${esc(uNm(k))}<span class="mut" style="font-weight:400;font-size:12px"> 美股</span></b><span class="qt mut">${esc(uqsub(k))}</span>${uqs(k,'p')}${uqs(k,'pct')}</a>`;
+const qrowA=(k,i)=>k.startsWith('us:')?uqrow(k.slice(3),i):qrow(k,i);
 const qtab=(key,cur,list,c='')=>`<div class="qtabs${c}">${list.map(([v,t])=>`<button type="button" data-${key}="${v}" aria-pressed="${cur===v}">${t}</button>`).join('')}</div>`;
 const L2Q=[['tp','題材'],['cc','概念股'],['li','上市類股'],['ot','上櫃類股']],l2Of=id=>id.startsWith('tp:')?'tp':id.startsWith('L:')?'li':id.startsWith('O:')?'ot':'cc';
 const SOON='<p class="qn mut">即將推出，內容整理中。</p>';
 function qbrowse(){ql=[];qsel=-1;let h=qtab('l1',qn.l1,[['tw','台股'],['us','美股'],['gi','國際指數']]);
- if(qn.l1!=='tw')h+=SOON;
+ if(qn.l1==='us'){if(!US.t){h+='<p class="qn mut">美股資料載入中…</p>';usLoad().then(()=>{if(qn.l1==='us'&&!qi.value.trim()&&!qr.hidden)qbrowse()})}
+  else h+=US.t.c.map(c=>`<div class="qcat">${esc(c)}</div><div class="qcg">${uOf(c).map(t=>`<a class="qub" href="#ustp-${esc(t.id)}" data-tpl="1"><b>${esc(t.name)}</b><span class="mut num">${t.s.length}</span></a>`).join('')}</div>`).join('')}
+ else if(qn.l1!=='tw')h+=SOON;
  else{h+=qtab('l2',qn.l2,L2Q,' q2');
   const gl=qn.l2==='cc'?CONCEPTS.map(c=>({id:c.id,name:c.name,n:c.s.length})):indList(qn.l2==='li'?'L':'O').map(g=>({id:g.id,name:g.name,n:g.s.length}));
   if(!qn.c&&qn.l2==='tp')h+=TCATS.map(c=>`<div class="qcat">${esc(c)}</div><div class="qcg">${tpOf(c).map(t=>`<button type="button" data-c="tp:${esc(t.id)}"><b>${esc(t.name)}</b><span class="mut num">${t.s.length}</span></button>`).join('')}</div>`).join('');
@@ -1086,11 +1093,15 @@ function qbrowse(){ql=[];qsel=-1;let h=qtab('l1',qn.l1,[['tw','台股'],['us','�
  qr.innerHTML=h;qr.hidden=false}
 function qrun(){const q=qi.value.trim().toLowerCase();if(!q){qbrowse();return}
  const cs=[...TOPICS.t.map(t=>GRP('tp:'+t.id)).filter(c=>c.name.toLowerCase().includes(q)||c.cat.toLowerCase().includes(q)),...[...CONCEPTS.map(c=>GRP(c.id)),...Object.keys(IMAP).map(GRP)].filter(c=>c.name.toLowerCase().includes(q))].slice(0,6);
- ql=ALL.map(k=>[k,qrank(k,q)]).filter(x=>x[1]<9).sort((a,b)=>a[1]-b[1]||pq(b[0])-pq(a[0])).slice(0,8).map(x=>x[0]);qsel=0;
- qr.innerHTML=cs.map(c=>`<button type="button" class="qcr" data-c="${esc(c.id)}"><span class="mut">${c.cat?esc(c.cat):c.kind}</span><b>${esc(c.name)}</b><span class="mut num">${c.s.length} 檔 →</span></button>`).join('')+(ql.length?ql.map(qrow).join(''):cs.length?'':'<p class="qn mut">找不到符合的股票</p>');qr.hidden=false}
+ const tw=ALL.map(k=>[k,qrank(k,q),0]).filter(x=>x[1]<9);
+ if(!US.t)usLoad().then(()=>{if(qi.value.trim().toLowerCase()===q&&!qr.hidden)qrun()});
+ const us=US.t?Object.keys(US.t.n).map(k=>['us:'+k,uqrank(k,q),1]).filter(x=>x[1]<9):[];
+ const usc=US.t?US.t.t.filter(t=>t.name.toLowerCase().includes(q)||t.cat.toLowerCase().includes(q)).slice(0,4):[];
+ ql=[...tw,...us].sort((a,b)=>a[1]-b[1]||a[2]-b[2]||(a[2]?upq(b[0].slice(3))-upq(a[0].slice(3)):pq(b[0])-pq(a[0]))).slice(0,10).map(x=>x[0]);qsel=0;
+ qr.innerHTML=usc.map(t=>`<a class="qcr" href="#ustp-${esc(t.id)}" data-tpl="1"><span class="mut">美股・${esc(t.cat)}</span><b>${esc(t.name)}</b><span class="mut num">${t.s.length} 檔 →</span></a>`).join('')+cs.map(c=>`<button type="button" class="qcr" data-c="${esc(c.id)}"><span class="mut">${c.cat?esc(c.cat):c.kind}</span><b>${esc(c.name)}</b><span class="mut num">${c.s.length} 檔 →</span></button>`).join('')+(ql.length?ql.map(qrowA).join(''):cs.length||usc.length?'':'<p class="qn mut">找不到符合的股票</p>');qr.hidden=false}
 function qmark(){$$('#q-res .qr').forEach((a,i)=>a.classList.toggle('on',i===qsel));const o=$('#q-res .qr.on');if(o)o.scrollIntoView({block:'nearest'})}
 function qclose(){qw.classList.remove('open');qr.hidden=true;qi.value='';ql=[];qn.c=null;qi.blur()}
-function qgo(k){qclose();location.hash='stock-'+k}
+function qgo(k){qclose();location.hash=k.startsWith('us:')?'us-'+k.slice(3):'stock-'+k}
 function qopenC(id){qw.classList.add('open');qi.value='';qn.l1='tw';qn.l2=l2Of(id);qn.c=id;qbrowse();qr.scrollTop=0}
 $('#q-open').addEventListener('click',()=>{qw.classList.add('open');qi.focus()});
 $('#q-x').addEventListener('click',qclose);
