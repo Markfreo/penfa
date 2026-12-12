@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-12-02",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "產品營收年增 45%、連四季加速，全年財測上調到 62.32 億美元，但 AI 工作負載拉低毛利率",
+   "sub": "FY2027 第三季（2026 年 8～10 月）營收 17.35 億美元、年增 43%，產品營收約 16.8 億美元、年增 45%，非 GAAP 產品毛利率 72.6%（去年同期 75.9%），GAAP EPS -0.65 美元",
+   "kp": [["第四季產品營收財測", "17.19～17.24 億美元", "年增 40%～41%，非 GAAP 營益率 15.5%"],
+          ["FY2027 全年產品營收財測", "62.32 億美元", "原為 60.7 億美元，年增 39%"],
+          ["FY2027 非 GAAP 營益率", "15%", "原為 14.5%；產品毛利率財測由 74.0% 下修至 73.5%"],
+          ["剩餘履約義務（RPO）", "96 億美元", "淨營收留存率 129%（上季 126%）"]],
+   "say": [["成長動能", ["執行長 Sridhar Ramaswamy 表示產品營收已連續第四季加速", "年貢獻逾 100 萬美元客戶 906 家，本季新增 78 家創紀錄；新增 8 家 Forbes 全球 2000 大企業", "今年收購的可觀測性公司 Observe 對全年成長約貢獻 1 個百分點"]],
+           ["AI 產品", ["CoWork 帳戶超過 8,500 個，32% 的 Snowflake 使用者在用 CoCo", "Cortex AI Gateway 幫客戶管理模型、工具與花費", "與 Microsoft 簽下約五年、數十億美元的 Azure 承諾，新增 Oracle 與 Nebius 為雲端供應商"]],
+           ["毛利率與獲利", ["管理層說明 AI 工作負載貢獻毛利率較低，造成產品組合效應", "將透過與雲端業者議價、AI 提升效率與自行在 GPU 上跑開源模型改善毛利率", "財務長 Brad Floering 表示仍照計畫在 FY2028 第四季達成 GAAP 獲利"]]],
+   "risk": ["AI 工作負載毛利率較低，產品毛利率從 75.9% 降至 72.6%", "第四季成長財測低於第三季；調整後 EPS 低於市場預期（報導）", "GAAP 仍虧損，股票酬勞費用高；本季發行 43 億美元可轉換公司債"],
+   "src": [["Let's Data Science：Snowflake 第三季營收年增 43%、上調全年財測", "https://letsdatascience.com/news/snowflake-raises-fy2027-guidance-after-43-q3-revenue-growth-f85c96e6"],
+           ["Snowflake FY27 第三季法說會逐字稿", "https://singjupost.com/snowflake-q3-fy27-earnings-call-transcript/"],
+           ["PPC Land：Snowflake 上調全年財測至 62.3 億美元", "https://ppc.land/snowflake-lifts-full-year-forecast-to-6-23bn-as-product-revenue-grows-45/"],
+           ["IT Brief：AI 產品帶動 Snowflake 上調展望", "https://itbrief.com.au/story/snowflake-raises-outlook-as-ai-products-drive-growth"]]
+ }],
+ "tl": [["2026-09", "發行 43 億美元可轉換公司債（2029 與 2031 年到期），部分用於買回 2027 年到期債券"]],
+ "pipe": [["CoWork／CoCo AI 代理工具", "量產", "CoWork 帳戶逾 8,500 個，32% 使用者在用 CoCo", "AI 工作負載對毛利率的影響"],
+          ["Oracle、Nebius 雲端容量", "驗證", "新增為雲端供應商，容量預計第四季上線", "第四季產能與成本"]]
+}

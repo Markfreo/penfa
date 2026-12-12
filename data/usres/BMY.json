@@ -1,0 +1,26 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-29",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "成長型產品營收年增 12%，上調全年營收財測至 497.5～502.5 億美元；新藥 Zenbexus 獲准上市",
+   "sub": "2026Q3 營收 130.7 億美元、年增 7%，GAAP 毛利率 68.3%，GAAP EPS 1.05 美元、非 GAAP EPS 1.35 美元（含每股 −0.58 美元併購研發費用與授權收入淨影響）",
+   "kp": [["2026 全年營收財測", "497.5～502.5 億美元", "原為 490～500 億美元"],
+          ["2026 全年非 GAAP EPS 財測", "6.35～6.55 美元", "含每股 −0.60 美元併購研發與授權收入影響"],
+          ["Eliquis 全年營收", "年增 20～25%", "舊產品組合全年營收預估年減 3～5%"],
+          ["成本精簡計畫", "20 億美元", "2027 年底前完成，進度符合預期"]],
+   "say": [["成長型產品", ["執行長 Christopher Boerner 說成長型產品營收年增 12% 至 77 億美元，主要來自 Opdivo Qvantig、Breyanzi、Reblozyl、Camzyos 與 Opdualag", "已有 8 個產品年化營收超過 10 億美元", "多發性骨髓瘤新藥 Zenbexus（iberdomide）為第一個獲准上市的 CELMoD，商業長 Adam Lenkowsky 說上市初期採用情況令人滿意"]],
+           ["研發管線", ["醫療長 Cristian Massacesi 說 admilparant 的 IPF 三期試驗 60 mg 劑量達主要指標，120 mg 未達統計顯著，PPF 試驗明年初公布", "milvexian 次發性中風預防試驗預計今年公布、心房顫動試驗 2027 年第一季公布", "Cobenfy 阿茲海默症精神病 ADAPT 試驗預計 2027 年公布頂線結果"]],
+           ["財務與併購", ["財務長 David Elkins 說要面對 Eliquis 約 15～20 億美元的營收下滑（歐洲專利到期），由成長型產品與成本精簡抵銷", "Q3 營運現金流約 42 億美元，期末現金與有價證券約 130 億美元", "Boerner 說併購仍是資金運用首要選項，不設交易規模限制"]]],
+   "risk": ["Eliquis 2026 年第四季起歐洲專利到期，公司預估營收減少 15～20 億美元（報導）", "Opdivo 營收年減 6% 至約 24 億美元，Cobenfy 銷售受庫存去化影響、成長慢於預期（報導）", "自體免疫 CAR-T 計畫 zola-cel 因 5 級敗血症事件暫停，重啟時程未定（報導）"],
+   "src": [["BMS Q3 2026 財報新聞稿", "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_financials/quarterly_reports/2026/BMY-Q3-2026-Earnings-Press-Release-0039.pdf"],
+           ["BMS Q3 2026 法說簡報", "https://www.bms.com/assets/bms/us/en-us/pdf/investor-info/doc_presentations/2026/BMY-2026-Q3-Results-Investor-Presentation.pdf"],
+           ["Yahoo Finance／GuruFocus：BMY Q3 2026 法說重點", "https://finance.yahoo.com/healthcare/articles/bristol-myers-squibb-co-bmy-190849996.html"],
+           ["SEC 8-K 附件 99.1", "https://www.sec.gov/Archives/edgar/data/14272/000001427226000022/a2026q3ex991-filing.htm"]]
+ }],
+ "tl": [["2026-08", "子公司 RayzeBio 宣布投資逾 1.73 億美元在印第安納州 Whitestown 擴建放射性藥物工廠"],
+        ["2026-10", "多發性骨髓瘤新藥 Zenbexus 獲准上市；Camzyos 擴大適應症至兒童阻塞性肥厚型心肌病"]],
+ "pipe": [["Zenbexus（iberdomide）多發性骨髓瘤", "量產", "第一個獲准的 CELMoD，剛上市", "ASH 年會公布無惡化存活期（PFS）數據"],
+          ["milvexian 抗凝血藥（與 J&J 合作）", "驗證", "次發性中風預防試驗預計今年公布、心房顫動試驗 2027Q1 公布", "能否接棒 Eliquis"],
+          ["Cobenfy 阿茲海默症精神病（ADAPT）", "驗證", "三期試驗進行中", "2027 年頂線結果"]]
+}

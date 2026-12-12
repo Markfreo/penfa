@@ -1,0 +1,26 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-22",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "金價每盎司 4,317 美元撐起獲利，Q3 自由現金流 19 億美元、全年成本財測下修",
+   "sub": "2026Q3 營收 63.6 億美元、年增 15.2%，歸屬黃金產量 130.2 萬盎司，GAAP EPS 2.35 美元、調整後 EPS 2.20 美元",
+   "kp": [["全年歸屬黃金產量財測", "526 萬盎司", "維持不變；第四季預估 136.5 萬盎司"],
+          ["全年 AISC（全維持成本）財測", "每盎司 1,520 美元", "下修；第四季預估每盎司 1,900 美元"],
+          ["Q3 自由現金流", "19.1 億美元", "前三季合計 72.6 億美元"],
+          ["全年開發資本支出", "14 億美元", "維持不變；維持性資本支出 19.5 億美元"]],
+   "say": [["生產與成本", ["執行長 Natascha Viljoen 說公司仍可達成全年產量財測", "Q3 每盎司 AISC 1,454 美元、現金成本 832 美元；第四季成本將因產量與支出時點升高"]],
+           ["專案進度", ["Red Chris 塊狀崩落法（block cave）專案預計 2027 年初做最終投資決定，開發資本 42～48 億美元（100% 計），2033 年商轉", "Tanami 二期擴建豎井完工，商轉提前到 2027 年上半年底；Cadia PC2-3 預計 2026 年底完成", "Yanacocha 水處理廠總成本約 18 億美元、已花 13 億美元，2027 年完工"]],
+           ["股東回饋與資產負債", ["季配息每股 0.26 美元；上次法說後買回 16 億美元庫藏股，60 億美元授權剩 28 億美元", "期末淨現金 32 億美元，尚未扣除第四季要付給 Barrick 的 19.5 億美元"]]],
+   "risk": ["第四季成本升高、Yanacocha 水處理支出使自由現金流轉弱（報導）", "獲利高度依賴金價，Q3 實現金價較上半年回落", "Cadia 4 月發生地震事件、Lihir 受聖嬰現象供水影響等營運風險"],
+   "src": [["Newmont 第三季財報新聞稿（SEC 8-K）", "https://www.sec.gov/Archives/edgar/data/0001164727/000116472726000041/newmontq32026earningsrelea.htm"],
+           ["Kitco：Newmont 第三季獲利優於預期", "https://www.kitco.com/news/article/2026-10-22/newmont-beats-third-quarter-earnings-expectations-higher-gold-sales-boost"],
+           ["Mining.com：Newmont 優於預期但警告現金流將下滑", "https://www.mining.com/web/newmont-beats-quarterly-profit-estimates-as-record-gold-prices-offset-output-drop/"],
+           ["Barrick：與 Newmont 就 Nevada Gold Mines 合資達成協議", "https://www.barrick.com/English/news/news-details/2026/barrick-and-newmont-reach-agreement-regarding-nevada-gold-mines-joint-venture/default.aspx"]]
+ }],
+ "tl": [["2026-08", "與 Barrick 和解 Nevada Gold Mines 合資爭議，Newmont 支付 19.5 億美元並同意 Barrick 北美資產 IPO"],
+        ["2026-10", "上次法說後買回 16 億美元庫藏股，授權剩 28 億美元"]],
+ "pipe": [["Red Chris 塊狀崩落法專案", "研發", "開發資本 42～48 億美元（100% 計），首期產金 300 萬盎司、銅逾 85 萬噸", "2027 年初最終投資決定"],
+          ["Tanami 二期擴建", "試產", "豎井完工，商轉提前", "2027 年上半年底商轉"],
+          ["Ahafo North", "量產", "Q3 產金 6.9 萬盎司，持續爬坡", "第四季產量提升幅度"]]
+}

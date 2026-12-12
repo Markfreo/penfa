@@ -1,0 +1,26 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-28",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "9 月季營收 89 億英鎊、固定匯率年增 5%，專科藥品大增 15%，但疫苗年減 2%",
+   "sub": "第三季營收 89 億英鎊（實際匯率年增 4%、固定匯率年增 5%）；核心營業利益 31 億英鎊、年增 5%，核心 EPS 54.6 便士、年增 1%；總 EPS 因重組費用年減 21%",
+   "kp": [["2026 營收成長（財測）", "3～5%，落在區間上半段", "固定匯率，維持不變"],
+          ["2026 核心營業利益成長（財測）", "7～9%，落在區間上半段", "固定匯率"],
+          ["2026 核心 EPS 成長（財測）", "7～9%，落在區間下半段", "固定匯率"],
+          ["2031 年營收目標", "超過 400 億英鎊", "公司說仍在軌道上；全年股利預計 70 便士"]],
+   "say": [["專科藥品", ["專科藥品營收 39 億英鎊、年增 15%：HIV 21 億英鎊（+10%）、呼吸／免疫發炎 11 億英鎊（+21%）、腫瘤 6 億英鎊（+23%）", "一般藥品 24 億英鎊大致持平，Trelegy 8 億英鎊、年增 8%", "疫苗營收 26 億英鎊、年減 2%，表現不如預期"]],
+          ["新藥與研發管線", ["本季取得 Hibsago（美、日）、Jemperli（美）、Jideytro（美，二線）核准；Shingrix 預充填針劑在日本獲准", "2026 年計畫啟動 22 項第三期試驗，已啟動 18 項；mRNA 季節性流感第三期試驗已開始", "研發支出成長速度高於營收，壓抑核心 EPS 成長"]],
+          ["營運與成本", ["執行長 Luke Miels（2026 年初接任）推動 Accelerate Growth 重組，本季認列 3.28 億英鎊重組費用", "三年節省約 19 億英鎊年度成本，用來支應後期研發", "本季營運現金流 31 億英鎊、自由現金流 21 億英鎊，季配息 17 便士"]]],
+   "risk": ["疫苗銷售疲弱，財報後股價盤中一度下跌 7.3%（報導）", "HIV 主力成分 dolutegravir 將在 2028～2030 年失去專利保護", "研發成本成長快於營收；市場預估 2031 年營收約 366 億英鎊，低於公司 400 億英鎊目標（報導）"],
+   "src": [["GSK delivers strong Q3 performance and continued momentum（Investegate RNS）", "https://www.investegate.co.uk/announcement/rns/gsk--gsk/3rd-quarter-results/9844531"],
+           ["ChemXplore：GSK Q3 2026: Specialty Medicines Lift Sales and Core Profit", "https://chemxplore.com/news/gsk-q3-2026-results-strong-performance"],
+           ["Finimize：GSK's new drugs helped it beat Q3 forecasts", "https://finimize.com/content/gsks-new-drugs-helped-it-beat-q3-forecasts"],
+           ["Fierce Pharma：GSK scores FDA approval for Nelkarmi", "https://www.fiercepharma.com/pharma/gsk-scores-fda-approval-nelkarmi-2nd-lung-cancer-drug-nuvalent-deal"]]
+ }],
+ "tl": [["2026-07", "完成約 106 億美元收購 Nuvalent；肺癌新藥 Jideytro（zidesamtinib）獲美國 FDA 核准"],
+        ["2026-11", "第二款 Nuvalent 肺癌新藥 Nelkarmi（neladalkib）11 月 17 日獲 FDA 加速核准（報導）"]],
+ "pipe": [["Nelkarmi（neladalkib，ALK 陽性肺癌）", "量產", "11 月獲 FDA 加速核准，用於已治療過的 ALK 陽性非小細胞肺癌", "第三期 ALKAZAR 試驗（較前線用藥）"],
+          ["mRNA 季節性流感疫苗", "研發", "第三期試驗已啟動", "試驗數據公布時程"],
+          ["2026 年第三期試驗啟動計畫", "研發", "全年目標 22 項，已啟動 18 項", "年底是否達標"]]
+}

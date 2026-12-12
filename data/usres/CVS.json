@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-04",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "9 月季營收 1,084 億美元、年增 5.4%，Aetna 獲利回升、調高全年財測，並宣布拆分藥局事業",
+   "sub": "第三季營收 1,084 億美元、年增 5.4%；EPS 1.68 美元（去年同期因 57 億美元商譽減損為 -3.13 美元），調整後 EPS 2.09 美元、年增逾 30%；醫療給付率 91.3%",
+   "kp": [["2026 全年調整後 EPS（財測）", "至少 8.20 美元", "原本 7.90～8.10 美元"],
+          ["2026 全年營收（財測）", "至少 4,200 億美元", "營業現金流財測上調至至少 155 億美元（原本至少 115 億美元）"],
+          ["2027 調整後 EPS（初步）", "至少 8.65 美元", "只假設回購抵銷稀釋；正式財測 2 月公布"],
+          ["2026 醫療給付率（財測）", "89.75%±0.25 個百分點的下半段", "第三季 91.3%，年改善約 1.5 個百分點"]],
+   "say": [["Aetna 保險", ["健康照護給付事業調整後營益約 9 億美元，年增近 6 億美元，公司歸功於利潤率修復計畫", "Medicare Advantage 2026 年轉為獲利、早於預期，約 75% 的保單將在 2027 年前重新定價", "2027 年保險事業利潤率可望再明顯改善"]],
+          ["藥局與健康服務", ["健康服務（Caremark 等）調整後營益 21 億美元、年增近 3%，專科藥局表現強", "藥局與消費健康調整後營益逾 16 億美元、年增逾 10%；同店處方量年增 3.9%，GLP-1 處方年增 23%", "健康服務 2027 年營益至少 70 億美元，公司說是谷底，340B 業務 2027 年底前大致穩定"]],
+          ["拆分與資本運用", ["計畫拆成兩家上市公司：CVS Health（Aetna、Caremark、專科藥局、Oak Street Health、Signify Health）與 CVS Pharmacy（約 9,000 家門市、郵購藥局、MinuteClinic、Health100）", "目標 2028 年上半年完成、對美國股東免稅，仍需董事會最終核准與 Form 10 生效；Joyner 留任 CVS Health 執行長，Prem Shah 將出任 CVS Pharmacy 執行長", "已提前達到目標槓桿，第四季恢復庫藏股買回；前三季配息近 26 億美元"]]],
+   "risk": ["醫療成本趨勢仍偏高，公司預期會延續到 2027 年", "340B 業務下滑、Caremark 會員流失與 2028 年招攬季較弱，壓抑健康服務獲利", "拆分涉及一次性與閒置成本、監管與稅務核准；法人關注獨立後藥局在零售藥局逆風下的表現"],
+   "src": [["CVS Health：Reports Third Quarter 2026 Results and Raises Full Year 2026 Guidance", "https://www.cvshealth.com/news/company-news/cvs-health-corporation-reports-third-quarter-2026-results-and-raises-full-year-2026-guidance.html"],
+           ["TradingKey：CVS Health Q3 2026 法說會逐字稿與摘要", "https://www.tradingkey.com/news/transcripts/262275039-"],
+           ["AJMC：CVS Health to split retail pharmacy from Aetna, Caremark by 2028", "https://www.ajmc.com/view/cvs-health-to-split-retail-pharmacy-from-aetna-caremark-by-2028"]]
+ }],
+ "tl": [["2026-11", "宣布拆分為 CVS Health 與 CVS Pharmacy 兩家上市公司，目標 2028 年上半年完成"],
+        ["2026-11", "調高 2026 年調整後 EPS 財測至至少 8.20 美元；第四季恢復庫藏股買回"]],
+ "pipe": [["CVS Pharmacy 分拆", "驗證", "已宣布拆分計畫，需董事會最終核准、Form 10 生效與免稅確認", "Form 10 申報進度，目標 2028 年上半年完成"],
+          ["Medicare Advantage 利潤率修復", "量產", "2026 年轉為獲利，約 75% 保單在 2027 年前重新定價", "2 月正式 2027 年財測與給付率"]]
+}

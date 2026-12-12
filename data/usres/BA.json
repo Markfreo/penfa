@@ -1,0 +1,28 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-27",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "737 月產 47 架目標延到 2027 年初、今年交機達不到 500 架；自由現金流 100 億美元目標延到 2029 年",
+   "sub": "2026Q3 營收 241.9 億美元、年增 4%，交機 161 架，GAAP 毛利率 9.0%，GAAP EPS −0.26 美元、核心 EPS −0.34 美元，自由現金流 4.64 億美元",
+   "kp": [["2026 全年自由現金流", "約 20 億美元", "前三季累計 −3.59 億美元；將是 2023 年以來首度轉正"],
+          ["737 月產目標", "47 架延到 2027 年初", "2027 下半年再提高到 52 架"],
+          ["自由現金流 100 億美元目標", "2029 年達成", "比市場共識晚一年（Reuters 引 LSEG）"],
+          ["總在手訂單", "7,450 億美元、創新高", "含超過 6,300 架民航機"]],
+   "say": [["737 增產進度", ["執行長 Kelly Ortberg 說機翼產能仍是主要瓶頸，要達到 52 架需要 Everett 新產線每月做到 5 架", "原本用庫存的 Wichita（前 Spirit AeroSystems）機身廠，現在要開始提高產量配合 737", "Ortberg 說不會為了趕進度犧牲紀律"]],
+           ["交機與認證", ["財務長 Jay Malave 說今年交機達不到 500 架目標", "737-7 與 737-10 已取得 FAA 認證；777-9 預計 2027 年中取得認證、明年交機 10～15 架", "供應商糾紛一度停擺 777 貨機與 767 機翼生產，Malave 說已恢復出貨但影響會在接下來幾季顯現"]],
+           ["國防與服務", ["國防部門營收年增 15% 至 79 億美元，營益率 6.2%（含出售 HRL Laboratories 2.52 億美元收益）", "獲選美國海軍第六代戰機 F/A-XX 合約", "全球服務部門營業利益 10 億美元、營益率 18.3%"]]],
+   "risk": ["民航機部門營業虧損 6.97 億美元、營益率 −6.5%，供應鏈成本上升與交機組合較差", "787 生產仍有問題，777 貨機與 767 機翼供應曾中斷", "淨負債 252 億美元仍高；法說當天股價下跌約 9.6%（Reuters）"],
+   "src": [["Reuters：Boeing shares sell off on slower-than-expected 737 production", "https://www.reuters.com/business/aerospace-defense/boeing-jetliner-production-challenges-weigh-third-quarter-results-2026-10-27/"],
+           ["Boeing Q3 2026 財報新聞稿", "https://investors.boeing.com/investors/news/press-release-details/2026/Boeing-Reports-Third-Quarter-Results/default.aspx"],
+           ["Boeing：CEO 談 737 MAX 穩定生產與 100 億美元自由現金流路徑", "https://www.boeing.com/features/2026/10/ceo-talks-plans-to-stabilize-737-max-production-and-path-to-10-billion-free-cash-flow"],
+           ["sec-api：Boeing Q3 2026 財報分析", "https://sec-api.io/insights/boeing-ba-q3-2026-earnings-sec-filing-analysis"]]
+ }],
+ "tl": [["2026-07", "Everett 新 737 產線開始運作"],
+        ["2026-08", "737-7 取得 FAA 修訂型號認證"],
+        ["2026-10", "獲選美國海軍 F/A-XX 次世代戰機；737-10 取得 FAA 認證"],
+        ["2026-10", "出售子公司 HRL Laboratories，認列 2.52 億美元收益"]],
+ "pipe": [["737 MAX 增產", "量產", "月產 47 架延到 2027 年初，機翼與機身產能是瓶頸", "2027 下半年能否提高到 52 架"],
+          ["777-9", "驗證", "預計 2027 年中取得 FAA 認證", "2027 年交機 10～15 架"],
+          ["F/A-XX 次世代艦載戰機", "研發", "2026 年 10 月獲美國海軍選定", "設計與開發里程碑"]]
+}

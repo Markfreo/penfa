@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-29",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "史上最佳第三季：淨營收 27.65 億美元、年增 15%，收購 MarketAxess 提前到 2027 年第一季完成",
+   "sub": "2026Q3 淨營收 27.65 億美元、年增 15%，營益率 51%（調整後 61%），GAAP EPS 1.67 美元、調整後 EPS 2.02 美元，皆年增 18%",
+   "kp": [["第四季調整後營業費用財測", "10.82～10.92 億美元", "GAAP 為 13.17～13.27 億美元"],
+          ["2026 年資本支出", "約 10.5 億美元", "公司財測"],
+          ["2026 年經常性營收成長", "交易所 9%、固定收益與資料服務 8%", "公司財測"],
+          ["今年前三季回饋股東", "25 億美元", "其中買回庫藏股 16 億美元創新高、股利 8.84 億美元"]],
+   "say": [["交易所事業", ["交易所淨營收 15.42 億美元、年增 22%，能源 6.03 億美元、年增 25%，金融期貨 1.9 億美元、年增 37%", "管理層表示全球能源供應鏈重組與天然氣地緣摩擦，讓避險客戶更依賴 ICE 的定價基準"]],
+           ["MarketAxess 併購", ["7 月宣布以每股 167 美元現金收購債券電子交易平台 MarketAxess，企業價值約 57 億美元", "10 月 21 日美國反壟斷等待期提前結束，預計 2027 年第一季完成，比原訂上半年提早", "預估三年內每年節省約 1 億美元費用，完成後一邊回購一邊降低負債"]],
+           ["固定收益與房貸科技", ["固定收益與資料服務營收 6.74 億美元、年增 9%", "房貸科技營收 5.49 億美元、年增 4%，管理層否認將分拆房貸事業（報導）"]]],
+   "risk": ["房貸科技事業調整後營業利益 2.19 億美元，季減且年減，營益率偏低（報導）", "截至 9 月底負債 233 億美元，收購 MarketAxess 以發債與借款支應，負債將再增加", "交易量受市場波動影響，能源與利率期貨熱度若降溫，交易收入會跟著減少"],
+   "src": [["ICE 2026 年第三季財報新聞稿（8-K）", "https://www.sec.gov/Archives/edgar/data/0001571949/000110465926119880/tm2628301d1_ex99-1.htm"],
+           ["ICE：收購 MarketAxess 新聞稿", "https://ir.theice.com/press/news-details/2026/Intercontinental-Exchange-to-Acquire-MarketAxess-Creating-a-Premier-Fixed-Income-Marketplace/default.aspx"],
+           ["National Mortgage News：ICE 高層回應分拆傳聞", "https://www.nationalmortgagenews.com/news/ice-execs-brush-off-spinoff-talk-amid-mortgage-challenges"],
+           ["FX News Group：ICE 第三季營收年增 15%", "https://fxnewsgroup.com/forex-news/exchanges/intercontinental-exchange-registers-15-y-y-increase-in-q3-2026-revenues/"]]
+ }],
+ "tl": [["2026-07", "宣布以每股 167 美元現金收購 MarketAxess，企業價值約 57 億美元"],
+        ["2026-10", "美國 DOJ／FTC 提前結束 MarketAxess 併購的反壟斷等待期，預計 2027 年第一季完成"]]
+}

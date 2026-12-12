@@ -1,0 +1,25 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-03",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "ARR 年增 24% 達 25 億美元、淨增 8,500 個據點，上調全年調整後 EBITDA 財測；財務長明年初交棒",
+   "sub": "2026Q3 營收 19.81 億美元、年增 21%，GAAP 毛利率 27.4%，GAAP 營業利益 1.65 億美元、近一年前兩倍，GAAP EPS 0.29 美元（去年 0.16 美元）",
+   "kp": [["2026Q4 經常性毛利（訂閱＋金融科技）成長財測", "年增 22～24%", "Q4 調整後 EBITDA 2.0～2.1 億美元"],
+          ["2026 全年財測", "經常性毛利年增 26%、調整後 EBITDA 8.4～8.5 億美元", "因 Q3 表現上調"],
+          ["總據點數", "約 18.9 萬個", "年增 21%；Q3 淨增約 8,500 個"],
+          ["支付金額（GPV）", "約 620 億美元", "年增 20%；總抽成率 104 個基點，年增 6 個基點"]],
+   "say": [["AI 代理功能", ["執行長 Aman Narang 說 Toast 要從「幫餐廳經營的工具」走向「幫餐廳做事的 AI 代理」", "本季推出排班用的 Toast IQ Team，並在行銷工具 Toast IQ Grow 加入 SEO、評論、優惠三個代理", "Toast IQ Grow 是成長最快的產品，預計年底 ARR 達 1,000 萬美元"]],
+           ["新市場（企業、國際、零售）", ["三個新市場約 4 年做到 2 億美元 ARR，今年 ARR 連續第二年翻倍", "企業客戶 Bagel Brands 將在 800 家門市導入；國際新增 Outback Steakhouse 澳洲門市，並以法文版進軍加拿大魁北克", "公司說新市場的回本期會控制在 20 個月以內"]],
+           ["獲利與現金流", ["財務長 Elena Gomez 說 SaaS ARR 年增 28%、訂閱毛利年增 36%，AI 處理更多客服是毛利率提升原因之一", "調整後 EBITDA 2.4 億美元、年增 36%；自由現金流 1.81 億美元，因刻意多囤硬體庫存，轉換率較去年低，預期第四季改善", "Elena Gomez 將卸任，資深副總 Michael Senno 明年初接任財務長"]]],
+   "risk": ["硬體與專業服務毛利為負，占經常性毛利的 -12%，公司仍在降低硬體成本", "Toast Capital 放款需求強，本季有 3,500 萬美元壞帳與信用相關費用", "新市場仍在投資期，業務行銷費用年增 23%"],
+   "src": [["Toast Q3 2026 財報新聞稿（Yahoo Finance 轉載）", "https://finance.yahoo.com/markets/stocks/articles/toast-announces-third-quarter-2026-210500825.html"],
+           ["Toast Q3 2026 法說會講稿", "https://s28.q4cdn.com/141746709/files/content_files/Toast-Q3_26-Consolidated-Prepared-Remarks.pdf"],
+           ["Toast 投資人關係：季度財報", "https://investors.toasttab.com/financials/quarterly-results/default.aspx"],
+           ["Morningstar：TOST 財報摘要", "https://www.morningstar.com/stocks/xnys/tost/earnings"]]
+ }],
+ "tl": [["2026-11", "財務長 Elena Gomez 宣布卸任，Michael Senno 將於 2027 年初接任"],
+        ["2026-11", "企業客戶 Bagel Brands 800 家門市導入 Toast"]],
+ "pipe": [["Toast IQ Team（排班與人力代理）", "量產", "本季推出，使用 Scheduling Pro 的餐廳每位員工加班時數平均少 41%", "後續延伸到庫存與記帳等後台工作"],
+          ["Toast IQ Grow（行銷代理）", "量產", "成長最快產品，預計年底 ARR 達 1,000 萬美元", "SEO、評論、優惠代理的採用率"]]
+}

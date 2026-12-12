@@ -1,0 +1,21 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-27",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "營收 198.5 億美元、年增 3.6%，失去保險的病患增加吃掉約 4 億美元稅前利益，預期 2027 年獲利持平",
+   "sub": "2026Q3 營收 198.5 億美元、年增 3.6%，歸屬淨利 15.79 億美元、年減 3.9%，GAAP EPS 7.27 美元、調整後 EPS 7.22 美元，調整後 EBITDA 39.18 億美元、年增 1.2%",
+   "kp": [["2026 年財測", "營收 770～795 億美元、淨利 63～67 億美元", "預期落在區間上半段；EPS 區間 29.60～30.50 美元（報導）"],
+          ["保險結構衝擊", "稅前約 4 億美元", "無保險病患占約當住院人次 10.5%，一年前為 8.5%"],
+          ["2027 年 Medicaid 補充給付", "減少 5.5～6.5 億美元", "過去州計畫的保留金額不再延續"],
+          ["本季買回庫藏股", "29.7 億美元", "買回 723 萬股，授權餘額 42.4 億美元"]],
+   "say": [["需求量", ["同院住院人次年增 2.7%、約當住院人次年增 3.0%，急診人次年增 5.1%", "住院手術年減 1.4%、門診手術年減 3.7%"]],
+           ["保險結構", ["受健保交易所（ACA）補貼縮減影響，交易所病患約當住院人次年減約 19%，但比第二季增加約 8%", "管理層表示失去交易所保險的病患幾乎一比一轉為無保險", "執行長 Sam Hazen 認為 2027 年失去交易所保險的人數會比 2026 年少"]],
+           ["2027 年展望", ["Hazen 預期 2027 年獲利大致與 2026 年持平，之後再回到長期成長目標", "假設交易所投保衝擊最壞時期已過，且 OBBBA 法案之外沒有重大政策改變", "2027 年完整財測在 1 月公布"]]],
+   "risk": ["無保險病患比例上升，壞帳與呆帳壓力增加", "2027 年 Medicaid 補充給付減少 5.5～6.5 億美元", "總負債 505 億美元；醫療政策變動（ACA 補貼、OBBBA）影響支付方結構"],
+   "src": [["HCA 2026 年第三季財報新聞稿（8-K）", "https://www.sec.gov/Archives/edgar/data/0000860730/000119312526432665/hca-ex99_1.htm"],
+           ["Healthcare Innovation：HCA 執行長稱交易所流失也是 2027 年的問題", "https://www.hcinnovationgroup.com/finance-revenue-cycle/hospital-and-health-system-operations/news/55414802/hca-ceo-exchange-attrition-will-be-a-27-problem-too"],
+           ["Becker's：HCA 第三季承受 4 億美元保險結構衝擊", "https://www.beckershospitalreview.com/finance/hca-absorbs-400m-payer-mix-hit-in-q3-8-things-to-know/"],
+           ["Healthcare Finance News：ACA 政策變動衝擊 HCA 獲利", "https://www.healthcarefinancenews.com/news/hcas-bottom-line-impacted-aca-policy-changes"]]
+ }]
+}

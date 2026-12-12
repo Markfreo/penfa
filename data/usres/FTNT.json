@@ -1,0 +1,25 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-28",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "Billings 年增 29%、產品營收年增 37%，今年第三度上調全年 Billings 財測",
+   "sub": "2026Q3 營收 20.78 億美元、年增 20%，GAAP 毛利率 79.0%，GAAP EPS 0.86 美元、非 GAAP EPS 0.91 美元，自由現金流 8.65 億美元",
+   "kp": [["2026Q4 營收財測", "21.55～22.45 億美元", "中位數年增 15%；非 GAAP EPS 0.93～0.95 美元"],
+          ["2026Q4 Billings 財測", "27.75～29.25 億美元", "中位數年增 20%"],
+          ["2026 全年財測", "營收 81.25～82.15 億美元、Billings 95.68～97.18 億美元", "營收中位數年增 20%；非 GAAP EPS 3.54～3.58 美元"],
+          ["2026 全年基礎設施投資", "3.9～4.2 億美元", "第四季 1.8～2.1 億美元；庫藏股授權再增 12 億美元，剩餘 20 億美元"]],
+   "say": [["需求與成長動能", ["執行長 Ken Xie 說 SASE 防火牆事業 Billings 年增 31%，成長速度約為市場的兩倍", "財務長 Christiane Ohlgart 說 OT（工控）Billings 年增近 40%，企業客戶為 AI 時代升級網路設備並延伸到 AI 資料中心", "超過 100 萬美元的大單金額年增 51%；AI 驅動資安維運（SecOps）Billings 年增 15%"]],
+           ["漲價與毛利", ["Ken Xie 說記憶體成本上升已轉嫁售價，漲價約貢獻 Billings 年增率 10 個百分點，漲價速度已比上半年放緩", "公司策略是維持產品毛利率不變；財務長說上半年有低成本庫存，下半年成本上升開始壓到產品毛利率"]],
+           ["2027 年展望", ["公司預期 2027 年 Billings 與營收成長會高於整體可服務市場的成長", "2026 年 Billings 與營收財測合計比 2 月初版各上調 11.4 億美元與 5.7 億美元"]]],
+   "risk": ["記憶體等零組件成本上升，下半年開始壓縮產品毛利率", "公司提到新客戶出現較多硬體與服務之間的折扣", "法說後股價一度下跌 5.9%（報導），市場關注第四季成長放緩至中位數 15%"],
+   "src": [["Fortinet Q3 2026 財報新聞稿", "https://www.fortinet.com/corporate/about-us/newsroom/press-releases/2026/fortinet-reports-third-quarter-2026-financial-results"],
+           ["Fortinet Q3 2026 法說會講稿", "https://investor.fortinet.com/static-files/4c66c3b5-3dc7-4bfa-ab92-c021c681dc7b"],
+           ["Fortinet Q3 2026 法說簡報", "https://investor.fortinet.com/static-files/0b752936-106e-4177-8a6e-c4ed0f4d4e52"],
+           ["roic.ai：Fortinet Q3 FY2026 法說逐字稿", "https://www.roic.ai/quote/FTNT/transcripts"]]
+ }],
+ "tl": [["2026-10", "庫藏股授權增加 12 億美元，剩餘授權 20 億美元"],
+        ["2026-10", "2026 年 Billings 財測今年第三度上調"]],
+ "pipe": [["FortiSASE 雲端資安", "量產", "Q3 FortiSASE Billings 年增 68%（簡報）", "統一 SASE 能否持續擴大占比"],
+          ["OT 工控資安", "量產", "Q3 OT Billings 年增近 40%", "關鍵基礎設施與 AI 資料中心案量"]]
+}

@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-23",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "10 月季營收 12.9 億美元、年增 4.9%，企業營收成長創 13 季新高，調高全年財測並首度配息",
+   "sub": "FY2027 第三季（2026 年 10 月底止）營收 12.91 億美元、年增 4.9%；GAAP 營益率 24.6%、非 GAAP 營益率 41.6%；EPS 1.05 美元，非 GAAP EPS 1.59 美元",
+   "kp": [["FY2027 第四季營收（財測）", "12.93～12.98 億美元", "中位數年增約 3.9%，低於第三季成長率（報導）"],
+          ["FY2027 全年營收（財測）", "51.00～51.05 億美元", "上調；非 GAAP EPS 6.24～6.25 美元"],
+          ["FY2027 自由現金流（財測）", "17.8～18.2 億美元", "第三季自由現金流 5.58 億美元"],
+          ["季配息", "每股 0.25 美元", "首度配息，12 月 17 日發放"]],
+   "say": [["企業客戶與客服平台", ["企業營收 8.05 億美元、年增 8.6%，執行長 Eric Yuan 說是 13 季來最快", "Zoom Customer Experience（客服中心）連續第 7 季年度經常性收入高雙位數成長，持續拿下七位數美元大單", "年貢獻逾 10 萬美元客戶 4,732 家、年增 8.5%；企業淨收入留存率升至 100%"]],
+          ["AI 產品", ["My Notes 月活躍用戶接近 200 萬，使用者流失率降低 50%（報導）", "最大型客服中心案子都包含付費 AI 功能", "公司強調結合多家模型的聯合式 AI 架構是差異化優勢"]],
+          ["線上業務與資本回饋", ["線上（個人與小型企業）營收 4.85 億美元、年減 0.6%，月平均流失率 2.8%", "財務長 Michelle Chang 說會在財務紀律下持續投資 AI", "本季買回約 390 萬股，截至 10 月底剩約 9 億美元買回額度"]]],
+   "risk": ["第四季財測成長放緩，市場擔心成長能否再加速（報導）", "線上業務持平偏弱、流失率小幅上升", "視訊會議與客服軟體市場競爭激烈，AI 使用增加可能壓縮利潤率"],
+   "src": [["Zoom Communications Reports Financial Results for the Third Quarter of Fiscal Year 2027", "https://finviz.com/news/426438/zoom-communications-reports-financial-results-for-the-third-quarter-of-fiscal-year-2027"],
+           ["StockStory：Zoom Q3 CY2026 Deep Dive", "https://stockstory.org/us/stocks/nasdaq/zm/news/earnings-call/zoom-q3-cy2026-deep-dive-ai-driven-enterprise-growth-supports-stable-outlook"],
+           ["Finviz：Zoom beats and lifts its outlook again as enterprise accelerates", "https://finviz.com/news/426546/zoom-beats-and-lifts-its-outlook-again-as-enterprise-accelerates-but-a-softer-q4-guide-keeps-the-growth-debate-alive"]]
+ }],
+ "tl": [["2026-11", "首度宣布季配息每股 0.25 美元；FY2027 全年財測再上調"]],
+ "pipe": [["Zoom Customer Experience（客服中心）", "量產", "連續 7 季年度經常性收入高雙位數成長，取代傳統客服系統", "大單數量與 AI 附加率"],
+          ["AI 工具（My Notes、ZoomMate）", "量產", "My Notes 月活躍用戶接近 200 萬", "付費 AI 功能的營收貢獻"]]
+}

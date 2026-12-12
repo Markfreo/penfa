@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-30",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "訂閱 ARR 年增 32% 達 17.8 億美元，各項指標優於財測並全面上修全年展望",
+   "sub": "會計年度 2027 第三季（2026-10-31 止）營收 4.62 億美元、年增 32%，GAAP 毛利率 78.9%，GAAP EPS −0.23 美元、調整後 EPS 0.27 美元",
+   "kp": [["全年營收財測", "17.32～17.34 億美元", "原 16.85～16.93 億美元"],
+          ["全年訂閱 ARR 財測", "19.00～19.04 億美元", ""],
+          ["下季營收財測", "4.56～4.58 億美元", "調整後 EPS 0.07～0.09 美元"],
+          ["全年自由現金流財測", "3.32～3.42 億美元", "本季自由現金流 0.96 億美元、利潤率 21%"]],
+   "say": [["成長動能", ["執行長 Bipul Sinha 說本季營收與獲利各項指標都超過財測，對未來機會更有信心", "雲端 ARR 年增 36% 達 15.9 億美元；訂閱 ARR 10 萬美元以上客戶 3,206 家、年增 22%"]],
+           ["AI 與代理式資安", ["Sinha 說 AI 提高遭攻擊後的復原風險，客戶更重視多快能還原關鍵應用", "他回應分析師說，客戶詢問增加，但轉成訂單需要時間（報導）", "推出 Rubrik MCP、Code Guardian（私人預覽）與 AWS 上的 Apache Iceberg 資料保護，並擴大與 CrowdStrike 合作"]],
+           ["獲利改善", ["訂閱 ARR 貢獻利潤率 16.4%，一年前為 10.3%；下季預估約 17.5%", "財務長 Kiran Choudary 說上修全年展望，期待強勁收尾", "公司預期 2028 會計年度營收成長會比訂閱 ARR 成長低幾個百分點（報導）"]]],
+   "risk": ["仍為 GAAP 虧損，本季淨損每股 0.23 美元", "淨新增訂閱 ARR 年增 25%，增速放緩（法人看法）", "下季營收財測低於本季，毛利率較去年同期下滑"],
+   "src": [["Rubrik 第三季財報新聞稿（Finviz 轉載）", "https://finviz.com/news/428092/rubrik-reports-third-quarter-fiscal-year-2027-financial-results"],
+           ["Panabee：Rubrik 上修全年財測，淨新增 ARR 成長放緩", "https://www.panabee.com/news/rubrik-earnings-q3-2027"],
+           ["Blocks & Files：代理式資安韌性帶動 Rubrik 營收", "https://www.blocksandfiles.com/data-protection/2026/12/01/rubriks-revenues-roar-ahead-as-agentic-cyber-resilience-becomes-a-thing/5313591"],
+           ["Kalkine：Rubrik 第三季優於預期，訂閱 ARR 成長 32%", "https://kalkine.com.au/news/technology/rubrik-nyserbrk-beats-q3-fy27-estimates-as-subscription-arr-climbs-32"]]
+ }],
+ "tl": [["2026-11", "財報後上修全年營收、ARR、EPS 與自由現金流財測"]],
+ "pipe": [["Rubrik Code Guardian", "驗證", "私人預覽中，以 Anthropic Claude 在隔離的程式碼副本上做紅隊測試", "正式上市時程"],
+          ["Rubrik MCP", "量產", "讓客戶的 AI 代理安全存取 Rubrik 資料", "代理式資安產品帶來的 ARR"]]
+}

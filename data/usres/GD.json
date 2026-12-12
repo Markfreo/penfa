@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-30",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "9 月季營收 146 億美元、年增 12.9%，潛艦大單推升積壓訂單至 2,203 億美元，調高全年 EPS 財測",
+   "sub": "第三季營收 146 億美元、年增 12.9%；營業利益 15 億美元、年增 14.7%，營益率 10.5%；EPS 4.49 美元、年增 15.7%；單季接單 988 億美元",
+   "kp": [["2026 全年 EPS（財測）", "17.20～17.30 美元", "7 月時為 16.80～16.90 美元（報導）"],
+          ["2026 全年營收（財測）", "565～568 億美元", "上調（報導）"],
+          ["積壓訂單", "2,203 億美元", "創新高；含選擇權等的估計合約總值 2,707 億美元"],
+          ["單季訂單出貨比", "6.8 倍", "國防事業 8.5 倍，主要來自 Virginia 級與 Columbia 級潛艦訂單"]],
+   "say": [["海事與潛艦", ["海事系統營收 49.6 億美元、年增 21.1%，營業利益 3.91 億美元、年增 34.4%", "成長來自 Columbia 級、Virginia 級潛艦、DDG 51 驅逐艦與 T-AO 補給艦建造量增加", "本季拿下 5 艘 Columbia 級與 9 艘 Virginia 級潛艦合約（報導）；執行長說造船廠工時明顯增加，供應鏈與人力瓶頸逐步緩解"]],
+          ["Gulfstream 商務噴射機", ["航太營收 35.4 億美元、年增 9.3%，營業利益年增 19.3%、營益率 14.5%", "交付 40 架（大型客艙 35 架、中型 5 架），前三季 119 架", "航太接單 50 億美元、訂單出貨比 1.4 倍；目標 2030 年交付 200 架（報導）"]],
+          ["其他事業與財務", ["作戰系統營收 23.9 億美元、年增 6.0%，但營業利益年減 1.5%；科技事業營收 36.8 億美元、年增 10.8%", "營運現金流 17 億美元、為淨利的 139%；資本支出 4.81 億美元（去年同期 2.12 億美元）", "本季償還 5 億美元負債，前三季買回庫藏股 6.04 億美元"]]],
+   "risk": ["造船業長期有供應鏈與人力瓶頸，海事系統營益率僅 7.9%", "作戰系統營業利益年減，營益率下滑", "營收高度依賴美國國防預算；執行長交棒期間的經營延續性"],
+   "src": [["General Dynamics Reports Third-Quarter 2026 Financial Results（SEC 8-K）", "https://www.sec.gov/Archives/edgar/data/0000040533/000004053326000036/gd-20261004exhibit991.htm"],
+           ["Reuters（KFGO 轉載）：General Dynamics tops quarterly estimates on robust Gulfstream, marine bookings", "https://kfgo.com/2026/10/30/general-dynamics-tops-quarterly-estimates-on-robust-gulfstream-marine-bookings/"],
+           ["GovConWire：Danny Deep to Succeed Phebe Novakovic as General Dynamics CEO", "https://www.govconwire.com/articles/general-dynamics-danny-deep-ceo"]]
+ }],
+ "tl": [["2026-10", "宣布總裁 Danny Deep 將於 2027 年 1 月 1 日接任執行長，Phebe Novakovic 轉任執行董事長"],
+        ["2026-10", "第三季拿下 Columbia 級與 Virginia 級潛艦大單，積壓訂單創 2,203 億美元新高"]],
+ "pipe": [["Columbia 級彈道飛彈潛艦", "量產", "建造量增加，本季再獲 5 艘合約（報導）", "交艦進度與海事營益率"],
+          ["Gulfstream 增產", "量產", "前三季交付 119 架，目標 2030 年交付 200 架（報導）", "2027 年交付量財測"]]
+}
