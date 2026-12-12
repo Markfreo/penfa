@@ -1,0 +1,870 @@
+# 美股題材成分股（Frank 確認分類 2026-12-12；成分股由董小強依公司本業挑選）
+# 格式：## 層別|題材id|題材名稱|一句說明，下一行起「代號 公司名｜角色」
+## IC 設計|eda|IC 設計軟體|晶片設計用的 EDA 工具與矽智財授權
+SNPS Synopsys｜EDA 與矽智財龍頭
+CDNS Cadence｜EDA 與模擬軟體
+ARM Arm｜CPU 架構授權
+RMBS Rambus｜記憶體介面 IP 與晶片
+## IC 設計|us-analog|類比晶片|電源管理、訊號鏈與微控制器等類比與混合訊號晶片
+TXN 德州儀器｜類比晶片龍頭
+ADI 亞德諾｜高階類比與訊號鏈
+MCHP 微芯｜微控制器與類比
+NXPI 恩智浦｜車用晶片與微控制器
+ON 安森美｜功率與影像感測
+MPWR 芯源系統｜電源管理晶片
+STM 意法半導體｜類比、功率與 MCU
+SLAB 芯科實驗室｜物聯網無線晶片
+SYNA 新思國際｜人機介面與物聯網晶片
+DIOD 達爾科技｜分離式元件與類比
+POWI Power Integrations｜高壓電源轉換 IC
+SITM SiTime｜MEMS 時脈晶片
+## IC 設計|gpu|GPU 晶片|AI 訓練與推論用的 GPU 與加速器
+NVDA 輝達｜AI GPU 龍頭
+AMD 超微｜GPU 與 CPU
+INTC 英特爾｜GPU 與 AI 加速器
+QCOM 高通｜AI 推論加速卡
+ARM Arm｜AI 運算架構授權
+## IC 設計|us-asic|ASIC 晶片|替雲端業者客製 AI 晶片的設計服務
+AVGO 博通｜客製 AI 晶片龍頭
+MRVL 邁威爾｜客製晶片與資料中心
+ALAB Astera Labs｜AI 連接晶片
+## IC 設計|us-cpu|CPU 處理器|伺服器、PC 與手機處理器
+INTC 英特爾｜x86 處理器
+AMD 超微｜x86 處理器
+ARM Arm｜CPU 架構授權
+QCOM 高通｜手機與 PC 處理器
+NVDA 輝達｜Grace 伺服器 CPU
+## IC 設計|power-ic|電源晶片|AI 伺服器與資料中心電源管理 IC
+MPWR 芯源系統｜伺服器電源模組
+VICR Vicor｜高密度電源模組
+NVTS 納微半導體｜氮化鎵電源 IC
+ADI 亞德諾｜電源管理
+## IC 設計|rf|射頻晶片|手機與無線裝置射頻前端
+QCOM 高通｜數據機與射頻
+SWKS 思佳訊｜射頻前端
+MTSI MACOM｜射頻與光電晶片
+CRUS 思睿邏輯｜音訊與混合訊號
+## IC 設計|edge-chip|邊緣 AI 晶片|手機、PC、車用與物聯網端的 AI 推論晶片
+QCOM 高通｜手機與 PC AI 晶片
+AMBA 安霸｜影像 AI 晶片
+LSCC 萊迪思｜低功耗 FPGA
+CEVA CEVA｜邊緣 AI 與無線 IP
+SYNA 新思國際｜物聯網 AI 處理器
+MBLY Mobileye｜車用視覺晶片
+INDI indie 半導體｜車用感測晶片
+## 晶圓製造|us-thirdgen|第三代半導體|碳化矽、氮化鎵晶圓與功率元件
+WOLF Wolfspeed｜碳化矽基板與元件
+ON 安森美｜碳化矽功率元件
+NVTS 納微半導體｜氮化鎵功率元件
+STM 意法半導體｜碳化矽 MOSFET
+AOSL 萬國半導體｜功率 MOSFET
+## 晶圓製造|us-foundry|晶圓代工|晶圓代工與整合元件製造
+TSM 台積電 ADR｜先進製程代工
+INTC 英特爾｜晶圓代工服務
+GFS 格芯｜成熟製程代工
+UMC 聯電 ADR｜成熟製程代工
+TSEM 高塔半導體｜特殊製程代工
+## 半導體設備|us-fab-equip|晶圓廠設備|曝光、蝕刻、沉積、量測等前段設備
+ASML 艾司摩爾｜EUV 曝光機
+AMAT 應用材料｜沉積與蝕刻設備
+LRCX 科林研發｜蝕刻設備
+KLAC 科磊｜製程量測檢測
+TER 泰瑞達｜測試設備
+ONTO Onto Innovation｜量測與封裝微影
+ACMR 盛美｜清洗設備
+UCTT Ultra Clean｜設備零組件
+ICHR Ichor｜流體輸送零組件
+MKSI MKS｜真空與電漿零組件
+AEIS Advanced Energy｜射頻電源
+NVMI Nova｜光學量測
+CAMT Camtek｜晶圓檢測
+## 半導體材料|us-semi-mat|半導體材料|晶圓廠特用化學品、氣體與 CMP 材料
+ENTG 英特格｜特用化學與過濾
+LIN 林德｜工業與電子特氣
+APD 空氣化工｜電子特氣
+MKSI MKS｜材料與化學品
+## 先進封測|us-pkg|先進封裝|OSAT 封裝與先進封裝製程設備
+AMKR 艾克爾｜封測代工
+ASX 日月光 ADR｜封測代工龍頭
+KLIC 庫力索法｜打線與 TCB 設備
+BESI.AS BE Semiconductor｜混合鍵合設備
+ONTO Onto Innovation｜封裝微影與量測
+## 先進封測|us-test|測試設備|SoC、記憶體自動測試設備與探針卡
+TER 泰瑞達｜SoC 與記憶體測試機
+FORM FormFactor｜探針卡
+COHU Cohu｜測試分選機
+AEHR Aehr｜晶圓級老化測試
+KEYS 是德科技｜電子量測儀器
+## 記憶體|us-mem|記憶體|DRAM、HBM、NAND 與儲存裝置
+MU 美光｜DRAM、HBM 與 NAND
+SNDK SanDisk｜NAND 快閃記憶體
+WDC 威騰｜硬碟
+STX 希捷｜硬碟
+SIMO 慧榮｜快閃記憶體控制晶片
+NTAP NetApp｜企業儲存
+RMBS Rambus｜記憶體介面晶片
+## 基板材料|us-glass|玻璃基板|玻璃核心基板與先進封裝材料
+GLW 康寧｜特殊玻璃
+AMAT 應用材料｜面板級封裝設備
+INTC 英特爾｜玻璃基板研發
+## AI 伺服器|us-server|伺服器組裝|AI 伺服器與整櫃系統
+SMCI 美超微｜AI 伺服器整櫃
+DELL 戴爾｜AI 伺服器
+HPE 慧與｜伺服器與網通
+IBM IBM｜大型主機與伺服器
+CLS Celestica｜伺服器與交換器代工
+JBL 捷普｜電子代工
+FLEX 偉創力｜電子代工與電源
+SANM 新美亞｜電子代工
+## AI 伺服器|us-switch|網路交換器|資料中心乙太網路交換器與晶片
+ANET Arista｜資料中心交換器
+CSCO 思科｜網通設備龍頭
+AVGO 博通｜交換器晶片
+MRVL 邁威爾｜交換器與 DSP
+CIEN Ciena｜光網路設備
+NTGR Netgear｜網通設備
+CRDO Credo｜高速連接線與 SerDes
+## 散熱冷卻|us-cooling|機房散熱|資料中心液冷、空調與熱管理
+VRT Vertiv｜機房電源與液冷
+MOD Modine｜資料中心冷卻
+TT Trane｜商用空調
+JCI 江森自控｜建築空調
+CARR 開利｜空調設備
+NVT nVent｜液冷機櫃與電氣保護
+SPXC SPX｜冷卻塔與 HVAC
+AAON AAON｜資料中心空調
+LII Lennox｜空調設備
+ETN 伊頓｜電力與液冷
+## 光通訊|us-optical|光通訊|資料中心光收發模組、雷射與光纖
+COHR Coherent｜光收發模組與雷射
+LITE Lumentum｜雷射與光元件
+FN Fabrinet｜光模組代工
+AAOI 應用光電｜光收發模組
+CIEN Ciena｜光網路系統
+GLW 康寧｜光纖光纜
+MRVL 邁威爾｜光通訊 DSP
+CRDO Credo｜光 DSP 與線材
+POET POET｜光電整合
+MTSI MACOM｜光通訊晶片
+IPGP IPG｜光纖雷射
+## 資料中心|power-dc|機房供電|資料中心配電、UPS 與備援發電
+VRT Vertiv｜UPS 與配電
+ETN 伊頓｜配電與電源
+GEV GE Vernova｜燃氣渦輪與電網
+CMI 康明斯｜備援發電機
+GNRC Generac｜發電機
+HUBB Hubbell｜電力元件
+POWL Powell｜配電設備
+BE Bloom Energy｜燃料電池現地發電
+## 資料中心|hyperscaler|雲端巨頭|五大雲端服務與 AI 資本支出
+MSFT 微軟｜Azure 雲端
+AMZN 亞馬遜｜AWS 雲端
+GOOGL Alphabet｜Google Cloud
+META Meta｜AI 資料中心
+ORCL 甲骨文｜OCI 雲端
+## 資料中心|dc-build|機房營建|資料中心設計、營造與機電工程
+EME EMCOR｜機電工程
+PWR Quanta Services｜電網與電力工程
+FIX Comfort Systems｜機電空調工程
+MTZ MasTec｜基礎建設工程
+STRL Sterling｜場址開發工程
+PRIM Primoris｜電力與工程
+J Jacobs｜工程設計
+ACM AECOM｜工程顧問
+DY Dycom｜通訊工程
+FLR 福陸｜工程統包
+IESC IES｜電氣工程
+APG APi｜消防與安全工程
+MYRG MYR｜輸配電工程
+## 資料中心|gpu-cloud|算力租賃|出租 GPU 算力的新興雲端與礦商轉型
+CRWV CoreWeave｜GPU 雲端
+NBIS Nebius｜AI 雲端
+IREN IREN｜礦場轉 AI 雲
+CORZ Core Scientific｜礦場轉 AI 託管
+APLD Applied Digital｜AI 資料中心
+CIFR Cipher｜礦場轉 AI 託管
+WULF TeraWulf｜礦場轉 AI 託管
+HUT Hut 8｜礦場轉 AI 託管
+## 前瞻科技|quantum|量子運算|量子電腦硬體與軟體
+IONQ IonQ｜離子阱量子電腦
+RGTI Rigetti｜超導量子電腦
+QBTS D-Wave｜量子退火
+QUBT Quantum Computing｜光子量子
+IBM IBM｜量子電腦
+GOOGL Alphabet｜量子晶片
+HON 漢威聯合｜Quantinuum 母公司
+## 電子零組件|us-connector|高速連接器|資料中心高速連接器與線纜
+APH 安費諾｜連接器龍頭
+TEL TE Connectivity｜連接器與感測
+CRDO Credo｜主動式電纜
+ALAB Astera Labs｜PCIe 與 CXL 連接晶片
+BELFB Bel Fuse｜連接器與電源
+## 電子零組件|us-pcb|PCB 電路板|美國本土 PCB 與 EMS 製造
+TTMI TTM｜PCB 製造
+SANM 新美亞｜PCB 與電子代工
+PLXS Plexus｜電子代工
+BHE Benchmark｜電子代工
+FLEX 偉創力｜電子代工
+JBL 捷普｜電子代工
+## 電子零組件|us-dist|IC 通路|電子零件與半導體代理通路
+AVT 安富利｜電子零件通路
+ARW 艾睿｜電子零件通路
+WCC WESCO｜電氣與通訊通路
+RS Reliance｜金屬通路
+TD SYNNEX｜IT 通路
+SCSC ScanSource｜通訊與支付設備通路
+NSIT Insight｜IT 解決方案通路
+## 被動元件|us-passive|被動元件|電容、電阻、電感與電路保護
+VSH 威世｜電阻與分離式元件
+LFUS Littelfuse｜電路保護元件
+CTS CTS｜感測與被動元件
+KN Knowles｜音訊與電容
+## 消費終端|us-ce|消費電子|手機、PC、穿戴與 AR 裝置品牌
+AAPL 蘋果｜iPhone 與 Mac
+DELL 戴爾｜PC
+HPQ 惠普｜PC 與印表機
+LOGI 羅技｜電腦周邊
+SONO Sonos｜智慧音響
+GRMN 佳明｜穿戴裝置
+GPRO GoPro｜運動攝影機
+CRSR Corsair｜電競周邊
+META Meta｜AR／VR 眼鏡
+KOSS Koss｜耳機
+## 能源電力|nuclear|核能發電|核電廠營運、小型模組反應爐與鈾燃料
+CEG Constellation｜核電營運龍頭
+VST Vistra｜核電與燃氣
+TLN Talen｜核電與資料中心售電
+OKLO Oklo｜小型核反應爐
+SMR NuScale｜小型模組反應爐
+CCJ Cameco｜鈾礦
+LEU Centrus｜濃縮鈾
+BWXT BWX｜核反應爐元件
+NNE Nano Nuclear｜微型反應爐
+UEC 鈾能源｜鈾礦
+## 能源電力|grid-equip|電力設備|變壓器、開關設備與電網升級
+GEV GE Vernova｜電網與發電設備
+ETN 伊頓｜配電設備
+HUBB Hubbell｜電網元件
+POWL Powell｜開關設備
+PWR Quanta Services｜電網工程
+AYI Acuity｜電力管理與照明
+NVT nVent｜電氣連接與保護
+ABBNY ABB｜電氣化設備
+SIEGY 西門子｜電網與自動化
+PLPC Preformed Line｜輸電線路元件
+## 能源電力|oil-gas|石油天然氣|上游探勘生產與整合型石油公司
+XOM 埃克森美孚｜整合型油企
+CVX 雪佛龍｜整合型油企
+COP 康菲｜探勘生產
+EOG EOG｜頁岩油
+OXY 西方石油｜探勘生產
+DVN Devon｜頁岩油
+FANG Diamondback｜頁岩油
+SLB 斯倫貝謝｜油田服務
+HAL 哈里伯頓｜油田服務
+BKR 貝克休斯｜油田設備與 LNG
+PSX Phillips 66｜煉油
+MPC 馬拉松原油｜煉油
+## 能源電力|utility|公用事業|受惠用電需求成長的電力公用事業
+NEE NextEra｜電力與再生能源
+DUK 杜克能源｜電力公用事業
+SO 南方電力｜電力公用事業
+D 道明尼｜電力公用事業
+AEP 美國電力｜輸電網
+EXC Exelon｜輸配電
+XEL Xcel｜電力公用事業
+ETR Entergy｜電力公用事業
+PCG 太平洋瓦電｜加州電力
+SRE Sempra｜電力與天然氣
+PEG PSEG｜電力公用事業
+ED 愛迪生聯合｜紐約電力
+NRG NRG｜發電與售電
+## 能源電力|natgas|天然氣|天然氣生產、管線、LNG 出口
+EQT EQT｜天然氣生產龍頭
+EXE Expand Energy｜天然氣生產
+AR Antero｜天然氣生產
+RRC Range｜天然氣生產
+LNG Cheniere｜LNG 出口
+KMI 金德摩根｜天然氣管線
+WMB 威廉斯｜天然氣管線
+ET Energy Transfer｜管線與 NGL
+OKE ONEOK｜NGL 與管線
+TRGP Targa｜NGL 處理
+VG Venture Global｜LNG 出口
+NFE New Fortress｜LNG 供應
+## 綠能環保|solar-ess|太陽能與儲能|太陽能模組、逆變器與儲能系統
+FSLR First Solar｜美國太陽能模組
+ENPH Enphase｜微型逆變器
+SEDG SolarEdge｜逆變器
+NXT Nextracker｜太陽能追日系統
+ARRY Array｜太陽能追日系統
+RUN Sunrun｜住宅太陽能
+FLNC Fluence｜儲能系統
+TSLA 特斯拉｜Megapack 儲能
+EOSE Eos｜鋅電池儲能
+SHLS Shoals｜太陽能電氣系統
+## 綠能環保|us-water|水資源|水處理設備、管線與水公用事業
+XYL Xylem｜水處理設備龍頭
+AWK 美國水務｜水公用事業
+WTRG Essential Utilities｜水與天然氣
+ECL 藝康｜水處理化學
+PNR Pentair｜泵浦與過濾
+WTS Watts｜水流量控制
+MWA Mueller｜水管閥門
+FELE Franklin Electric｜泵浦
+BMI Badger Meter｜智慧水表
+VLTO Veralto｜水質分析
+AOS A.O. 史密斯｜熱水器與淨水
+ZWS Zurn Elkay｜水設備
+CWT 加州水務｜水公用事業
+HTO SJW｜水公用事業
+ERII Energy Recovery｜海水淡化設備
+## 綠能環保|waste|廢棄物處理|垃圾清運、掩埋與回收
+WM 廢棄物管理｜清運與掩埋龍頭
+RSG Republic Services｜清運與回收
+WCN Waste Connections｜清運與掩埋
+CWST Casella｜區域清運
+CLH Clean Harbors｜有害廢棄物
+## 智慧自動化|humanoid|人形機器人|人形機器人、AI 晶片與關鍵零件
+TSLA 特斯拉｜Optimus 人形機器人
+NVDA 輝達｜機器人 AI 平台
+ISRG 直覺手術｜手術機器人
+SYM Symbotic｜倉儲機器人
+SERV Serve Robotics｜送貨機器人
+RR Richtech Robotics｜服務機器人
+TER 泰瑞達｜協作機器人
+## 智慧自動化|us-factory|工廠自動化|PLC、工業控制與機器視覺
+ROK 羅克韋爾｜PLC 與工業控制
+EMR 艾默生｜流程自動化
+HON 漢威聯合｜工業自動化
+CGNX Cognex｜機器視覺
+ZBRA Zebra｜條碼與行動電腦
+AME AMETEK｜電子儀器
+PTC PTC｜工業軟體
+ROP Roper｜工業軟體
+## 智慧自動化|heavy-mach|重工機械|工程機械、農機與礦業設備
+CAT 開拓重工｜工程與礦業機械
+DE 迪爾｜農業機械
+PCAR Paccar｜重型卡車
+CMI 康明斯｜引擎與發電機
+AGCO AGCO｜農業機械
+OSK Oshkosh｜特種車輛
+TEX Terex｜起重機械
+URI 聯合租賃｜設備租賃
+ASTE Astec｜道路機械
+MTW Manitowoc｜起重機
+ALG Alamo｜農用與路政機械
+LNN Lindsay｜灌溉設備
+CNH CNH｜農業與工程機械
+TTC Toro｜戶外設備
+## 汽車產業|ev-auto|電動車與自駕|電動車品牌、自駕技術與車用晶片
+TSLA 特斯拉｜電動車與自駕
+RIVN Rivian｜電動車
+LCID Lucid｜電動車
+GOOGL Alphabet｜Waymo 自駕
+MBLY Mobileye｜自駕晶片
+UBER Uber｜自駕叫車平台
+LAZR Luminar｜光達
+OUST Ouster｜光達
+AUR Aurora｜自駕卡車
+PONY 小馬智行｜自駕
+NIO 蔚來｜電動車
+XPEV 小鵬｜電動車
+LI 理想｜電動車
+CHPT ChargePoint｜充電站
+## 汽車產業|automaker|車廠與零件|傳統車廠與汽車零組件
+GM 通用汽車｜車廠
+F 福特｜車廠
+STLA 斯泰蘭蒂斯｜車廠
+TM 豐田｜車廠
+HMC 本田｜車廠
+APTV Aptiv｜車用電子
+BWA 博格華納｜動力系統
+LEA Lear｜座椅與電氣
+GNTX Gentex｜後視鏡
+ALV 奧托立夫｜安全系統
+MGA Magna｜車用零件
+## 汽車產業|auto-dealer|經銷與售後|汽車經銷、二手車與售後零件
+AZO AutoZone｜汽車零件零售
+ORLY O'Reilly｜汽車零件零售
+GPC 原廠零件｜汽車零件通路
+AN AutoNation｜汽車經銷
+LAD Lithia｜汽車經銷
+PAG Penske｜汽車經銷
+KMX CarMax｜二手車
+CVNA Carvana｜線上二手車
+ABG Asbury｜汽車經銷
+GPI Group 1｜汽車經銷
+CPRT Copart｜事故車拍賣
+## 原物料|critical-min|關鍵礦產|稀土、鋰與戰略金屬
+MP MP Materials｜稀土
+ALB 雅保｜鋰
+SQM SQM｜鋰
+LAC Lithium Americas｜鋰礦開發
+USAR USA Rare Earth｜稀土磁鐵
+UAMY 美國銻業｜銻
+NB NioCorp｜鈮與稀土
+TMC TMC｜深海礦產
+## 原物料|chem|化工材料|基礎化學、特用化學與工業氣體
+DOW 陶氏｜基礎化學
+DD 杜邦｜特用材料
+LYB 利安德巴賽爾｜石化
+LIN 林德｜工業氣體
+APD 空氣化工｜工業氣體
+SHW 宣偉｜塗料
+PPG PPG｜塗料
+ECL 藝康｜清潔化學
+CE 塞拉尼斯｜工程塑料
+EMN 伊士曼｜特用化學
+OLN Olin｜氯鹼
+WLK 西湖化學｜PVC
+HUN Huntsman｜聚氨酯
+CC 科慕｜氟化學
+ALB 雅保｜鋰化學
+FMC FMC｜農化
+MOS 美盛｜肥料
+CF CF｜氮肥
+## 原物料|steel-alloy|鋼鐵與合金|鋼鐵、航太合金與特殊金屬
+NUE 紐柯｜電弧爐鋼
+STLD Steel Dynamics｜鋼鐵
+CLF Cleveland-Cliffs｜高爐鋼
+CMC 商業金屬｜鋼筋
+ATI ATI｜航太特殊合金
+CRS Carpenter｜航太合金
+HWM 豪梅特｜航太零件與合金
+RS Reliance｜金屬加工通路
+MTRN Materion｜先進材料
+KALU Kaiser｜鋁製品
+MTUS Metallus｜特殊鋼
+## 原物料|copper-al|銅鋁金屬|銅礦、鋁業與貴金屬礦
+FCX 自由港｜銅礦龍頭
+SCCO 南方銅業｜銅礦
+AA 美鋁｜鋁業
+CENX 世紀鋁業｜鋁業
+NEM 紐蒙特｜金礦
+TECK Teck｜銅與鋅
+HBM Hudbay｜銅礦
+GOLD 巴里克｜金礦
+## 航太國防|space|太空衛星|火箭發射、衛星通訊與太空基建
+RKLB Rocket Lab｜火箭與衛星
+ASTS AST SpaceMobile｜衛星直連手機
+PL Planet Labs｜衛星影像
+LUNR Intuitive Machines｜登月服務
+IRDM 銥星｜衛星通訊
+VSAT ViaSat｜衛星寬頻
+GSAT Globalstar｜衛星通訊
+SATS EchoStar｜衛星電視與頻譜
+BKSY BlackSky｜衛星影像
+RDW Redwire｜太空基建
+FLY Firefly｜火箭發射
+MNTS Momentus｜太空運輸
+SPCE 維珍銀河｜太空旅遊
+KTOS Kratos｜衛星地面系統
+LHX L3Harris｜衛星與國防電子
+## 航太國防|defense-tech|國防科技|國防主承包商、無人機與國防軟體
+LMT 洛克希德｜戰機與飛彈
+RTX 雷神｜飛彈與引擎
+NOC 諾格｜轟炸機與太空
+GD 通用動力｜戰車與潛艦
+LHX L3Harris｜國防電子
+PLTR Palantir｜國防 AI 軟體
+KTOS Kratos｜無人機
+AVAV AeroVironment｜無人機
+HII 杭廷頓英戈爾斯｜軍艦
+LDOS Leidos｜國防資訊
+BAH 博思艾倫｜國防顧問
+CACI CACI｜國防資訊
+TXT 德事隆｜直升機
+MRCY Mercury｜國防電子
+ONDS Ondas｜反無人機
+## 航太國防|aero-mfg|航太製造|民航飛機、引擎與航太零件
+BA 波音｜民航機
+GE GE 航太｜航空引擎
+HWM 豪梅特｜引擎零件
+TDG TransDigm｜航太零件
+HEI HEICO｜航太零件與維修
+TXT 德事隆｜商務機
+WWD Woodward｜燃油控制系統
+CW 柯蒂斯萊特｜航太零件
+## 運輸物流|freight|貨運物流|鐵路、卡車貨運與快遞
+UPS 優比速｜快遞
+FDX 聯邦快遞｜快遞
+UNP 聯合太平洋｜鐵路
+CSX CSX｜鐵路
+NSC 諾福克南方｜鐵路
+ODFL Old Dominion｜零擔貨運
+XPO XPO｜零擔貨運
+SAIA Saia｜零擔貨運
+JBHT J.B. Hunt｜聯運
+CHRW 羅賓遜｜貨運承攬
+KNX Knight-Swift｜卡車貨運
+LSTR Landstar｜卡車貨運
+EXPD 康捷｜國際物流
+ZIM 以星｜貨櫃航運
+MATX Matson｜海運
+CP 加拿大太平洋｜鐵路
+CNI 加拿大國鐵｜鐵路
+GXO GXO｜合約物流
+## 運輸物流|us-airline|航空運輸|美國航空公司與航空服務
+DAL 達美｜航空
+UAL 聯合航空｜航空
+AAL 美國航空｜航空
+LUV 西南航空｜航空
+ALK 阿拉斯加航空｜航空
+JBLU 捷藍｜航空
+ULCC Frontier｜低成本航空
+SKYW SkyWest｜區域航空
+ALGT Allegiant｜低成本航空
+JOBY Joby｜電動垂直起降
+ACHR Archer｜電動垂直起降
+## 軟體資安|us-security|網路資安|零信任、端點防護與身分認證
+CRWD CrowdStrike｜端點防護
+PANW Palo Alto｜防火牆與資安平台
+ZS Zscaler｜零信任
+FTNT Fortinet｜防火牆
+NET Cloudflare｜網路安全與 CDN
+OKTA Okta｜身分認證
+S SentinelOne｜端點防護
+QLYS Qualys｜弱點掃描
+TENB Tenable｜弱點管理
+RPD Rapid7｜資安監控
+VRNS Varonis｜資料安全
+CHKP Check Point｜防火牆
+RBRK Rubrik｜資料備份與安全
+## 軟體資安|enterprise-sw|企業軟體|ERP、CRM、人資財會與工作流程軟體
+MSFT 微軟｜Office 與企業雲
+ORCL 甲骨文｜ERP 與資料庫
+CRM Salesforce｜CRM
+SAP SAP｜ERP
+NOW ServiceNow｜IT 工作流程
+WDAY Workday｜人資財會
+ADBE Adobe｜創意與行銷軟體
+INTU Intuit｜財會軟體
+ADSK Autodesk｜設計軟體
+TEAM Atlassian｜協作軟體
+HUBS HubSpot｜行銷 CRM
+PAYC Paycom｜薪資軟體
+## 軟體資安|cx-sw|雲端通訊客服|通訊 API、雲端客服與視訊會議
+TWLO Twilio｜通訊 API
+ZM Zoom｜視訊會議
+RNG RingCentral｜雲端通訊
+FIVN Five9｜雲端客服中心
+NICE NICE｜客服軟體
+BAND Bandwidth｜通訊 API
+## 軟體資安|design-sw|工業設計軟體|CAD、模擬與工程設計軟體
+ADSK Autodesk｜CAD 設計
+PTC PTC｜產品生命週期軟體
+BSY Bentley｜基礎建設設計
+DASTY 達梭系統｜3D 設計
+## 軟體資安|adtech|數位廣告|程式化廣告、廣告平台與行銷科技
+GOOGL Alphabet｜搜尋廣告
+META Meta｜社群廣告
+TTD The Trade Desk｜程式化廣告
+APP AppLovin｜App 廣告
+MGNI Magnite｜賣方廣告平台
+PUBM PubMatic｜賣方廣告平台
+## 軟體資安|it-services|IT 服務|IT 顧問、系統整合與外包
+ACN 埃森哲｜IT 顧問
+IBM IBM｜IT 服務
+CTSH 高知特｜IT 外包
+EPAM EPAM｜軟體開發外包
+GLOB Globant｜數位轉型
+DXC DXC｜IT 服務
+KD Kyndryl｜基礎建設服務
+IT 顧能｜IT 研究顧問
+CDW CDW｜IT 產品與服務
+INFY Infosys｜IT 外包
+WIT Wipro｜IT 外包
+G Genpact｜流程外包
+## 軟體資安|database|資料庫軟體|資料庫、資料倉儲與資料分析平台
+ORCL 甲骨文｜資料庫龍頭
+MDB MongoDB｜文件資料庫
+SNOW Snowflake｜雲端資料倉儲
+DDOG Datadog｜監控與可觀測性
+ESTC Elastic｜搜尋與分析
+PLTR Palantir｜資料分析平台
+TDC Teradata｜資料倉儲
+## 消費平台|streaming|串流娛樂|影音、音樂串流與娛樂內容
+NFLX Netflix｜影音串流
+DIS 迪士尼｜娛樂與串流
+SPOT Spotify｜音樂串流
+## 消費平台|social|社群媒體|社群平台與內容社群
+META Meta｜Facebook、IG
+SNAP Snap｜Snapchat
+PINS Pinterest｜圖片社群
+RDDT Reddit｜論壇社群
+GOOGL Alphabet｜YouTube
+BMBL Bumble｜交友平台
+## 消費平台|retail|零售通路|大型零售、量販與百貨
+WMT 沃爾瑪｜量販龍頭
+COST 好市多｜會員制量販
+TGT 目標百貨｜量販
+HD 家得寶｜居家修繕
+LOW 勞氏｜居家修繕
+TJX TJX｜折扣服飾
+ROST Ross｜折扣服飾
+DG 達樂｜小型折扣店
+DLTR Dollar Tree｜一元商店
+BJ BJ's｜會員制量販
+KR 克羅格｜超市
+BBY 百思買｜3C 零售
+ULTA Ulta｜美妝零售
+M 梅西百貨｜百貨
+KSS Kohl's｜百貨
+FIVE Five Below｜平價零售
+BURL Burlington｜折扣服飾
+DKS Dick's｜運動用品
+TSCO Tractor Supply｜農牧用品
+WSM Williams-Sonoma｜家居用品
+## 消費平台|ecom-us|電商平台|電商、線上市集與支付
+AMZN 亞馬遜｜電商龍頭
+SHOP Shopify｜電商建站平台
+EBAY eBay｜線上拍賣
+ETSY Etsy｜手作市集
+MELI MercadoLibre｜拉美電商
+PDD 拼多多｜Temu
+BABA 阿里巴巴｜中國電商
+CHWY Chewy｜寵物電商
+## 消費平台|gaming|電玩遊戲|遊戲開發、主機與遊戲平台
+TTWO Take-Two｜遊戲開發
+RBLX Roblox｜遊戲平台
+U Unity｜遊戲引擎
+NTDOY 任天堂｜遊戲主機
+SONY 索尼｜PlayStation
+PLTK Playtika｜手機遊戲
+GME GameStop｜遊戲零售
+## 消費平台|telecom-us|電信服務|電信、有線寬頻與通訊鐵塔
+T AT&T｜電信
+VZ Verizon｜電信
+TMUS T-Mobile｜電信
+CMCSA 康卡斯特｜有線寬頻
+CHTR Charter｜有線寬頻
+AMT American Tower｜通訊鐵塔
+CCI Crown Castle｜通訊鐵塔
+SBAC SBA｜通訊鐵塔
+LUMN Lumen｜光纖網路
+## 消費平台|staples|民生消費|食品飲料、家用品與菸草
+PG 寶僑｜家用品
+KO 可口可樂｜飲料
+PEP 百事｜飲料與零食
+PM 菲利普莫里斯｜菸草
+MO 奧馳亞｜菸草
+MDLZ 億滋｜零食
+CL 高露潔｜口腔清潔
+KMB 金百利｜紙品
+GIS 通用磨坊｜食品
+KHC 卡夫亨氏｜食品
+HSY 好時｜巧克力
+MNST 怪物飲料｜能量飲料
+KDP Keurig Dr Pepper｜飲料
+STZ 星座品牌｜啤酒與酒類
+## 消費平台|travel|旅遊住宿|線上旅遊、飯店與郵輪
+BKNG Booking｜線上訂房
+ABNB Airbnb｜民宿平台
+EXPE Expedia｜線上旅遊
+MAR 萬豪｜飯店
+HLT 希爾頓｜飯店
+H 凱悅｜飯店
+CCL 嘉年華｜郵輪
+RCL 皇家加勒比｜郵輪
+NCLH 挪威郵輪｜郵輪
+TRIP TripAdvisor｜旅遊評論
+## 消費平台|gambling|博弈平台|線上運彩、賭場與預測市場
+DKNG DraftKings｜線上運彩
+FLUT Flutter｜FanDuel 運彩
+MGM 美高梅｜賭場
+LVS 金沙｜賭場
+WYNN 永利｜賭場
+CZR 凱薩娛樂｜賭場
+PENN Penn｜賭場與運彩
+RSI Rush Street｜線上博弈
+CHDN Churchill Downs｜賽馬與博弈
+BYD Boyd｜賭場
+HOOD Robinhood｜預測市場
+## 金融保險|housing|住宅房市|住宅建商、建材與房貸
+DHI D.R. Horton｜住宅建商
+LEN Lennar｜住宅建商
+PHM PulteGroup｜住宅建商
+NVR NVR｜住宅建商
+TOL Toll Brothers｜豪宅建商
+KBH KB Home｜住宅建商
+MTH Meritage｜住宅建商
+BLDR Builders FirstSource｜建材
+MAS Masco｜衛浴建材
+OC 歐文斯科寧｜隔熱建材
+MHK Mohawk｜地板
+Z Zillow｜房地產平台
+RKT Rocket｜房貸
+CSGP CoStar｜房地產資料
+OPEN Opendoor｜房屋買賣
+EXP Eagle Materials｜水泥建材
+VMC 火神材料｜砂石骨材
+## 金融保險|fintech|金融科技|線上支付、數位銀行與信用卡網路
+V Visa｜信用卡網路
+MA 萬事達｜信用卡網路
+PYPL PayPal｜線上支付
+XYZ Block｜Square 與 Cash App
+SOFI SoFi｜數位銀行
+AFRM Affirm｜先買後付
+FISV Fiserv｜支付處理
+FIS FIS｜金融軟體
+GPN Global Payments｜收單
+TOST Toast｜餐飲支付
+UPST Upstart｜AI 放款
+HOOD Robinhood｜線上券商
+NU Nu｜拉美數位銀行
+## 金融保險|dc-reit|機房地產|資料中心、通訊鐵塔與數位基建 REIT
+EQIX Equinix｜資料中心 REIT
+DLR Digital Realty｜資料中心 REIT
+AMT American Tower｜鐵塔 REIT
+CCI Crown Castle｜鐵塔 REIT
+SBAC SBA｜鐵塔 REIT
+IRM Iron Mountain｜資料中心與檔案
+## 金融保險|crypto|加密貨幣|交易所、比特幣持有與挖礦
+COIN Coinbase｜加密貨幣交易所
+MSTR Strategy｜比特幣持有
+MARA MARA｜比特幣挖礦
+RIOT Riot｜比特幣挖礦
+CLSK CleanSpark｜比特幣挖礦
+HOOD Robinhood｜加密交易
+CRCL Circle｜穩定幣 USDC
+GLXY Galaxy｜加密金融服務
+BTDR 比特小鹿｜礦機與挖礦
+## 金融保險|us-bank|銀行金融|大型與區域銀行
+JPM 摩根大通｜銀行龍頭
+BAC 美國銀行｜銀行
+WFC 富國銀行｜銀行
+C 花旗｜銀行
+USB 美國合眾｜區域銀行
+PNC PNC｜區域銀行
+TFC Truist｜區域銀行
+COF 第一資本｜信用卡銀行
+AXP 美國運通｜信用卡
+## 金融保險|insurer|保險公司|產險、壽險與保險經紀
+BRK-B 波克夏｜保險控股
+PGR Progressive｜車險
+CB 安達｜產險
+TRV 旅行者｜產險
+ALL 好事達｜車險與房屋險
+AIG AIG｜產險
+MET 大都會人壽｜壽險
+PRU 保德信｜壽險
+AFL 美國家庭人壽｜補充保險
+MRSH 威達信｜保險經紀
+## 金融保險|exchange|證券交易所|交易所、券商與金融資訊
+GS 高盛｜投資銀行
+MS 摩根士丹利｜投資銀行與財管
+SCHW 嘉信｜券商
+ICE 洲際交易所｜交易所
+CME 芝商所｜期貨交易所
+NDAQ 那斯達克｜交易所
+CBOE Cboe｜選擇權交易所
+SPGI 標普全球｜指數與信評
+MCO 穆迪｜信評
+MSCI MSCI｜指數
+IBKR 盈透｜券商
+HOOD Robinhood｜線上券商
+LPLA LPL｜財富管理
+RJF Raymond James｜券商
+## 金融保險|private-eq|私募基金|私募股權、私募信貸與另類資產管理
+BX 黑石｜另類資產管理龍頭
+KKR KKR｜私募股權
+APO 阿波羅｜私募信貸
+ARES Ares｜私募信貸
+CG 凱雷｜私募股權
+BLK 貝萊德｜資產管理
+TPG TPG｜私募股權
+OWL Blue Owl｜私募信貸
+BAM Brookfield｜另類資產管理
+ARCC Ares Capital｜商業發展公司
+HLNE Hamilton Lane｜私募市場
+STEP StepStone｜私募市場
+## 醫療器材|meddev|醫療器材|手術機器人、心血管、骨科與醫學影像
+ISRG 直覺手術｜手術機器人
+SYK 史賽克｜骨科與手術器械
+BSX 波士頓科學｜心血管器材
+MDT 美敦力｜醫療器材龍頭
+ABT 亞培｜醫材與診斷
+EW 愛德華｜心臟瓣膜
+GEHC GE 醫療｜醫學影像
+ZBH 捷邁邦美｜人工關節
+DXCM DexCom｜連續血糖監測
+PODD Insulet｜胰島素幫浦
+## 生技醫療|biotech|生技新藥|新藥研發、基因編輯與細胞治療
+VRTX 福泰｜囊腫纖維化新藥
+REGN 再生元｜抗體新藥
+AMGN 安進｜生物藥
+GILD 吉利德｜抗病毒新藥
+BIIB 百健｜神經新藥
+MRNA Moderna｜mRNA
+CRSP CRISPR｜基因編輯
+BEAM Beam｜鹼基編輯
+NTLA Intellia｜基因編輯
+ALNY Alnylam｜RNAi 新藥
+ARGX argenx｜自體免疫新藥
+INSM Insmed｜肺部疾病新藥
+EXEL Exelixis｜癌症新藥
+SRPT Sarepta｜基因治療
+IONS Ionis｜反義寡核苷酸
+RXRX Recursion｜AI 藥物開發
+## 生技醫療|glp1|減肥藥|GLP-1 減重藥與代謝疾病新藥
+LLY 禮來｜GLP-1 龍頭
+NVO 諾和諾德｜GLP-1
+VKTX Viking｜口服減重藥開發
+AMGN 安進｜減重新藥
+HIMS Hims & Hers｜減重藥遠距處方
+ALT Altimmune｜減重新藥
+GPCR Structure｜口服小分子 GLP-1
+MDGL Madrigal｜脂肪肝新藥
+## 生技醫療|bigpharma|大型藥廠|跨國大型藥廠
+LLY 禮來｜減重與糖尿病
+JNJ 嬌生｜製藥與醫材
+MRK 默克｜癌症免疫藥
+PFE 輝瑞｜大型藥廠
+ABBV 艾伯維｜免疫藥
+BMY 必治妥｜癌症藥
+AZN 阿斯特捷利康｜癌症藥
+NVS 諾華｜大型藥廠
+GSK 葛蘭素史克｜疫苗與藥品
+SNY 賽諾菲｜大型藥廠
+NVO 諾和諾德｜糖尿病與減重
+AMGN 安進｜生物藥
+GILD 吉利德｜抗病毒
+ZTS 碩騰｜動物用藥
+## 生技醫療|health-ins|醫療保險|管理式醫療保險與藥品福利管理
+UNH 聯合健康｜醫療保險龍頭
+ELV Elevance｜醫療保險
+CI 信諾｜醫療保險與藥品福利
+CVS CVS｜藥局與 Aetna 保險
+HUM Humana｜聯邦醫療保險
+CNC Centene｜醫療補助保險
+MOH Molina｜醫療補助保險
+OSCR Oscar｜個人醫療保險
+ALHC Alignment｜聯邦醫療保險
+## 生技醫療|hospital|醫院照護|醫院、門診與照護服務
+HCA HCA｜醫院龍頭
+THC Tenet｜醫院
+UHS 環球健康｜醫院
+CYH Community Health｜醫院
+ENSG Ensign｜長照
+DVA DaVita｜洗腎
+ACHC Acadia｜精神照護
+## 生技醫療|cro|研發外包|臨床試驗外包與藥品委託生產
+IQV IQVIA｜臨床試驗外包
+ICLR ICON｜臨床試驗外包
+MEDP Medpace｜臨床試驗外包
+CRL Charles River｜臨床前試驗
+LH LabCorp｜檢驗與藥物開發
+WST West｜注射劑包裝
+TMO 賽默飛｜CDMO 與試驗服務
+DHR 丹納赫｜生物製程
+## 生技醫療|lifesci-tools|生技工具|實驗室儀器、試劑與基因定序
+TMO 賽默飛｜實驗室儀器龍頭
+DHR 丹納赫｜生命科學工具
+A 安捷倫｜分析儀器
+ILMN Illumina｜基因定序
+WAT 沃特世｜液相層析
+MTD 梅特勒｜精密天平
+BIO Bio-Rad｜生命科學試劑
+RVTY Revvity｜生命科學與診斷
+TECH Bio-Techne｜試劑與蛋白

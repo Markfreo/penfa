@@ -24,13 +24,14 @@ on:
     - cron: "17 13 * * 1-5" # 21:17 融資融券、借券
     - cron: "23 14-21 * * *" # 22:23–05:23 每小時：季報、籌碼補漏、新聞
     - cron: "37 0 * * 6" # 週六 08:37 集保股權分散
+    - cron: "13 22 * * 1-5" # 隔天 06:13 美股收盤（題材成分股）
     # - cron: "47 2 * * *" # 每天 10:47 焦點頁產業新聞（暫停中，要恢復就拿掉這行開頭的 #）
   workflow_dispatch:
     inputs:
       batch:
-        description: "要跑哪一批（1＝題材 125 家，2＝其餘概念股，3＝全部上市櫃與 ETF，4＝季報與籌碼，5＝只跑籌碼，6＝只跑新聞，7＝只跑重大訊息，8＝焦點頁產業新聞，9＝只重算焦點頁，10＝每日焦點題材（Claude 解析））"
+        description: "要跑哪一批（1＝題材 125 家，2＝其餘概念股，3＝全部上市櫃與 ETF，4＝季報與籌碼，5＝只跑籌碼，6＝只跑新聞，7＝只跑重大訊息，8＝焦點頁產業新聞，9＝只重算焦點頁，10＝每日焦點題材（Claude 解析），11＝只抓美股）"
         type: choice
-        options: ["3", "2", "1", "4", "5", "6", "7", "8", "9", "10"]
+        options: ["3", "2", "1", "4", "5", "6", "7", "8", "9", "10", "11"]
         default: "3"
       sched:
         description: "排程時鐘用：要模擬哪一個排程（cron 字串），手動執行留空"
@@ -55,6 +56,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       batch: ${{ steps.p.outputs.batch }}
+      us: ${{ steps.p.outputs.us }}
       backfill: ${{ steps.p.outputs.backfill }}
       chip: ${{ steps.p.outputs.chip }}
       news: ${{ steps.p.outputs.news }}
@@ -74,7 +76,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TITLE: ${{ github.event_name == 'schedule' && format('排程 {0}', github.event.schedule) || format('排程 {0}', inputs.sched) }}
         run: |
-          batch=""; backfill="240"; chip=0; news=0; focus=0; fnews=0; dpick=0
+          batch=""; backfill="240"; chip=0; news=0; focus=0; fnews=0; dpick=0; us=0
           if [ "$EV" = "schedule" ] && [ "$(python3 scripts/schedule_clock.py late "$SC")" = "1" ]; then
             echo "GitHub 排程（$SC）遲到超過 90 分鐘，跳過；正確時間由排程時鐘觸發"; SC=skip
           fi
@@ -96,6 +98,7 @@ jobs:
               8) fnews=1 ;;
               9) focus=1 ;;
               10) dpick=1 ;;
+              11) us=1 ;;
             esac
           elif [ "$EV" = "push" ]; then
             batch=3
@@ -111,12 +114,13 @@ jobs:
               "23 14-21 * * *") batch=4; chip=1; news=1 ;;
               "37 0 * * 6") chip=1 ;;
               "47 2 * * *") fnews=1 ;;
+              "13 22 * * 1-5") us=1 ;;
             esac
           fi
           # 收盤或籌碼有更新就重算焦點頁（只跑重大訊息的那幾次也重算，事件區要跟著更新）
           if [ -n "$batch" ] || [ "$chip" = "1" ]; then focus=1; fi
-          echo "batch=$batch backfill=$backfill chip=$chip news=$news focus=$focus fnews=$fnews dpick=$dpick"
-          { echo "batch=$batch"; echo "backfill=$backfill"; echo "chip=$chip"; echo "news=$news"; echo "focus=$focus"; echo "fnews=$fnews"; echo "dpick=$dpick"; } >> "$GITHUB_OUTPUT"
+          echo "batch=$batch backfill=$backfill chip=$chip news=$news focus=$focus fnews=$fnews dpick=$dpick us=$us"
+          { echo "batch=$batch"; echo "backfill=$backfill"; echo "chip=$chip"; echo "news=$news"; echo "focus=$focus"; echo "fnews=$fnews"; echo "dpick=$dpick"; echo "us=$us"; } >> "$GITHUB_OUTPUT"
 
   update:
     needs: plan
@@ -194,6 +198,28 @@ jobs:
           git add data/news
           if git diff --cached --quiet; then echo "資料沒有變動"; exit 0; fi
           git commit -m "chore: 更新新聞 $(TZ=Asia/Taipei date +%F)"
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 10; done
+
+  us:
+    # 美股題材成分股收盤（Yahoo Finance）
+    needs: plan
+    if: ${{ needs.plan.outputs.us == '1' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 抓美股
+        run: python scripts/fetch_us.py
+      - name: 有變動就提交
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/us data/us_summary.json data/us_topics.json
+          if git diff --cached --quiet; then echo "資料沒有變動"; exit 0; fi
+          git commit -m "chore: 更新美股 $(TZ=Asia/Taipei date +%F)"
           for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 10; done
 
   focus:

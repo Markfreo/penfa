@@ -17,6 +17,7 @@
 | `.github/workflows/update-data.yml` | 每個交易日收盤後自動執行抓資料 |
 | `scripts/fetch_daily_pick.py` | 每日焦點題材：程式篩 3 個題材、各 3 家公司，Claude 對照新聞挑 1 個並寫解析（平日 19:07、21:17 執行） |
 | `scripts/fetch_market_totals.py` | 全市場（上市）三大法人買賣金額與信用交易統計，保留一年，給焦點頁「市場數據」的三大法人、資券變化卡片與走勢圖（跟籌碼一起跑，輸出 `data/market.json`） |
+| `scripts/fetch_us.py` | 美股題材成分股（清單在 `data/us_topics.txt`）一年日 K，來源 Yahoo Finance，給題材排行、產業地圖的「美股」切換與美股個股頁（每個交易日台北時間 06:13 跑，輸出 `data/us/`、`data/us_summary.json`、`data/us_topics.json`） |
 | `data/daily.json` | 每日焦點題材，保留最近 30 個交易日 |
 | `data/summary.json` | 每家公司最新兩天的收盤資料 |
 | `data/stock/<代號>.json` | 每家公司約一年的日 K 與三年月營收 |
