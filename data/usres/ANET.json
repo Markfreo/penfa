@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-03",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "營收 36.6 億美元、年增 58.5% 創上市以來最快，首度喊出 2027 年營收約 185 億美元",
+   "sub": "2026Q3 營收 36.6 億美元、年增 58.5%、季增 20.5%，非 GAAP 毛利率約 64%，GAAP EPS 1.22 美元、非 GAAP EPS 1.20 美元",
+   "kp": [["第四季營收財測", "39～40 億美元", "非 GAAP 營益率 48%～49%"],
+          ["第四季非 GAAP EPS 財測", "1.26～1.30 美元", "第三季為 1.20 美元"],
+          ["2026 全年營收", "上調到約 133 億美元", "年增約 48%"],
+          ["2027 全年營收初步展望", "約 185 億美元", "年增 38%～40%；長期毛利率區間 62%～64%"]],
+   "say": [["AI 網路", ["2027 年 AI 網路（AI fabrics）營收目標約 70 億美元，是 2026 年目標 35 億美元的兩倍", "Etherlink AI 網路累計客戶超過 100 家", "推出液冷 scale-up 架構 Etherlink SU-144，單一機櫃支援 144 顆加速器；scale-up 2027 年試用，最快 2028 年貢獻營收"]],
+           ["企業園區網路", ["園區網路（campus）預期成長 60% 到約 20 億美元"]],
+           ["供應鏈與能見度", ["已確保 2026 年記憶體供應，DDR4、DDR5 與 NAND 能見度延伸到 2027 年", "採購承諾達 114 億美元、庫存 32 億美元", "執行長 Jayshree Ullal 表示訂單能見度約兩季，但手上有兩年的工作量"]]],
+   "risk": ["產業供應吃緊可能持續兩年、到 2028 年才緩解", "非 GAAP 毛利率由一年前 65.2% 降到約 64%", "NVIDIA 等對手在 AI 資料中心網路競爭加劇（報導）"],
+   "src": [["Arista：2026 年第三季財報新聞稿", "https://www.morningstar.com/news/business-wire/20261103862513/arista-networks-inc-reports-third-quarter-2026-financial-results"],
+           ["SiliconANGLE：Arista 創紀錄的一季顯示網路已成 AI 核心", "https://siliconangle.com/2026/11/04/aristas-record-quarter-shows-the-network-has-become-central-to-ai/"],
+           ["Pulse 2.0：Arista 第三季營收 36.6 億美元年增 58.5%", "https://pulse2.com/arista-networks-3-66-billion-q3-revenue-jumps-58-5-as-ai-networking-demand-drives-record-growth/"],
+           ["Fierce Network：AI 帶動 Arista 穩居資料中心交換器龍頭", "https://www.fierce-network.com/cloud/arista-rides-ai-past-cisco-now-nvidia-looms"]]
+ }],
+ "tl": [["2026-09", "納入 S&P 100 指數"]],
+ "pipe": [["Etherlink SU-144 scale-up 架構", "研發", "液冷單機櫃 144 顆加速器，跨機櫃可到 1,024 顆", "2027 年客戶試用，2028 年開始貢獻營收"],
+          ["7800 AI Spine scale-across 跨資料中心網路", "量產", "支援跨多座資料中心、最多百萬顆處理器", "大型 AI 叢集採用進度"]]
+}

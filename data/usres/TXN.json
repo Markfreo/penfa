@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-21",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第三季營收 61 億美元、年增 28%，資料中心營收年增約 95%，第四季財測 58～63 億美元",
+   "sub": "營收 60.6 億美元、年增 28%、季增 11%，毛利率 64.2%，營益率 47.5%，EPS 2.62 美元（年增 77%）",
+   "kp": [["第四季營收（財測）", "58～63 億美元", "第三季為 60.6 億美元"],
+          ["第四季 EPS（財測）", "2.45～2.79 美元", "第三季為 2.62 美元"],
+          ["第三季資本支出", "4.63 億美元", "去年同期 11.97 億美元，擴產投資高峰已過"],
+          ["近 12 個月自由現金流", "84.2 億美元", "年增約 249%，含晶片法案（CHIPS Act）補助（Nasdaq 報導）"]],
+   "say": [["終端市場", ["工業年增逾 40%、季增約 10%，執行長 Ilan 說到 2026 年第三季才回到 2022 年第三季的營收水準", "車用年增約 15%、季增約 10%，車廠客戶需求在第三季回溫，可能延續到第四季", "資料中心年增約 95%、季增約 20%，年化營收約 25 億美元"]],
+          ["產品與成長方向", ["類比晶片營收 49.1 億美元、年增 32%；嵌入式處理 8.58 億美元、年增 21%", "公司說嵌入式處理在營收與毛利率都有成長空間", "Ilan 看好資料中心產品組合擴大，以及航太國防、自動化、機器人等需求"]],
+          ["獲利與股東回饋", ["毛利 38.9 億美元、毛利率 64.2%", "工業、車用、資料中心三大市場是第四季財測的主要動力", "2027 年更多說明留到明年 2 月法說會"]]],
+   "risk": ["資料中心需求取決於美國資料中心資本支出是否延續", "工業市場仍處景氣復甦階段，波動大", "中國車用與電動車產業競爭加劇"],
+   "src": [["TI reports third quarter 2026 financial results and shareholder returns（公司新聞稿）", "https://investor.ti.com/news-releases/news-release-details/ti-reports-third-quarter-2026-financial-results-and-shareholder"],
+           ["TI Q3 2026 Earnings Call 逐字稿", "https://investor.ti.com/static-files/b012c095-ee25-4280-970f-728ceed4af7b"],
+           ["Futurum：Texas Instruments Q3 FY 2026 Earnings Beat as Data Center Sales Nearly Double", "https://futurumgroup.com/insights/texas-instruments-q3-fy-2026-earnings-beat-as-data-center-sales-nearly-double/"],
+           ["Nasdaq：Is Texas Instruments a Smart Investment Option Heading Into 2027?", "https://www.nasdaq.com/articles/texas-instruments-smart-investment-option-heading-2027"]]
+ }],
+ "tl": [["2026-10", "第三季營收年增 28%，資料中心營收接近翻倍"]],
+ "pipe": [["資料中心電源與類比產品", "量產", "資料中心營收年增約 95%，新產品開始被客戶設計採用", "資料中心營收占比與年化規模"]]
+}

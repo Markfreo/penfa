@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-21",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第三季營收 121 億美元、年增 9%，有機成長 6% 為今年最快，上修全年營收與 EPS 財測",
+   "sub": "營收 121.4 億美元、年增 9%（有機成長 6%），GAAP 營益率 18.6%、調整後營益率 24.5%，GAAP EPS 4.64 美元、調整後 EPS 6.68 美元（年增 15%）",
+   "kp": [["2026 全年營收（財測）", "477～482 億美元", "原本 474～481 億美元；年增 7～8%"],
+          ["2026 全年調整後 EPS（財測）", "25.13～25.43 美元", "年增 10～11%"],
+          ["第三季調整後營益率", "24.5%", "年增 120 個基點"],
+          ["淨負債", "353 億美元", "較前期下降（Valuaize 整理）"]],
+   "say": [["需求與成長", ["本季營收比公司自己的預估高出逾 2 億美元（Citeline 報導）", "製藥與生技客戶需求轉強，帶動有機成長加速到 6%", "實驗室產品與生物製藥服務營收 68.6 億美元、年增 15%，是成長主力"]],
+          ["各部門表現", ["分析儀器營收約 20.0 億美元、年增約 6%", "生命科學解決方案營收 27.2 億美元、年增約 5%，略低於預期（Tickeron 報導）", "特殊診斷在出售微生物部門後，有機營收持平"]],
+          ["法人看法", ["Citeline 指出 EPS 優於預期的部分，有一半以上來自關稅退款", "Chartmill 認為營收大致符合預期，上修空間有限"]]],
+   "risk": ["EPS 含一次性關稅退款，不會持續", "特殊診斷業務成長停滯", "併購（如 Clario）整合與攤銷費用增加，攤銷占營收 4.3%"],
+   "src": [["Thermo Fisher Scientific Reports Third Quarter 2026 Results（公司新聞稿）", "https://ir.thermofisher.com/investors/news-events/news/news-details/2026/Thermo-Fisher-Scientific-Reports-Third-Quarter-2026-Results/default.aspx"],
+           ["Citeline：Thermo Fisher Raises 2026 Outlook Amid Stronger Pharma Demand, But Diagnostics Holds Flat", "https://insights.citeline.com/medtech-insight/business/earnings/thermo-fisher-raises-2026-outlook-amid-stronger-pharma-demand-but-diagnostics-holds-flat-M6BRTSRTDNGW7AJYT23MHCM2SE/"],
+           ["Tickeron：Thermo Fisher Scientific Posts +9% Revenue Growth in Q3 2026", "https://tickeron.com/blogs/thermo-fisher-scientific-tmo-posts-9-revenue-growth-in-q3-2026-earnings-beat-20409/"],
+           ["Valuaize：Thermo Fisher Scientific Q3 2026 Earnings", "https://www.valuaize.com/research/thermo-fisher/q3-2026"]]
+ }],
+ "tl": [["2026-10", "第三季法說會上修全年營收與調整後 EPS 財測"]],
+ "pipe": []
+}

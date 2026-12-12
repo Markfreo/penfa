@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-09-10",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "雲端基礎設施營收年增 121%，未履約訂單（RPO）衝上 6,640 億美元",
+   "sub": "FY27Q1（6～8 月）營收 193 億美元、年增 30%，雲端營收 116 億美元、年增 62%，GAAP EPS 1.56 美元、非 GAAP EPS 1.92 美元",
+   "kp": [["FY27Q2 營收財測", "年增 30%～34%", "雲端營收年增 65%～71%；非 GAAP EPS 1.85～1.93 美元"],
+          ["FY27 全年財測", "營收至少 900 億美元", "非 GAAP EPS 8.10 美元"],
+          ["FY27 資本支出", "900～950 億美元", "扣除客戶預付款後淨現金資本支出不超過 700 億美元"],
+          ["未履約訂單（RPO）", "6,640 億美元", "年增 2,090 億美元，本季新簽逾 300 億美元 AI 雲端合約"]],
+   "say": [["AI 雲端產能", ["共同執行長 Clay Magouyrk 表示本季交付 850MW 資料中心容量、超過 30 萬顆 GPU，約為上一季的 3 倍", "公司表示 AI 訓練與推論需求成長快於供給"]],
+           ["資本支出與資金", ["財務長 Hilary Maxson 表示本季資本支出 280 億美元，扣除預付款後淨額 180 億美元，全年支出不會平均分布", "本季透過市價增發（ATM）賣出 200 億美元普通股", "Magouyrk 說客戶可以預付款，資本不必全由甲骨文自己出"]],
+           ["新產品", ["推出 Oracle AI Data Platform，自動產生企業本體（Enterprise Ontology），讓 AI 推理企業私有資料", "推出全 AI 代理人架構的醫療管理與電子病歷系統"]]],
+   "risk": ["自由現金流為負 50 億美元，大規模資本支出需要持續籌資", "增發 200 億美元普通股稀釋股東權益", "傳統授權軟體營收年減 3% 至 55 億美元；GPU 等零組件取得與資料中心產能規劃是公司列出的風險"],
+   "src": [["Oracle：FY27 第一季財報新聞稿", "https://www.oracle.com/news/announcement/q1fy27-earnings-release-2026-09-10/"],
+           ["Constellation Research：Oracle Q1 強勁，資本支出也很強", "https://www.constellationr.com/insights/news/oracle-q1-strong-and-so-capital-expenditures"],
+           ["DatacenterDynamics：Oracle FY27Q1 交付 30 萬顆 GPU", "https://www.datacenterdynamics.com/en/news/oracle-delivered-300000-gpus-in-q1-fy2027/"]]
+ }],
+ "tl": [["2026-09", "9 月 10 日財報揭露 FY27Q1 期間透過 ATM 增發 200 億美元普通股，作為資本投資計畫的一部分"],
+        ["2026-12", "FY27 第二季財報預定 12 月 14 日盤後公布"]],
+ "pipe": [["OCI AI 資料中心擴建", "量產", "FY27Q1 交付 850MW、逾 30 萬顆 GPU", "FY27Q2 交付容量與資本支出節奏"],
+          ["Oracle AI Data Platform", "量產", "FY27Q1 發表，自動產生企業本體", "企業客戶採用與 SaaS 營收貢獻"]]
+}

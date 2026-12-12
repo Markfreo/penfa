@@ -1,0 +1,25 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-20",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "訂單年增 49% 達 190 億美元，全年調整後 EPS 財測上修至 8.00～8.10 美元",
+   "sub": "2026Q3 GAAP 營收 141 億美元、年增 16%（調整後 133 億美元、年增 18%），調整後營益率 22.5%，GAAP EPS 2.32 美元、調整後 EPS 2.25 美元",
+   "kp": [["2026 調整後 EPS 財測", "8.00～8.10 美元", "原為 7.65～7.85 美元"],
+          ["2026 營業利益財測", "109～110 億美元", "原為 105.5～107.5 億美元"],
+          ["2026 自由現金流財測", "91～94 億美元", "原為 89～92 億美元"],
+          ["商用服務未完成訂單", "逾 1,700 億美元", "支撐 2027 商用服務低雙位數成長"]],
+   "say": [["商用引擎與服務（CES）", ["CES 營收 103 億美元、年增 21%，利潤 29 億美元，利潤率 27.9%", "服務營收年增 17%，備品零件成長逾 20%；設備營收年增 38%，引擎交機年增 8%、LEAP 增 5%", "全年 CES 營收成長上修到二成出頭"]],
+           ["國防與推進技術（DPT）", ["DPT 營收 35 億美元、年增 7%，利潤 4.75 億美元，利潤率 13.7%", "全年 DPT 營收低雙位數成長、營業利益 16～17 億美元維持不變"]],
+           ["供應鏈與 2027", ["執行長 Larry Culp 表示重點供應商的材料投入年增雙位數", "GE9X 已交機，但須等中封（midseal）認證後才能認列營收", "預期 2027 年商用服務營收低雙位數成長"]]],
+   "risk": ["供應鏈瓶頸與 GE9X 認證時程影響交機與營收認列", "關稅、制裁與中東衝突等地緣政治風險", "自由現金流 20 億美元、年減 14%；併購 CPP 需新增舉債"],
+   "src": [["GE Aerospace 2026Q3 財報新聞稿（SEC 8-K）", "https://www.sec.gov/Archives/edgar/data/0000040545/000004054526000063/ge3q2026earningsrelease.htm"],
+           ["GE Aerospace IR：2026Q3 財報", "https://www.geaerospace.com/news/investor-relations/ir-updates/ge-aerospace-releases-its-3q26-results"],
+           ["Leeham News：GE 服務順風強勁", "https://leehamnews.com/2026/10/21/ge-rides-strong-services-tailwinds-despite-challenging-times/"],
+           ["Aviation Week：GE Aerospace 收購 CPP", "https://aviationweek.com/aerospace/manufacturing-supply-chain/ge-aerospace-buy-consolidated-precision-products-12b-deal"]]
+ }],
+ "tl": [["2026-09", "宣布以 117.5 億美元收購精密鑄件廠 Consolidated Precision Products（CPP），70 億美元現金、其餘舉債，預計 2027 下半年完成，仍待監管核准"],
+        ["2026-10", "第三季財報上修全年營收、營業利益、EPS 與自由現金流財測"]],
+ "pipe": [["GE9X（波音 777X 引擎）", "試產", "第三季已交機，營收待中封認證後認列", "中封認證時程與 777X 交機"],
+          ["LEAP 引擎", "量產", "第三季交機年增 5%，今年累計 LEAP 營收年增 26%", "第四季交機量與供應商產出"]]
+}

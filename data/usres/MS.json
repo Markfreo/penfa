@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-14",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第三季淨營收 203 億美元、年增 12%，股票交易大增 41%，財管淨流入資產創紀錄 2,324 億美元",
+   "sub": "淨營收 203.4 億美元、年增 12%，稅前利益率 32%，EPS 3.03 美元（去年同期 2.80 美元），有形股東權益報酬率（ROTCE）22.6%",
+   "kp": [["財管與資管客戶總資產", "10.5 兆美元", "單季增加近 4,000 億美元，創新高"],
+          ["財管淨新增資產", "2,324 億美元", "去年同期 810 億美元；前九月約 5,000 億美元"],
+          ["普通股第一類資本比率（CET1）", "14.9%", "本季買回 15 億美元庫藏股"],
+          ["財管稅前利益率", "30.4%", "營收 91 億美元、稅前利益 28 億美元皆創新高"]],
+   "say": [["機構證券", ["機構證券營收 100.3 億美元、年增 18%", "股票業務營收 58 億美元、年增約 41%，優於市場預期約 9 億美元（CNBC 報導）", "投資銀行營收 21.6 億美元、年增 2%，固定收益交易年減約 7% 到 20.1 億美元"]],
+          ["財富管理", ["財管營收逾 90 億美元創新高，收費型資產流入 800 億美元", "資產管理收入年增 16% 到 55 億美元；淨利息收入 22 億美元小幅下滑", "執行長 Pick 說收購 E*TRADE 與擴大職場理財六年來，已累計新增逾 2 兆美元淨資產"]],
+          ["獲利與投資", ["Pick 表示財管稅前利益率會隨規模擴大逐步提升，短期仍持續投資科技、行銷與銀行能力", "非薪資費用 57.2 億美元、年增 20%", "銀行放款餘額單季增加 50 億美元，主要來自證券擔保放款與房貸"]]],
+   "risk": ["投資管理營收 14.6 億美元、年減約 12%，稅前利益率降到 18%", "投資銀行營收比市場預期少約 1.1 億美元（CNBC 報導）", "交易收入高度依賴市場波動，非薪資費用成長快於營收"],
+   "src": [["Morgan Stanley Third Quarter 2026 Earnings Results（公司新聞稿）", "https://www.sec.gov/Archives/edgar/data/895421/000089542126000288/a3q26msearningsrelease.htm"],
+           ["CNBC：Morgan Stanley tops estimates as equities trading revenue beats expectations", "https://www.cnbc.com/2026/10/14/morgan-stanley-ms-q3-2026-earnings.html"],
+           ["Reuters：Morgan Stanley beats quarterly profit estimates on equity trading strength", "https://www.reuters.com/business/finance/morgan-stanley-profit-rises-equity-trading-strength-2026-10-14/"],
+           ["Yahoo Finance：Morgan Stanley Q3 FY2026 earnings call transcript", "https://finance.yahoo.com/quote/MS/earnings/MS-Q3-2026-earnings_call-651461.html"]]
+ }],
+ "tl": [["2026-10", "第三季法說會：客戶總資產達 10.5 兆美元，單季買回 15 億美元庫藏股"]],
+ "pipe": []
+}

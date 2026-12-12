@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-03",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第三季營收 104 億美元、年增 8%，六大成長藥年增 27%，上修全年營收與 EPS 財測",
+   "sub": "營收 103.7 億美元、年增 8%，產品銷售成本率 28.2%（產品毛利率約 71.8%），GAAP EPS 7.08 美元、調整後 EPS 6.45 美元（年增約 14%）",
+   "kp": [["2026 全年營收（財測）", "389～397 億美元", "原本 382～394 億美元"],
+          ["2026 全年調整後 EPS（財測）", "22.90～23.70 美元", "原本 22.30～23.50 美元；GAAP EPS 18.34～19.28 美元"],
+          ["2026 資本支出（財測）", "約 26 億美元", "維持不變；庫藏股不超過 30 億美元"],
+          ["全年調整後營益率（財測）", "約 45～46%（占產品銷售）", "第三季為 47.3%"]],
+   "say": [["成長藥表現", ["六大成長驅動藥年增 27%，占產品銷售逾 70%；17 項產品雙位數成長", "降血脂藥 Repatha 銷售 10.9 億美元、年增 37%，受惠美國心臟學會新指引支持更早、更積極降 LDL", "氣喘藥 TEZSPIRE 年增 43% 到 5.38 億美元；IMDELLTRA 翻倍到 4.06 億美元；骨鬆藥 EVENITY 年增 39%"]],
+          ["研發管線", ["減重新藥 MariTide 推進三期：兩項睡眠呼吸中止研究與心血管結果研究完成收案，第一項第二型糖尿病三期研究開始", "公司說 MariTide 有機會每月一次、甚至一年只打 4～6 次", "調整後研發費用年增 11%"]],
+          ["獲利與現金", ["本季自由現金流 37 億美元", "每股季配息 2.52 美元、年增 6%", "預期第四季營業費用季增，但不認為 2027 年營益率會比 2026 年財測下滑"]]],
+   "risk": ["第四季產品組合與利潤分成費用會推高銷售成本率", "減重藥市場競爭激烈，MariTide 仍在三期試驗", "GAAP EPS 含約 16 億美元業外收益，不代表本業獲利"],
+   "src": [["Amgen Reports Third Quarter 2026 Financial Results（公司新聞稿）", "https://www.amgen.com/newsroom/press-releases/2026/11/amgen-reports-third-quarter-2026-financial-results"],
+           ["AlphaSense：Amgen Inc Earnings Q3 2026 Analysis & Highlights", "https://www.alpha-sense.com/earnings/amgn/"],
+           ["StockStory：Amgen exceeds Q3 2026 expectations", "https://stockstory.org/us/stocks/nasdaq/amgn/news/earnings/amgen-nasdaqamgn-exceeds-q3-2026-expectations-full-year-outlook-slightly-exceeds-expectations"]]
+ }],
+ "tl": [["2026-11", "第三季法說會上修全年營收與調整後 EPS 財測"]],
+ "pipe": [["MariTide（maridebart cafraglutide）", "研發", "三期試驗推進，睡眠呼吸中止與心血管結果研究完成收案", "第二型糖尿病三期進度與數據公布時間"],
+          ["dazodalibep", "研發", "列為後期管線重點之一", "三期試驗結果"]]
+}

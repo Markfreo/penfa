@@ -1,0 +1,22 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-13",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "醫療成本率降到 88.4%、調整後 EPS 4.69 美元，今年第三度上修全年財測",
+   "sub": "2026Q3 營收 1,127 億美元、年減 0.4%，營業利益 66 億美元（去年同期 43 億美元），GAAP EPS 4.56 美元、調整後 EPS 4.69 美元（去年同期 2.92 美元）",
+   "kp": [["2026 全年調整後 EPS 財測", "至少 20.50 美元", "原本為 19.50～20 美元"],
+          ["醫療成本率", "88.4%", "去年同期 89.9%"],
+          ["UnitedHealthcare 全年利潤率", "2%～4% 區間的高端", "保險事業總裁 Bobby Hunter 說法"],
+          ["長期 EPS 成長目標", "13%～16%", "管理層重申"]],
+   "say": [["聯邦醫療保險優勢計畫（Medicare Advantage）", ["2026 年調漲保費、刪減福利並退出不賺錢的方案，預計全年流失超過 100 萬名會員，但換來利潤回升", "2027 年再砍數百個方案，主攻窄網路 HMO 與特殊需求計畫（SNP），Hunter 認為仍有不少成長機會", "4 星以上方案會員比率由 81% 降到 68%，執行長 Stephen Hemsley 預期 2027 年底回到約 75%"]],
+           ["Optum", ["Optum Health 營業利益 7.35 億美元，約為去年同期 18 倍，營益率 3.2%", "Optum Rx 營收 399 億美元，超過一半會員來自 UnitedHealthcare 以外的客戶"]],
+           ["商業保險成本", ["連續第二季出現雇主團保醫療支出偏高，醫療院所申報更積極、特殊藥品變貴", "Hemsley 指《No Surprises Act》仲裁裁決金額過高，部分地區占醫療支出近 6%，將與主管機關溝通"]]],
+   "risk": ["醫療使用量與照護強度仍偏高，尤其是銀髮與複雜病患族群", "星等下滑將壓低 2028 年 Medicare Advantage 收入；Medicaid 今年利潤率預估為 -1%", "第三季有 6.1 億美元有利的醫療準備金回沖，美化當季醫療成本率；德州檢察長 10 月調查拒賠問題（報導）"],
+   "src": [["Healthcare Dive：UnitedHealth Q3 獲利成長、瞄準 Medicare Advantage 機會", "https://www.healthcaredive.com/news/unitedhealth-q3-2026-profits-soar-medicare-advantage-strategy/832827/"],
+           ["UnitedHealth Group：2026 年第三季財報", "https://www.unitedhealthgroup.com/newsroom/2026/2026-10-13-uhg-reports-third-quarter-2026-results.html"],
+           ["Fierce Healthcare：UnitedHealth Q3 獲利 41 億美元優於預期", "https://www.fiercehealthcare.com/payers/unitedhealth-group-beats-street-41b-profit-q3"]]
+ }],
+ "tl": [["2026-10", "德州檢察長對 UnitedHealth 拒絕給付照護展開調查（報導）"],
+        ["2026-10", "第三季財報後全年調整後 EPS 財測上修到至少 20.50 美元，為今年第三次上修"]]
+}

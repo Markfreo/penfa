@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-27",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "全球銷量成長 5%、可比 EPS 年增 11%，上調全年獲利與自由現金流財測",
+   "sub": "2026Q3 營收 133.8 億美元、年增 7%，毛利率約 63.2%，營益率 33.4%；EPS 0.93 美元，可比 EPS 0.91 美元",
+   "kp": [["2026 年可比 EPS 成長", "至少 11%", "原本為 9%～10%"],
+          ["2026 年自然營收成長", "至少 5%", "排除匯率與併購處分影響"],
+          ["2026 年自由現金流", "至少 130 億美元", "原本約 124 億美元"],
+          ["第四季匯率影響", "可比 EPS 約 +4%", "併購處分約 −3%；第四季比去年少 6 天"]],
+   "say": [["銷量與產品", ["全球單位箱銷量成長 5%，印度、中國、墨西哥、巴西領漲", "氣泡飲料成長 5%，其中 Coca-Cola Zero Sugar 成長 16%", "水類成長 8%，運動飲料減 3%，咖啡與茶持平"]],
+           ["各區域", ["拉丁美洲銷量成長 6%、價格組合 +7%，營業利益成長 29%", "亞太銷量成長 6%，但價格組合 −2%", "北美銷量持平、價格組合 +1%，是本季較弱的市場"]],
+           ["管理層說法", ["執行長 Henrique Braun 說，本季顯示整個裝瓶體系動能持續，讓公司對調高後的全年財測有信心", "2027 年財測將在第四季財報時公布"]]],
+   "risk": ["北美銷量停滯", "EPS 含 2 個百分點匯率助益，排除匯率後可比 EPS 成長 9%（法人看法）", "歐洲中東非洲市占率（價值）下滑"],
+   "src": [["Coca-Cola Reports Third Quarter 2026 Results", "https://www.coca-colacompany.com/media-center/coca-cola-reports-third-quarter-2026-results"],
+           ["Nasdaq：Coca-Cola 上調 2026 財測", "https://www.nasdaq.com/articles/coca-cola-boosts-fy26-outlook-update"],
+           ["Food Business News：速度與紀律讓可口可樂交出成績", "https://www.foodbusinessnews.net/articles/31270-speed-and-discipline-paying-off-for-coca-cola"],
+           ["Fortune：可口可樂任命 Henrique Braun 為新執行長", "https://fortune.com/2025/12/11/coca-cola-names-30-year-veteran-henrique-braun-as-new-ceo/"]]
+ }],
+ "tl": [["2026-10", "第三季財報上調全年可比 EPS 成長至少 11%、自由現金流至少 130 億美元"],
+        ["2026-03", "Henrique Braun 接任執行長，James Quincey 轉任執行董事長（2025-12 宣布）"]]
+}

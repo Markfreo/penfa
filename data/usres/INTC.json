@@ -1,0 +1,26 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-29",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "資料中心營收年增 78% 創 15 年最快成長，但第四季財測毛利率降到約 38%",
+   "sub": "2026Q3 營收 165 億美元、年增 21%，GAAP 毛利率 43.0%、非 GAAP 44.1%，GAAP EPS 0.60 美元、非 GAAP EPS 0.52 美元",
+   "kp": [["第四季營收財測", "150～160 億美元", "低於第三季的 165 億美元"],
+          ["第四季毛利率財測", "GAAP 37.1%／非 GAAP 38.0%", "第三季為 43.0%／44.1%"],
+          ["第四季 EPS 財測", "GAAP 0.10 美元／非 GAAP 0.25 美元", "以營收中位數計算"],
+          ["2026 全年非 GAAP 營業費用", "約 163 億美元", "第四季約 44 億美元"]],
+   "say": [["資料中心與供給", ["執行長陳立武（Lip-Bu Tan）表示當務之急是增加供給，滿足 Xeon 處理器的強勁需求", "資料中心與 AI（DCAI）營收 73 億美元、年增 78%，營業利益 30.4 億美元", "與 Oracle 簽多年合作，在 OCI 擴大採用 Xeon，包括下一代 Diamond Rapids"]],
+           ["PC 市場", ["財務長 David Zinsner 預期 PC 市場放緩至少延續到明年上半年", "用戶端運算與實體 AI（CCPG）營收 81 億美元、年減 5%", "首批搭載 Core Ultra Series 3 的 Googlebook 由宏碁、華碩、聯想推出"]],
+           ["晶圓代工", ["Intel Foundry 營收 67 億美元、年增 58%，但營業虧損 18.5 億美元", "10 月釋出 Intel 14A 0.9 版製程設計套件（PDK）", "與 ASML 合作推進 High-NA EUV，並與 Lam Research、Applied Materials 合作擴充產能與研發"]]],
+   "risk": ["第四季營收與毛利率都將季減，公司未說明毛利率下滑原因（報導）", "產業基板與記憶體短缺，PC 需求疲弱", "晶圓代工仍大幅虧損，14A 能否取得外部大客戶仍待觀察"],
+   "src": [["Intel：2026 年第三季財報新聞稿（StreetInsider 轉載）", "https://www.streetinsider.com/dr/news.php?id=27257572"],
+           ["Intel 投資人關係：2026 年第三季財報", "https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results"],
+           ["Wccftech：Intel 資料中心事業規模接近 PC 部門", "https://wccftech.com/intel-q3-2026-earnings-data-center-nearly-matches-pc-business/"]]
+ }],
+ "tl": [["2026-10", "第三季財報揭露已完成 230 億美元公開增資，強化資產負債表"],
+        ["2026-10", "宣布計畫收購量子軟體公司 Classiq，打造全端量子運算平台"],
+        ["2026-10", "釋出 Intel 14A 0.9 版製程設計套件（PDK）"]],
+ "pipe": [["Intel 14A 製程", "研發", "10 月釋出 0.9 版 PDK，與 ASML 合作 High-NA EUV", "外部晶圓代工客戶的設計導入"],
+          ["Intel GPU D-series（Crescent Island）", "驗證", "OCP 大會公布技術細節，已可執行 Meta Muse Spark Open", "正式上市時程與推論客戶"],
+          ["Xeon Diamond Rapids", "驗證", "Hot Chips 2026 發表，Oracle OCI X14 將採用", "量產出貨時間"]]
+}

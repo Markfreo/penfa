@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-21",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第三季營收 171 億美元、年增 5%，軟體成長加速到 8%，上修全年自由現金流財測",
+   "sub": "營收 171.0 億美元、年增 5%（固定匯率 6%），GAAP 毛利率 56.8%、調整後毛利率 58.5%，GAAP EPS 2.30 美元、調整後 EPS 2.95 美元",
+   "kp": [["2026 全年營收成長（財測）", "固定匯率 4～5%", "維持不變"],
+          ["2026 全年自由現金流（財測）", "年增逾 10 億美元", "7 月時為年增約 10 億美元；第三季自由現金流 30 億美元"],
+          ["2026 全年軟體營收成長（財測）", "約 7～8%", "基本情境約 7%"],
+          ["今年併購支出", "114 億美元", "期末現金與有價證券 111 億美元，總負債 638 億美元"]],
+   "say": [["軟體加速", ["軟體營收 78.0 億美元、年增 8%（固定匯率 9%），比上一季加速 4 個百分點", "Red Hat 成長 11%，訂單成長回到接近 2 成；資料（Data）成長約 20%，Confluent 訂單成長約 20%", "第二季延後的大型交易約三分之二已在本季成交；HashiCorp 各地區訂單都成長"]],
+          ["大型主機與基礎架構", ["基礎架構營收 37.1 億美元、年增 4%（固定匯率 5%）", "z17 推出六季，累計表現超越上一代逾 10 億美元；本季是近 20 年最強的中階 IBM Z 推出", "執行長 Krishna 說主權 AI（Sovereign AI）在 2026 年開始升溫"]],
+          ["顧問與獲利", ["顧問營收 53.4 億美元、持平（固定匯率 2%），毛利率 27.4%，低於上一季 28.9%", "財務長 Kavanaugh 說把生產力提升的成果再投入數位資產，轉向「以軟體形式提供服務」", "軟體部門利潤率擴大 210 個基點，基礎架構擴大 120 個基點"]]],
+   "risk": ["調整後毛利率 58.5%，低於市場預期 59.1%（CNBC 報導）", "顧問業務成長停滯，毛利率下滑", "大型交易時程變動會影響軟體交易性營收（約占軟體 20%）"],
+   "src": [["IBM Newsroom：IBM RELEASES THIRD-QUARTER RESULTS", "https://newsroom.ibm.com/2026-10-21-IBM-RELEASES-THIRD-QUARTER-RESULTS"],
+           ["CNBC：IBM beats on top and bottom lines as CEO Krishna touts 'Super Intelligence' traction", "https://www.cnbc.com/2026/10/21/ibm-q3-earnings-report-2026.html"],
+           ["Yahoo Finance：IBM Q3 FY2026 earnings call transcript", "https://finance.yahoo.com/quote/IBM/earnings/IBM-Q3-2026-earnings_call-654791.html"],
+           ["Constellation Research：IBM delivers strong Q3, sees 4% to 5% revenue growth in 2026", "https://www.constellationr.com/insights/news/ibm-delivers-strong-q3-sees-4-5-revenue-growth-2026"]]
+ }],
+ "tl": [["2026-08", "完成收購 HRL Laboratories，強化量子運算研發"], ["2026-12", "公布量子事業目標：2030 年年度量子訂單接近 50 億美元（Constellation Research 報導）"]],
+ "pipe": [["IBM z17 大型主機", "量產", "推出六季，累計表現超越上一代逾 10 億美元，中階機種熱賣", "基礎架構營收能否維持成長"],
+          ["量子運算（Nighthawk r2 晶片）", "研發", "計畫 5 年投資 100 億美元，併入 HRL Laboratories", "2030 年量子訂單目標進度"]]
+}

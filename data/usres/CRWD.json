@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-23",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "淨新增 ARR 4.19 億美元、年增 58% 創新高，同日宣布以 439 億美元全股票收購 Zscaler",
+   "sub": "FY2027 第三季（2026-10-31 止）營收 15.8 億美元、年增 28%，訂閱毛利率 79%（非 GAAP 82%），GAAP EPS 0.02 美元、非 GAAP EPS 0.34 美元",
+   "kp": [["期末 ARR", "62.6 億美元", "年增 27%，連續第五季加速"],
+          ["第四季營收財測", "16.38～16.44 億美元", "非 GAAP EPS 約 0.36 美元"],
+          ["FY2027 全年財測", "營收 60.78～60.84 億美元、期末 ARR 67.12～67.16 億美元", "淨新增 ARR 年增 45%（中位數），原估 34%；不含 Zscaler"],
+          ["第三季自由現金流", "4.74 億美元", "年增 60%，自由現金流率 30%"]],
+   "say": [["成長動能", ["執行長 George Kurtz 說第三季是公司史上最好的一季", "AI 代理人防護產品 Falcon Guardian 上市第一年 ARR 已突破 1 億美元", "預期 FY2028 淨新增 ARR 至少再成長 20%（不含 Zscaler）"]],
+           ["收購 Zscaler", ["全股票交易約 439 億美元，每股 Zscaler 換 1.135 股 CrowdStrike，Zscaler 股東將持有合併後約 15.9%", "目標成交後 18～24 個月每年省下 5 億美元成本、第 30 個月時每年多 10 億美元營收綜效", "財務長 Burt Podbere 表示成交後每股自由現金流可立即大幅增厚"]],
+           ["獲利結構", ["非 GAAP 營益率 26%，一年前為 21%", "GAAP 營業虧損縮小到 80 萬美元，一年前虧損 6,200 萬美元"]]],
+   "risk": ["Zscaler 交易需股東與監管核准，預計 FY2028 下半年才成交，期間股權先稀釋、綜效較晚出現；宣布後股價下跌（報導）", "為留住客戶提供折扣、彈性付款與延長訂閱，使部分合約縮減、加購金額下降", "股票薪酬約占營收 24%，佣金攤提年限由 4 年延長到 5 年美化費用"],
+   "src": [["Pulse 2.0：CrowdStrike 第三季 ARR 與現金流創新高", "https://pulse2.com/crowdstrike-reports-record-arr-and-cash-flow-as-falcon-platform-adoption-accelerates/"],
+           ["Panabee：CrowdStrike 上調 FY27 淨新增 ARR 成長至 45%", "https://www.panabee.com/news/crowdstrike-earnings-q3-2027"],
+           ["SEC 8-K：CrowdStrike 收購 Zscaler 新聞稿", "https://www.sec.gov/Archives/edgar/data/0001535527/000110465926130785/tm2630454d1_ex99-1.htm"],
+           ["CSO Online：CrowdStrike 以 439 億美元收購 Zscaler", "https://www.csoonline.com/article/4252013/crowdstrike-buys-missing-network-piece-in-43-9b-zscaler-deal.html"]]
+ }],
+ "tl": [["2026-11", "宣布以約 439 億美元全股票收購 Zscaler，預計 FY2028 下半年成交，尚待 Zscaler 股東與監管核准"]],
+ "pipe": [["Falcon Guardian（AI 代理人防護）", "量產", "上市第一年 ARR 突破 1 億美元", "ARR 成長速度與客戶數"],
+          ["整合 Zscaler 零信任網路安全", "驗證", "交易已簽約，等待股東與監管核准", "股東會投票與反壟斷審查結果"]]
+}

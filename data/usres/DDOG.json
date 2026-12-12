@@ -1,0 +1,21 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-04",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "營收年增 35% 達 12 億美元，但第四季財測與第三季持平，股價當日重挫約 14%",
+   "sub": "2026Q3 營收 11.97 億美元、年增 35%，毛利率約 80%，非 GAAP 營益率 28%，GAAP EPS 0.32 美元、非 GAAP EPS 0.81 美元",
+   "kp": [["第四季營收財測", "11.9～12 億美元", "與第三季約持平，年增約 25%～26%"],
+          ["第四季非 GAAP EPS 財測", "0.69～0.71 美元", "非 GAAP 營業利益 2.8～2.9 億美元"],
+          ["2026 全年營收財測", "45.15～45.25 億美元", "年增約 32%；全年非 GAAP EPS 2.73～2.75 美元"],
+          ["年經常性收入 10 萬美元以上客戶", "約 4,860 家", "年增 20%"]],
+   "say": [["需求與客戶", ["執行長 Olivier Pomel 表示，客戶擴大數位營運與 AI 使用，帶動平台全面採用", "年經常性收入 10 萬美元以上客戶約 4,860 家，一年前約 4,060 家"]],
+           ["AI 產品", ["推出自家 AI 研究團隊第一個專用模型 Scout 1.0，用於 Bits Investigation（預覽版），公司稱以較低推論成本達到前沿模型表現", "連續第二年獲 Forrester AIOps 平台評比領導者"]],
+           ["獲利與現金流", ["非 GAAP 營益率 28%，一年前為 23%", "營業現金流 2.9 億美元、自由現金流 2.51 億美元，現金與有價證券 52 億美元"]]],
+   "risk": ["第四季營收財測持平，成長率由 35% 放緩到約 25%，非 GAAP 營益率財測降至約 24%（報導）", "GAAP 營益率僅約 6%，股票酬勞費用高", "公司列出競爭、資安事件、服務中斷與 IT 支出縮減等風險"],
+   "src": [["Datadog 2026Q3 財報新聞稿", "https://finviz.com/news/415232/datadog-announces-third-quarter-2026-financial-results"],
+           ["TIKR：第四季營收財測持平，Datadog 重挫 13%", "https://tikr.com/blog/datadog-sinks-13-as-flat-q4-revenue-outlook-overshadows-earnings-beat"],
+           ["Motley Fool：Datadog 股價為何大跌", "https://www.fool.com/investing/2026/11/04/why-datadog-stock-took-a-dive-today/"]]
+ }],
+ "pipe": [["Scout 1.0 專用模型／Bits Investigation", "驗證", "Scout 1.0 已推出，Bits Investigation 為預覽版", "正式上線時程與客戶採用"]]
+}

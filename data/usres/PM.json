@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-21",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "調整後 EPS 2.36 美元創單季新高，無菸產品占營收逾四成，全年財測只因匯率上調",
+   "sub": "2026Q3 營收 114 億美元、年增 5.5%（內生成長 7.1%），毛利率約 68.7%、營益率 42.5%，GAAP EPS 2.12 美元、調整後 EPS 2.36 美元",
+   "kp": [["2026 全年調整後 EPS 財測", "8.29～8.44 美元", "年增 9.9%～11.9%；不含匯率為 8.11～8.26 美元"],
+          ["2026 全年 GAAP EPS 財測", "7.11～7.26 美元", "第三季受股權投資公允價值調整拖累"],
+          ["2026 營業現金流", "約 135 億美元", "依目前匯率"],
+          ["2026 資本支出", "14～16 億美元", "主要投入無菸產品"]],
+   "say": [["無菸產品", ["無菸產品占第三季營收超過 40%、今年累計約 42%", "IQOS 加熱菸在有銷售的市場市占提升 1.0 個百分點到 9.9%，出貨 415 億支", "電子煙 VEEV 出貨年增 61.6%，新進埃及、馬來西亞、南韓"]],
+           ["美國 ZYN", ["ZYN 尼古丁袋出貨年增 4.2% 至 32 億包，FDA 8 月核准 11 款 ZYN ULTRA", "財務長 Massimo Andolina 表示第四季加碼美國行銷，主力罐裝由 15 包改為 20 包，第三季的投入水準可作為明年參考"]],
+           ["紙菸與成本", ["國際紙菸價格調升 8.9%，Marlboro 市占創新高 11.4%", "2024 年以來毛節省成本超過 20 億美元，提前達成三年目標"]]],
+   "risk": ["中東與烏克蘭衝突推升能源與運輸成本", "日本與波蘭因菸稅調漲與法規變動，IQOS 成長受壓", "加碼美國 ZYN 行銷會壓低短期美國獲利"],
+   "src": [["PMI：2026 年第三季財報新聞稿", "https://www.pmi.com/investor-relations/press-releases-and-events/press-releases-overview/press-release-details?newsId=30486"],
+           ["StockStory：PM Q3 無菸產品成長與美國投資", "https://stockstory.org/us/stocks/nyse/pm/news/earnings-call/pm-q3-deep-dive-smoke-free-growth-and-us-investment-shape-outlook"],
+           ["Business News Week：PMI 第三季財報全文", "https://businessnewsweek.in/news/philip-morris-international-reports-2026-third-quarter-and-first-nine-months-results-and-updates-2026-full-year-adjusted-diluted-eps-forecast-for-currency-only/"]]
+ }],
+ "tl": [["2026-08", "美國 FDA 於 8 月 21 日核准 11 款 ZYN ULTRA 尼古丁袋"]],
+ "pipe": [["ZYN ULTRA", "量產", "8 月取得 FDA 授權，已在美國上市", "第四季加碼行銷後的出貨量與市占"],
+          ["VEEV 電子煙", "量產", "第三季出貨年增 61.6%，持續進入新市場", "歐洲以外新市場的成長"]]
+}

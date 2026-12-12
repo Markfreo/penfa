@@ -1,0 +1,22 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-29",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "Keytruda 合計 86 億美元、Winrevair 年增 93%，全年調整後 EPS 財測上修至 2.77～2.82 美元",
+   "sub": "2026Q3 營收 180.9 億美元、年增約 5%，毛利率約 73%，GAAP EPS 2.04 美元、調整後 EPS 2.49 美元",
+   "kp": [["2026 全年營收財測", "668～673 億美元", "區間收窄"],
+          ["2026 全年調整後 EPS 財測", "2.77～2.82 美元", "原為 2.66～2.76 美元，含授權交易一次性費用每股 0.12 美元"],
+          ["美國進貨時點一次性挹注", "約 5.5 億美元", "其中 Keytruda 2 億、Winrevair 0.5 億美元，預期第四季回吐"],
+          ["營業費用", "中到高個位數成長", "公司預期研發與新藥上市投資增加"]],
+   "say": [["腫瘤藥", ["Keytruda 與皮下注射版 Keytruda Qlex 合計約 86 億美元、年增 6%，其中 Qlex 8.3 億美元", "成長來自早期癌症與合併療法；Qlex 在美國採用強勁，部分歐洲國家仍有訴訟"]],
+           ["疫苗與新藥", ["Gardasil 約 20 億美元，排除匯率年增 14%，美國 CDC 採購帶動", "肺動脈高壓新藥 Winrevair 6.94 億美元、年增 93%；動物保健 17 億美元、年增 4%"]],
+           ["研發進度", ["Sac-TMT（TroFuse）子宮內膜癌第三期試驗結果正面，也布局肺癌與乳癌（報導）", "降膽固醇新藥 Lipfendra 初期採用正面，目前靠優惠券與樣品推廣、健保給付仍在建立（報導）"]]],
+   "risk": ["第三季約 5.5 億美元進貨時點挹注將在第四季回吐", "Bridion、Januvia 學名藥競爭，美國以外藥價壓力（含德國政策）", "管理層提醒學名藥、疫苗市場壓力與研發支出上升可能拖累 2027 成長（報導）"],
+   "src": [["Grafa：默克 2026Q3 營收成長 5%", "https://grafa.com/en/news/united-states/merck-q3-2026-revenue-rises-5-percent"],
+           ["StockStory：默克第三季法說會解析", "https://stockstory.org/us/stocks/nyse/mrk/news/earnings-call/mrk-q3-deep-dive-oncology-launches-clinical-pipeline-advances-and-margin-headwinds"],
+           ["Finimize：Keytruda 與 Gardasil 帶動默克第三季優於預期", "https://finimize.com/content/mercks-keytruda-and-gardasil-powered-a-strong-q3-beat"]]
+ }],
+ "pipe": [["Sac-TMT（TroFuse 計畫）", "驗證", "子宮內膜癌第三期試驗結果正面（報導）", "肺癌、乳癌試驗結果與申請上市"],
+          ["Keytruda Qlex（皮下注射）", "量產", "第三季營收 8.3 億美元", "轉換比例與歐洲訴訟進展"]]
+}
