@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-09",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第三季營收 7.36 億美元、年減 0.5%，上市以來首度年減；裁員約 15%，第四季財測至少 7.55 億美元",
+   "sub": "營收大幅優於公司原先至少 6.5 億美元的財測，毛利率約 72.8%，GAAP EPS 0.08 美元、非 GAAP EPS 0.33 美元，調整後 EBITDA 2.66 億美元（利潤率 36%）",
+   "kp": [["第四季營收（財測）", "至少 7.55 億美元", "去年第四季 8.47 億美元，以下限計約年減 11%"],
+          ["第四季調整後 EBITDA（財測）", "至少 2.8 億美元", "第三季 2.66 億美元"],
+          ["裁員與重整", "全球員工減少約 15%", "重整費用約 4,400 萬美元，預估 2027 年節省逾 1 億美元"],
+          ["庫藏股授權", "合計 10 億美元", "董事會加碼 7.31 億美元"]],
+   "say": [["成長重設", ["執行長 Jeff Green 說第三季進展明顯、優於預期，但成長仍遠低於公司對自己的要求", "醫療保健、政治與個人理財廣告需求轉強，抵銷美國核心產業放緩", "亞太地區表現佳，中國年增 45%，歐洲中東非洲穩健成長"]],
+          ["AI 與產品", ["Kokai 平台新版 Zuma 加入代理式 AI 功能，中位數建立廣告活動時間縮短 9%", "Koa AI 最佳化被套用在多 22% 的投放策略上", "將推出新的開放式成效衡量產品，推動客戶轉向以成果計價的廣告"]],
+          ["成本與組織", ["財務長 Nate Olmstead 表示費用成長將放緩，部分節省會再投入平台研發", "共同創辦人 Dave Pickles 回到更深入的營運角色，加速產品開發", "與品牌直接合作的聯合業務計畫（JBP）年增逾 30%，另有超過 100 個在洽談"]]],
+   "risk": ["消費品與汽車廣告主支出疲弱", "第四季部分營收依賴政治廣告，選舉週期過後恐難延續", "營業利益率由一年前的 21.8% 降到 12.6%，獲利明顯下滑（淨利 3,800 萬美元，去年同期 1.16 億美元）"],
+   "src": [["The Trade Desk Reports Third Quarter 2026 Financial Results", "https://www.thetradedesk.com/press-room/the-trade-desk-reports-third-quarter-2026-financial-results"],
+           ["StockStory：TTD Q3 2026 Deep Dive", "https://stockstory.org/us/stocks/nasdaq/ttd/news/earnings-call/ttd-q3-2026-deep-dive-operational-discipline-ai-driven-products-and-guidance-surprise"],
+           ["Zacks：Trade Desk Q3 Earnings & Revenues Beat Estimates, Down Y/Y", "https://www.zacks.com/stock/news/3027421/trade-desk-q3-earnings-revenues-beat-estimates-down-y-y"],
+           ["Adweek：The Trade Desk clears Wall Street's low expectations as revenue stalls", "https://www.adweek.com/programmatic/the-trade-desk-clears-wall-streets-low-expectations-as-revenue-stalls/"]]
+ }],
+ "tl": [["2026-11", "財報揭露第三季全球裁員約 15%，認列約 4,400 萬美元重整費用"], ["2026-11", "董事會加碼庫藏股授權 7.31 億美元，總額度達 10 億美元"]],
+ "pipe": [["Kokai Zuma（代理式 AI）", "量產", "已上線，縮短廣告活動建立時間", "客戶採用率與投放成效"],
+          ["開放式成效衡量產品", "研發", "公司表示即將推出，推動以成果計價的廣告", "上線時間與客戶採用"]]
+}

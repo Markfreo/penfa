@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-29",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "9 月季淨營收 98 億美元、年增 14%，加值服務年增 19%，代理式 AI 支付交易每週快速成長",
+   "sub": "2026 年第三季淨營收 98.07 億美元（去年 86.02 億美元），營益率約 59.8%；GAAP EPS 5.28 美元，調整後 EPS 5.31 美元、年增 21%；跨境交易量年增 11%",
+   "kp": [["2026 全年淨營收成長（財測）", "低雙位數區間的高端", "以固定匯率、不含併購計算；匯率約貢獻 1 個百分點"],
+          ["第四季淨營收成長（財測）", "低雙位數區間的高端", "匯率約拖累 1 個百分點；部分服務專案與簽約提前到第三季認列"],
+          ["2026 全年營業費用成長（財測）", "低雙位數", "非 GAAP 稅率 20～21%"],
+          ["第三季庫藏股買回", "30 億美元", "10 月 1～26 日再買回 6.48 億美元"]],
+   "say": [["交易量與消費", ["全球總支付金額（GDV）年增 7%：美國年增 6%、美國以外年增 8%", "處理交易筆數年增 9%，感應支付占實體刷卡交易 81%；全球卡片數 38 億張", "管理層形容消費者仍有韌性，10 月前三週消費與第三季大致相當"]],
+          ["加值服務與數位資產", ["加值服務營收 40.58 億美元、年增 19%，約 60% 與支付網路相關", "8 月完成收購穩定幣支付公司 BVNK，首個聯合產品 Global Money Platform 可讓機構收付、轉換法幣與穩定幣", "Digital Risk Protection 推出幾個月已有近 800 家企業客戶"]],
+          ["代理式 AI 商務", ["代理式交易每週成長快速，但目前金額還不大", "推出 Agent Pay、網路代碼化（tokenization）、Agent Connect 等工具", "合作夥伴包含 Shopify（Shop Pay）與 OpenAI，與 OpenAI 簽署廣泛策略合作"]]],
+   "risk": ["中東衝突影響跨境旅遊交易，特別是海灣國家出發的旅客", "地緣政治不確定性升高與能源價格上漲", "跨境非旅遊網購成長由 20% 放緩到 15%，主因歐洲區內低收益交易與歐盟新關稅費用"],
+   "src": [["Mastercard 8-K：Mastercard Incorporated Reports Third-Quarter 2026 Financial Results", "https://www.sec.gov/Archives/edgar/data/0001141391/000114139126000122/ma09302026-exx991xearnings.htm"],
+           ["The Singju Post：Mastercard (MA) Q3 2026 Earnings Call Transcript", "https://singjupost.com/mastercard-inc-ma-q3-2026-earnings-call-transcript/"],
+           ["PPC Land：Mastercard revenue gains 14% to $9.8bn as services rise 19%", "https://ppc.land/mastercard-revenue-gains-14-to-9-8bn-as-services-rise-19/"],
+           ["FXC Intelligence：Mastercard Q3 2026 earnings", "https://www.fxcintel.com/research/analysis/ct-mastercard-q3-2026-earnings"]]
+ }],
+ "tl": [["2026-08", "完成收購穩定幣支付平台 BVNK"]],
+ "pipe": [["Agent Pay（代理式 AI 支付）", "量產", "已上線，交易每週快速成長但金額仍小，合作夥伴含 Shopify、OpenAI", "代理式交易規模何時明顯貢獻營收"],
+          ["Global Money Platform（穩定幣與法幣收付）", "量產", "BVNK 併入後首個聯合產品，Nuvei、Marqeta 為早期客戶", "穩定幣相關服務營收貢獻"]]
+}

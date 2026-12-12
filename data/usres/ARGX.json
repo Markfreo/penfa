@@ -1,0 +1,105 @@
+{
+ "u": "2026-12-12",
+ "calls": [
+  {
+   "d": "2026-10-22",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "VYVGART 單季銷售 17.2 億美元、年增 54%，全年研發加管銷費用約 40 億美元",
+   "sub": "2026Q3 總營業收入 17.5 億美元、年增 52%，產品淨銷售 17.2 億美元，營業利益 4.86 億美元，淨利 5.06 億美元，稀釋 EPS 7.80 美元",
+   "kp": [
+    [
+     "VYVGART 產品淨銷售",
+     "17.21 億美元",
+     "年增 54%、季增 13%；美國 14.71 億美元、日本 0.81 億美元、其他地區 1.58 億美元"
+    ],
+    [
+     "2026 全年研發＋管銷費用",
+     "約 40 億美元",
+     "含收購 Forte Biosciences 相關費用"
+    ],
+    [
+     "現金與流動金融資產",
+     "37 億美元",
+     "2025 年底為 44 億美元，期間支付約 21 億美元收購 Forte"
+    ],
+    [
+     "Vision 2030 目標",
+     "5 萬名病患",
+     "2030 年前取得 10 個適應症、5 個候選藥進入註冊試驗"
+    ]
+   ],
+   "say": [
+    [
+     "VYVGART 銷售",
+     [
+      "執行長 Karen Massey 說 VYVGART 是公司根基，在全身型重症肌無力（gMG）與 CIDP 都表現強勁",
+      "VYVGART 與 VYVGART Hytrulo 的 CIDP 適應症已在全球取得核准",
+      "VYVGART Hytrulo 自動注射筆預計 2027 年下半年上市"
+     ]
+    ],
+    [
+     "新適應症申請",
+     [
+      "眼肌型重症肌無力已向 FDA 送件",
+      "兒童 gMG 取得優先審查，FDA 預計 2027 年 2 月做出決定",
+      "免疫介導壞死性肌病（IMNM）三期 ALKIVIA 結果正面，年底前送件"
+     ]
+    ],
+    [
+     "研發管線",
+     [
+      "empasiprubart 多灶性運動神經病（MMN）三期結果預計 12 月公布；CIDP 三期結果預計 2027 年下半年",
+      "收購來的 FB102 將進入乳糜瀉三期",
+      "原發性 ITP 的 ADVANCE-NEXT 結果預計 2027 年上半年"
+     ]
+    ]
+   ],
+   "risk": [
+    "營收高度集中在 VYVGART 單一產品",
+    "研發與管銷費用全年約 40 億美元，且收購 Forte 讓現金由 44 億美元降到 37 億美元",
+    "多個新適應症仍待 FDA 審查與三期試驗結果"
+   ],
+   "src": [
+    [
+     "argenx 第三季財報新聞稿（SEC 6-K）",
+     "https://www.sec.gov/Archives/edgar/data/0001697862/000169786226000034/a02earningspressreleaseq3.htm"
+    ],
+    [
+     "RTTNews：argenx 第三季淨利隨 VYVGART 銷售成長",
+     "https://www.rttnews.com/3701869/argenx-q3-net-income-rises-as-vyvgart-sales-increase.aspx"
+    ],
+    [
+     "BioPharm International：empasiprubart 三期在 MMN 達到主要指標",
+     "https://www.biopharminternational.com/view/empasiprubart-meets-phase-3-primary-endpoint-versus-ivig-in-multifocal-motor-neuropathy"
+    ]
+   ]
+  }
+ ],
+ "tl": [
+  [
+   "2026-12",
+   "empasiprubart 治療 MMN 的三期 EMPASSION 試驗 12 月 2 日公布正面結果，與靜脈免疫球蛋白（IVIg）相比達到不劣性主要指標，關鍵次要指標也優於 IVIg，公司將與主管機關討論送件"
+  ]
+ ],
+ "pipe": [
+  [
+   "empasiprubart（MMN）",
+   "驗證",
+   "三期 EMPASSION 結果正面，12 月公布",
+   "向主管機關送件時程與完整數據發表"
+  ],
+  [
+   "VYVGART Hytrulo（IMNM 等肌炎）",
+   "驗證",
+   "三期 ALKIVIA 正面，預計 2026 年底前送件",
+   "FDA 受理與審查時程"
+  ],
+  [
+   "VYVGART Hytrulo 自動注射筆",
+   "試產",
+   "預計 2027 年下半年上市",
+   "上市時程與病患自行注射比例"
+  ]
+ ]
+}

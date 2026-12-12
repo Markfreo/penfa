@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-26",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "9 月季營收 16.33 億美元、年增 22%，第三度上調全年財測至成長約 21%，未交付訂單 82 億美元創新高",
+   "sub": "2026 年第三季營收 16.33 億美元（去年同期 13.39 億美元），GAAP 營益率 26.2%（去年 31.8%）、非 GAAP 營益率 44.1%；GAAP EPS 1.05 美元、非 GAAP EPS 2.11 美元",
+   "kp": [["2026 全年營收（財測）", "63.87～64.17 億美元", "中位數年增約 21%，為今年第三度上調"],
+          ["2026 全年非 GAAP EPS（財測）", "8.37～8.43 美元", "GAAP EPS 4.84～4.90 美元"],
+          ["第四季非 GAAP EPS（財測）", "2.19～2.25 美元", "第四季非 GAAP 營益率 44～45%"],
+          ["未交付訂單（backlog）", "82 億美元", "其中約 42 億美元預計在未來 12 個月認列"]],
+   "say": [["AI 設計工具", ["本季推出 Maestro，一組專門用在晶片與系統設計的 AI 模型", "代理式 AI（AI Super Agents）專案超過 100 個，Honda、MediaTek、Nokia 公開背書（報導）", "經常性營收年增 18%，管理層預期代理式流程會增加平台使用量"]],
+          ["各事業與硬體", ["核心 EDA 占營收 69%、年增 20%；半導體 IP 年增 24%；系統設計與分析年增 30%", "Palladium、Protium 等硬體模擬驗證平台需求強勁，管理層稱先進晶片與小晶片設計驗證少不了硬體", "近一半新業務來自汽車、太空、金融等非傳統半導體的系統公司（報導）"]],
+          ["獲利與股東回饋", ["財務長 John Wall 表示非 GAAP 營益率維持強勁，但整合併購業務與擴建 AI 基礎設施，短期會壓抑增量利潤率", "管理層表示排除 Hexagon 設計工程業務後，增量利潤率仍在 54～55% 的一貫水準，預期 2027 年整合後貢獻改善（報導）", "第三季買回庫藏股 4 億美元、今年累計 8 億美元，董事會再授權 25 億美元"]]],
+   "risk": ["併購的 Hexagon 設計工程業務今年獲利貢獻低，加上整合費用，營益率年減", "中國占營收 16%，美國出口管制暫緩期預計 2027 年 1 月到期（報導）", "經常性營收成長由第二季約 20% 放緩到 18%，公司歸因於中國比較基期"],
+   "src": [["Cadence 8-K：Cadence Reports Third Quarter 2026 Financial Results", "https://www.sec.gov/Archives/edgar/data/0000813672/000081367226000116/cdns10262026ex9901.htm"],
+           ["StockStory：CDNS Q3 Deep Dive: AI-Driven Design Momentum Offsets Margin Pressure", "https://stockstory.org/us/stocks/nasdaq/cdns/news/earnings-call/cdns-q3-deep-dive-ai-driven-design-momentum-offsets-margin-pressure"],
+           ["TradingKey：Cadence Q3 2026 earnings call transcript", "https://www.tradingkey.com/news/transcripts/262240586-tradingkey"],
+           ["Panabee：Cadence Design Systems Reports 22% Revenue Growth Amidst Strategic Pivot and Margin Pressure", "https://www.panabee.com/news/cadence-design-earnings-q3-2026-report"]]
+ }],
+ "tl": [["2026-10", "推出晶片與系統設計專用 AI 模型組合 Maestro"], ["2026-10", "董事會追加 25 億美元庫藏股授權"]],
+ "pipe": [["Maestro AI 設計模型", "量產", "2026 年第三季推出，搭配 AI Super Agents 進入客戶專案", "代理式 AI 專案數與經常性營收成長"]]
+}

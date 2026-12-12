@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-27",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "9 月季 RevPAR 年增 5.8%、單季自建開幕創新高，全年 RevPAR 財測上調到 4～4.5%",
+   "sub": "2026 年第三季營收 33.25 億美元、年增約 7%，稅後淨利 5.36 億美元，EPS 2.37 美元（調整後 2.45 美元），調整後 EBITDA 10.58 億美元；淨客房成長 6.0%",
+   "kp": [["2026 全年 RevPAR 成長（財測）", "4.0～4.5%", "原為 3.0～3.5%；第四季預估 3.0～3.5%"],
+          ["2026 全年調整後 EBITDA（財測）", "40.6～40.8 億美元", "已納入中東表現與分時度假授權費預期下修"],
+          ["2026 全年淨客房成長（財測）", "6.0～7.0%", "預期落在中位數附近"],
+          ["2026 全年股東回饋", "約 35 億美元", "截至 10 月已回饋 29.02 億美元"]],
+   "say": [["需求動能", ["商務與團體需求強勁，加上世界盃後續效應與節日、日曆移動，帶動第三季優於預期", "美國 RevPAR 年增 7%，住房率增 2.1 個百分點、平均房價增 4.1%", "執行長 Nassetta 對 2026 年以後的需求與 RevPAR 成長保持樂觀"]],
+          ["展店與品牌", ["第三季開幕 182 家飯店、約 2.7 萬間客房，是史上自建開幕最多的一季；淨增 2.3 萬間", "開發中儲備達 3,869 家、54.31 萬間客房，年增 5%；新建案動工年增 40%", "改牌（conversion）占本季開幕 37%；奢華與生活風格品牌過去 12 個月淨客房成長分別 11%、20%"]],
+          ["資本回饋與公司動態", ["第三季買回 260 萬股，加計股利共回饋 8.79 億美元", "股票自 11 月 5 日起改在 Nasdaq 掛牌，代號維持 HLT", "任命 Jeff Moore 為執行副總裁兼技術長"]]],
+   "risk": ["中東地區表現與分時度假授權費低於原先預期，全年 EBITDA 已下修反映", "第三季營收低於市場預期，財報公布後盤前股價一度跌近 5%（報導）", "RevPAR 成長受世界盃、節日等一次性因素墊高，第四季預估放緩至 3～3.5%"],
+   "src": [["Hilton：Hilton Reports 2026 Third Quarter Results", "https://stories.hilton.com/releases/hilton-reports-2026-third-quarter-results"],
+           ["Hotel Dive：Hilton raises full-year RevPAR outlook after strong Q3", "https://www.hoteldive.com/news/hilton-raises-full-year-revpar-outlook-after-strong-q3/872934/"],
+           ["Hotel Management：Hilton shifts RevPAR guidance up after strong Q3 numbers", "https://www.hotelmanagement.net/operate/hilton-shifts-revpar-guidance-after-strong-q3-numbers"],
+           ["Lodging Magazine：Hilton Reports Q3 2026 Results", "https://lodgingmagazine.com/hilton-reports-q3-2026-results/"]]
+ }],
+ "tl": [["2026-11", "股票自 11 月 5 日起改在 Nasdaq 掛牌，代號維持 HLT"], ["2026-10", "第三季開幕 182 家飯店，創單季自建開幕新高"]],
+ "pipe": []
+}

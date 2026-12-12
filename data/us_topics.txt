@@ -211,7 +211,7 @@ AVT 安富利｜電子零件通路
 ARW 艾睿｜電子零件通路
 WCC WESCO｜電氣與通訊通路
 RS Reliance｜金屬通路
-TD SYNNEX｜IT 通路
+SNX TD SYNNEX｜IT 通路
 SCSC ScanSource｜通訊與支付設備通路
 NSIT Insight｜IT 解決方案通路
 ## 被動元件|us-passive|被動元件|電容、電阻、電感與電路保護

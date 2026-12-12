@@ -1,0 +1,22 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-09",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第三季手續費相關盈餘 13.2 億美元、年增 27% 創新高，出售 USI 將在第四季貢獻約 20 億美元調整後淨利",
+   "sub": "調整後每股淨利 1.78 美元（去年同期 1.41 美元），GAAP 稀釋 EPS 1.19 美元；GAAP 營收 45.6 億美元、年減約 17%（Global Atlantic 保費與投資損益拖累）；管理資產 8,044 億美元、年增 11%",
+   "kp": [["2026 年返還投資人資金", "逾 400 億美元", "比過去最高年度紀錄多 50% 以上"],
+          ["USI 出售對第四季調整後淨利", "約 20 億美元", "每股逾 2 美元；交易已於 11 月 16 日完成，稅後收益約 33 億美元"],
+          ["尚未收費的已承諾資金", "約 750 億美元", "投入後加權平均費率約 0.9%"],
+          ["庫藏股", "加碼授權 5 億美元", "6 月底至 11 月 4 日買回約 620 萬股、5.67 億美元"]],
+   "say": [["獲利創新高", ["共同執行長 Joseph Bae 與 Scott Nuttall 表示，手續費相關盈餘、總營運盈餘與調整後每股淨利連續第二季創新高", "管理費收入 12.0 億美元，手續費相關績效收入 3.26 億美元", "近 12 個月經常性盈餘約占總部門盈餘 84%"]],
+          ["募資與投資", ["第三季募得 252 億美元、近 12 個月 1,160 億美元；第三季投資 201 億美元", "第五號全球基礎建設基金 8 月以 192 億美元結束募集，是公司最大的基建基金", "給個人投資人的 K-Series 產品管理資產約 450 億美元，一年前約 290 億美元"]],
+          ["變現與股東回饋", ["公司說正以創紀錄速度出售投資並把資金還給投資人", "出售 USI 給 Aon（總額 170 億美元），持有 9 年、約為原始投資的 6 倍", "季配息每股 0.195 美元"]]],
+   "risk": ["保險子公司 Global Atlantic 保費下降與投資損失，第三季另有 2,600 萬美元精算假設調整費用", "認列一筆資產管理合作夥伴權益法投資減損 2.3 億美元", "管理資產 8,044 億美元低於分析師預期（報導），募資與變現速度受市場環境影響"],
+   "src": [["Pulse 2.0：KKR $804 Billion In AUM And $1.6 Billion Q3 Adjusted Net Income", "https://pulse2.com/kkr-804-billion-in-assets-under-management-and-1-6-billion-q3-adjusted-net-income/"],
+           ["Morningstar／道瓊：KKR 3Q Profit Rises on Fee-Related Earnings Growth", "https://www.morningstar.com/news/dow-jones/202611094850/kkr-3q-profit-rises-on-fee-related-earnings-growth"],
+           ["24/7 Wall St.：KKR Q3 2026 Earnings", "https://247wallst.com/cards/kkr-q3-2026-earnings-kkr-01m702mm735g6yy11xj9d4vjnc"],
+           ["Business Wire：KKR Completes Sale of USI", "https://stockanalysis.com/news/pr/293784-kkr-completes-sale-of-usi/"]]
+ }],
+ "tl": [["2026-08", "宣布以 170 億美元把 USI Insurance Services 賣給 Aon；第五號全球基礎建設基金募得 192 億美元"], ["2026-11", "董事會加碼庫藏股授權 5 億美元"], ["2026-11", "11 月 16 日完成出售 USI，稅後收益約 33 億美元"]]
+}

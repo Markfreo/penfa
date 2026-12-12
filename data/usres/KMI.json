@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-21",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "擴建專案存量創新高達 144 億美元，全年調整後 EPS 預估超出預算 13% 以上",
+   "sub": "2026Q3 營收 45.3 億美元、年增 9%，稅後淨利 7.64 億美元，EPS 0.34 美元、調整後 EPS 0.35 美元（年增 21%），調整後 EBITDA 21.8 億美元",
+   "kp": [["擴建專案存量（backlog）", "144 億美元", "較上季淨增 47 億美元，其中天然氣 132 億美元、創公司紀錄"],
+          ["2026 全年調整後 EPS", "超出預算 13% 以上", "原預算 1.36 美元"],
+          ["2026 全年調整後 EBITDA", "超出預算 6% 以上", "原預算 86 億美元"],
+          ["淨負債／調整後 EBITDA", "3.5 倍", "年底預估 3.6 倍，原預算 3.8 倍；季配息 0.2975 美元、年增 2%"]],
+   "say": [["天然氣需求", ["執行董事長 Rich Kinder 說，需求來自 LNG 出口增加、發電需求上升與工業擴張", "執行長 Kim Dang 說系統使用率仍高；Haynesville 的 KinderHawk 集輸量年增 14%"]],
+           ["新專案", ["本季新增 54 億美元專案，包括 Southeast Connector（設計輸氣量逾 2.5 Bcf/d）與 Permian Link（總額約 42 億美元、KMI 分攤 16 億美元），兩案都已做最終投資決定", "與 Phillips 66、HF Sinclair 合資的 Western Gateway 成品油管線目標 2029 年完工"]],
+           ["獲利展望", ["天然氣管線部門調整後 EBDA 14.89 億美元，年增約 6%", "財務長 David Michels 說，2026 年天氣與商品價格等一次性利多未必重複"]]],
+   "risk": ["成品油運量年減 3%、原油與凝析油年減 11%，本季認列 1.38 億美元法律與環境準備", "大型管線專案的許可審批與完工時程", "2026 年一次性利多讓 2027 年比較基期偏高"],
+   "src": [["Kinder Morgan 第三季財報新聞稿（SEC 8-K）", "https://www.sec.gov/Archives/edgar/data/0001506307/000150630726000130/kmi2026q38-kex991.htm"],
+           ["StockStory：KMI Q3 深入解析，天然氣專案延長成長跑道", "https://stockstory.org/us/stocks/nyse/kmi/news/earnings-call/kmi-q3-deep-dive-natural-gas-project-surge-extends-growth-runway"],
+           ["OPIS：Kinder Morgan 第三季創紀錄、專案存量 144 億美元", "https://www.opis.com/resources/energy-market-news-from-opis/kinder-morgan-boasts-record-q3-earnings-as-expansion-project-backlog-hits-14-4-billion/"]]
+ }],
+ "pipe": [["Southeast Connector（SNG）", "研發", "已做最終投資決定，設計輸氣量逾 2.5 Bcf/d", "工程進度與投入營運時間"],
+          ["Permian Link（NGPL）", "研發", "已做最終投資決定，總額約 42 億美元、KMI 分攤 16 億美元", "建設進度與許可審批"],
+          ["Western Gateway 成品油管線", "研發", "與 Phillips 66、HF Sinclair 合資", "2029 年完工目標"]]
+}

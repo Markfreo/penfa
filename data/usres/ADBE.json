@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-12-09",
+   "q": "2026-12-31",
+   "k": "法說會",
+   "t": "第四季營收 68.7 億美元、年增 11%，但 FY2027 財測僅 279～281 億美元，ARR 成長放緩到約 3%",
+   "sub": "FY2026 第四季（11 月 27 日止）營收 68.7 億美元、毛利率約 88.2%，GAAP EPS 4.80 美元、非 GAAP EPS 6.38 美元；新執行長 Chakravarthy 首場法說會",
+   "kp": [["FY2027 營收（財測）", "279～281 億美元", "含多一週約 5.2 億美元；扣除後中位數成長約 3%（FY2026 為 12%）"],
+          ["FY2027 非 GAAP EPS（財測）", "28.00～28.20 美元", "GAAP EPS 21.25～21.45 美元，非 GAAP 營益率約 45%"],
+          ["FY2027 第一季營收（財測）", "73.0～73.5 億美元", "多出的一週全部落在第一季"],
+          ["FY2027 期末 ARR 成長（財測）", "約 3%", "FY2026 ARR 281 億美元、年增 9.5%，未達 10.2% 目標"]],
+   "say": [["成長放緩與客戶取得", ["代理財務長 Steve Day 表示個人新客戶註冊低於預期，原因是前端流量變化與轉換率變弱，會影響 FY2027 成長", "Chakravarthy 說客戶要求先證明價值再購買，爭奪客戶注意力與預算的競爭更激烈", "企業客戶擴充採購低於預期，軟體支出審查更嚴"]],
+          ["產品線展望", ["Creativity 訂閱營收 FY2027 預估大致持平（FY2026 年增 9%）", "Productivity（含 Acrobat）預估高個位數成長，CXO（客戶體驗）預估低雙位數成長", "第四季 CXO 營收 16.9 億美元、年增 20%，是成長最快的產品線"]],
+          ["AI 產品與現金流", ["Firefly 等 AI 優先產品 FY2026 營收超過 4.5 億美元、成長逾 3 倍，FY2027 目標超過 8.5 億美元", "FY2026 營運現金流 104.5 億美元創新高，FY2027 預估約 110 億美元", "FY2026 買回約 3,420 萬股庫藏股"]]],
+   "risk": ["新客戶轉換率下滑、企業擴充放緩，ARR 成長降到約 3%", "投資人擔心 AI 生成工具侵蝕 Photoshop 等核心產品需求，股價今年跌逾 40%（報導）", "經營團隊交接：新執行長剛上任，財務長仍為代理"],
+   "src": [["Adobe 8-K：Q4 FY2026 財報新聞稿", "https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm"],
+           ["Stock Analysis：Adobe falls after hours as its fiscal 2027 forecast misses by $1B", "https://stockanalysis.com/news/adbe-q4-fy2026-earnings-weak-outlook/"],
+           ["Constellation Research：Adobe delivers strong Q4, but AI worries persist", "https://constellationr.com/insights/news/adobe-delivers-strong-q4-ai-worries-persist"],
+           ["TradingView：Adobe CFO Daniel Durn to Resign; Steven Day Named Interim CFO", "https://www.tradingview.com/news/tradingview:b2fd0b4cebe9b:0-adobe-cfo-daniel-durn-to-resign-steven-day-named-interim-cfo/"]]
+ }],
+ "tl": [["2026-03", "執行長 Shantanu Narayen 宣布將卸任"], ["2026-06", "財務長 Dan Durn 6 月 15 日離職轉任 Marvell，Steve Day 任代理財務長（截至 12 月財報仍為代理）"], ["2026-12", "Anil Chakravarthy 12 月 1 日接任執行長，Narayen 改任執行董事長"], ["2026-12", "FY2027 起產品線改為 Creativity、Productivity、CXO 三類揭露"]],
+ "pipe": [["Firefly 等 AI 優先產品", "量產", "FY2026 營收逾 4.5 億美元、成長超過 3 倍", "FY2027 能否達到 8.5 億美元以上目標"]]
+}

@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-20",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "調整後 EBIT 年增 22% 達 41 億美元，董事會通過 200 億美元庫藏股，但全年財測只收窄未上調",
+   "sub": "2026Q3 營收 500.2 億美元、年增 2.9%，稅後淨利 33.3 億美元，EPS 3.73 美元、調整後 EPS 3.70 美元，調整後 EBIT 利潤率 8.2%",
+   "kp": [["2026 全年調整後 EBIT", "145～155 億美元", "由 140～160 億美元收窄，中位數不變"],
+          ["2026 全年調整後 EPS", "12.75～13.75 美元", "前次 12～14 美元"],
+          ["2026 全年調整後汽車自由現金流", "115～125 億美元", "前次 95～115 億美元；第三季 58.8 億美元"],
+          ["新庫藏股授權", "200 億美元", "無到期日；1 月宣布的 60 億美元已執行完畢，流通股由 2025 年底 9.04 億股降到 8.49 億股"]],
+   "say": [["新車與產品", ["執行長 Mary Barra 說，隨著 2027 年式 Silverado、Sierra 上市，再推重型皮卡、全尺寸 SUV 與 Cadillac 新車，產品組合只會更強", "新皮卡上市造成停產，2027 年卡車產量與 2026 年大致持平，2028 年才會增加產能"]],
+           ["軟體與服務", ["Super Cruise 與 OnStar 訂閱快速成長，預期明年配備 Super Cruise 的車輛增加近 50%", "軟體與服務遞延收入年增 40%，全年遞延數位收入預計接近 75 億美元"]],
+           ["成本與電動車", ["鋼、銅與記憶體成本大漲，物流成本也上升，壓力預期延續到明年", "電動車減產與重整後虧損開始縮小，本季電動車策略調整費用 2.38 億美元（一年前 15.92 億美元）", "北美調整後 EBIT 35.9 億美元、年增 43%，國際事業只有 2,800 萬美元"]]],
+   "risk": ["原物料（鋼、銅、記憶體）與物流成本上升，財測假設壓力會緩解", "國際事業調整後 EBIT 年減 88%，中國權益法收益年減 60%", "新皮卡換代期間停產影響出貨"],
+   "src": [["GM 第三季財報新聞稿", "https://finviz.com/news/404350/gm-releases-2026-third-quarter-results-and-updates-full-year-2026-guidance-board-approves-new-20-billion-share-repurchase-authorization-declares-quarterly-dividend"],
+           ["Just Auto：GM 收窄 2026 年 EBIT 財測", "https://www.just-auto.com/news/gm-narrows-2026-ebit-guidance/"],
+           ["StockStory：GM Q3 深入解析，新皮卡上市、成本壓力與數位收入", "https://stockstory.org/us/stocks/nyse/gm/news/earnings-call/gm-q3-deep-dive-new-truck-launches-cost-pressures-and-digital-revenue-strategy"]]
+ }],
+ "tl": [["2026-10", "董事會通過 200 億美元、無到期日的庫藏股授權，取代已執行完畢的 60 億美元計畫"]],
+ "pipe": [["2027 年式 Chevrolet Silverado／GMC Sierra", "量產", "新一代輕型皮卡放量中，銷售強勁", "重型皮卡與全尺寸 SUV 接續換代"],
+          ["Super Cruise 輔助駕駛", "量產", "訂閱快速成長，明年配備車輛預計增加近 50%", "訂閱收入與遞延收入成長"]]
+}

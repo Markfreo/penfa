@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-16",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "9 月季核心每股盈餘 9.18 美元、年增 13%，綜合比率改善到 86.8%，投資收益創單季新高但商業險漲價放緩",
+   "sub": "2026 年第三季總營收 124.12 億美元，稅後淨利 19.17 億美元、EPS 9.04 美元；核心收益 19.47 億美元、核心 EPS 9.18 美元；核心 ROE 22.1%；淨簽單保費 114.8 億美元，扣除已出售的加拿大業務年增 2%",
+   "kp": [["第四季固定收益稅後投資收益（預估）", "約 8.75 億美元", "2026 全年約 33 億美元"],
+          ["2027 固定收益稅後投資收益（預估）", "超過 36 億美元", "新資金投資殖利率比既有組合高約 1.2 個百分點"],
+          ["2026 全年費用率（預估）", "略低於 29%", "通路利潤分享與佣金高於計畫"],
+          ["第三季股東回饋", "17.69 億美元", "含買回 400 萬股、15.08 億美元；季配息每股 1.25 美元"]],
+   "say": [["商業險定價", ["商業險續保保費變動 4.1%（費率加曝險），去年同期 6.8%；單看費率僅 0.9%", "執行長 Schnitzer 形容定價「穩定」，但不願判斷是否已到底部", "商業財產險保費年減約 4%，公司只在價格與條件合適時承保；一般責任險、商業車險保費分別年增約 6%、9%"]],
+          ["個人險與專業險", ["個人險淨簽單保費 44.03 億美元、年減 7%（扣除加拿大年減 3%），車險續保保費變動 -0.6%、房屋險 5.4%", "個人險綜合比率 83.5%，巨災影響 9.2 個百分點，主要來自美國中部龍捲風與冰雹", "保證與專業險淨簽單保費 12.09 億美元、年增 12%，保證保險保費年增 21%"]],
+          ["投資、準備金與 AI", ["稅前淨投資收益 10.98 億美元、年增 6%，創單季新高", "本季前期準備金有利調整 2.34 億美元，另補提石棉準備金 2.95 億美元", "Schnitzer 預期 AI 與規模效益先反映在利潤率、再反映在成長；AI 購物助理繞過保險經紀的情況「還在早期」"]]],
+   "risk": ["商業險與財產險市場價格走軟，大型客戶出現 2017 年以來首次降價（報導）", "個人車險費率轉為負成長，第四季冬季天候通常使車險損失率上升 5～6 個百分點", "利率上升擴大債券未實現損失，每股淨值 141.48 美元、年減 6%；石棉準備金持續補提"],
+   "src": [["Travelers 8-K：Travelers Reports Third Quarter 2026 Results", "https://www.sec.gov/Archives/edgar/data/0000086312/000008631226000180/a991pressrelease93026.htm"],
+           ["Insurance Business：Travelers Q3 2026: record investment income masks cooling commercial pricing", "https://www.insurancebusinessmag.com/us/news/breaking-news/travelers-q3-2026-record-investment-income-masks-cooling-commercial-pricing-593915.aspx"],
+           ["Insurance Journal：Travelers Q3 2026 results", "https://www.insurancejournal.com/news/national/2026/10/16/889213.htm"],
+           ["Reinsurance News：Travelers Q3'26 net income rises despite higher cat losses", "https://www.reinsurancene.ws/travelers-q326-net-income-rises-despite-higher-cat-losses-but-9m-cat-toll-down-considerably/"]]
+ }],
+ "tl": [["2026-01", "加拿大業務出售給 Definity Financial 完成（保留加拿大保證保險業務）"], ["2026-10", "10 月 1 日起以比例再保分出更多網路資安險，第四季淨簽單保費約減少 1.65 億美元"]],
+ "pipe": []
+}

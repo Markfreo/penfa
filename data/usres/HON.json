@@ -1,0 +1,26 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-22",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "分拆航太後首季有機成長 7%、調整後 EPS 年增 34%，全年財測上調到 8.40～8.45 美元",
+   "sub": "2026Q3 營收 49.9 億美元、年增 1%（有機成長 7%），部門利益率 21.3%，GAAP EPS 2.40 美元、調整後 EPS 2.27 美元",
+   "kp": [["全年營收財測", "200～201 億美元", "原為 198～200 億美元；有機成長 4～5%"],
+          ["全年調整後 EPS 財測", "8.40～8.45 美元", "年增 30～31%，原為 8.05～8.35 美元"],
+          ["第四季有機成長財測", "5～6%", ""],
+          ["全年自由現金流", "約 21 億美元", "原為約 20 億美元；資本支出約 6 億美元"]],
+   "say": [["獨立後首季", ["董事長兼執行長 Vimal Kapur 說，這是 Honeywell Technologies 獨立後的第一個季度，各事業表現強勁", "Kapur 說本季讓他對達成 2029 年目標更有信心（報導）", "未出貨訂單（backlog）近 190 億美元、年增 7%"]],
+           ["三大事業", ["建築自動化營收 20.2 億美元、有機成長 8%，消防與安防需求帶動", "製程自動化與技術營收 18.6 億美元、有機成長 8%，併入 Johnson Matthey 觸媒技術事業拉低利益率", "工業自動化營收 11.2 億美元、年減 23%（出售倉儲與生產力解決方案事業），有機成長 4%"]],
+           ["事業組合調整", ["第三季完成出售 WWS 與 PSS 事業，出售個人防護設備事業認列 2.16 億美元稅後利益", "Quantinuum 已不再併入財報，第三季認列 1.47 億美元稅前投資損失"]]],
+   "risk": ["Quantinuum 量子運算投資持續認列虧損", "關稅、匯率與地緣政治不確定性", "營業現金流年減 74%，事業出售與分拆使財報比較基礎變動大"],
+   "src": [["Honeywell 第三季財報新聞稿（SEC 8-K）", "https://www.sec.gov/Archives/edgar/data/0000773840/000077384026000141/exhibit99-q32026earningsre.htm"],
+           ["Manufacturing Dive：Honeywell Technologies 分拆航太後上調 2026 展望", "https://www.manufacturingdive.com/news/honeywell-technologies-raises-2026-outlook-after-spinoff-aerospace-operations-q3-2026/833718/"],
+           ["Trend：Honeywell 上調 2026 年營收、獲利與現金流財測", "https://www.trend.az/world/us/4238089.html"],
+           ["247 Wall St.：Honeywell 第三季 EPS 優於預期", "https://247wallst.com/cards/honeywell-q3-2026-earnings-hon-01m5hh9p75pskmzmtmna1ygmc7"]]
+ }],
+ "tl": [["2026-10", "以 Honeywell Technologies 身分公布獨立後首季財報，上調全年財測"],
+        ["2026-09", "完成出售倉儲（WWS）、生產力解決方案（PSS）與個人防護設備事業；併購 Johnson Matthey 觸媒技術事業"],
+        ["2026-06", "完成航太事業分拆，Honeywell Aerospace 另行掛牌（報導）"],
+        ["2026-05", "Quantinuum 公開遞交美國上市申請，之後 Honeywell 不再將其併入財報"]],
+ "pipe": [["Quantinuum 量子電腦", "研發", "已不併表，第三季認列 1.47 億美元投資損失", "商用化進度與對 Honeywell 損益影響"]]
+}

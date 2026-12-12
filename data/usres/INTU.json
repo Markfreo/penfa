@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-19",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "營收年增 12% 但全年財測下修到成長 8～9%，同步宣布 36.8 億美元出售 Mailchimp",
+   "sub": "2027 會計年度 Q1（截至 10 月 31 日）營收 43.5 億美元、年增 12%，GAAP EPS 2.59 美元、非 GAAP EPS 2.91 美元（年增 56%）",
+   "kp": [["Q2 營收財測", "49.31～49.54 億美元", "年增 6～7%，非 GAAP EPS 3.17～3.22 美元"],
+          ["全年營收財測", "230.81～233.65 億美元", "年增 8～9%，原為 9～10%；不含 Mailchimp 出售影響"],
+          ["全年非 GAAP EPS 財測", "22.88～23.12 美元", "GAAP EPS 20.12～20.36 美元"],
+          ["Credit Karma 全年營收財測", "27.2～28.3 億美元", "年增 3～7%，下修主因"]],
+   "say": [["AI 專家平台", ["執行長 Sasan Goodarzi 說 AI 驅動的專家平台替消費者、企業與會計師完成越來越多工作", "線上生態系營收年增 20% 達 24 億美元，QuickBooks Online 會計年增 19%"]],
+           ["Credit Karma 與 TurboTax", ["公司說 Credit Karma 營收與使用率低於內部預期，原因包括利率偏高與 AI 搜尋普及（報導）", "TurboTax 價格敏感客群轉用免費方案，退稅轉帳改自營使約 3,000 萬美元營收認列時點遞延（報導）"]],
+           ["出售 Mailchimp 與股東回饋", ["以約 36.8 億美元（現金 33.1 億美元加股票）賣給 Bending Spoons，預計 2027 年初完成", "現金收入將在本會計年度用於買回庫藏股；Q1 已買回 15 億美元，季股利提高 15% 到 1.38 美元"]]],
+   "risk": ["Credit Karma 受利率與 AI 搜尋改變導流方式影響，成長放緩", "TurboTax 免費方案競爭使報稅季營收成長只有 2～3%", "Mailchimp 出售仍待主管機關核准"],
+   "src": [["Intuit 第一季財報新聞稿（Finviz 轉載）", "https://finviz.com/news/425503/intuit-reports-first-quarter-results-and-enters-agreement-to-sell-mailchimp-to-bending-spoons"],
+           ["Nasdaq：Intuit 2027 會計年度 Q1 法說會逐字稿", "https://nasdaq.com/articles/intuit-intu-q1-2027-earnings-call-transcript"],
+           ["Quartr：Intuit Q1 FY2027 法說摘要", "https://quartr.com/events/intuit-inc-intu-q1-2027_3sXlctbR"]]
+ }],
+ "tl": [["2026-11", "宣布以約 36.8 億美元把 Mailchimp 賣給 Bending Spoons，預計 2027 年初完成"],
+        ["2026-11", "下修 2027 會計年度營收財測到年增 8～9%"]],
+ "pipe": [["AI 專家平台（AI 代理＋真人專家）", "量產", "已導入 QuickBooks、TurboTax 與 Credit Karma", "2027 報稅季 TurboTax 付費轉換率"],
+          ["Mailchimp 出售案", "驗證", "已簽約，待主管機關核准", "2027 年初完成交割與買回庫藏股"]]
+}

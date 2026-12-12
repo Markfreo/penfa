@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-05",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "調整後 EPS 7.98 美元優於預期，2026 全年調整後 EPS 財測上調至至少 30.60 美元",
+   "sub": "2026Q3 營收 736.8 億美元、年增 6%，股東淨利 14 億美元、EPS 5.47 美元，調整後營業淨利 21 億美元、調整後 EPS 7.98 美元",
+   "kp": [["2026 全年調整後 EPS", "至少 30.60 美元", "上調 0.15 美元，已含預期庫藏股"],
+          ["Cigna Healthcare 醫療成本率（MCR）", "84.2% ±0.25 個百分點", "區間收窄 0.5 個百分點；第三季為 85.0%"],
+          ["Evernorth 全年稅前調整後利益", "至少 69 億美元", "Cigna Healthcare 至少 46 億美元（上調 5,000 萬美元）"],
+          ["2027 年調整後 EPS 成長（報導）", "至少 10%", "以 2026 年基礎計算；2030 年目標至少 45 美元"]],
+   "say": [["Evernorth 藥品福利與專科照護", ["Evernorth 調整後營收 638 億美元、年增 6%，稅前調整後利益 18.3 億美元、年減 4%", "藥品福利服務（PBM）營收年增 9%，但稅前利益年減 22%，公司說是大客戶續約讓利與策略投資", "專科與照護服務稅前利益年增 15%"]],
+           ["Cigna Healthcare 保險", ["調整後營收 117 億美元、年增 9%，稅前調整後利益 11.9 億美元、年增 15%", "2027 年 1 月 1 日起退出個人與家庭醫療保險計畫"]],
+           ["長期目標與資本配置", ["投資人日訂出至 2030 年調整後 EPS 年複合成長 10～14%、累計營業現金流約 500 億美元", "推出 30 億美元的「Accelerate to One」現代化計畫", "截至 11 月 4 日已買回 180 萬股、約 5 億美元"]]],
+   "risk": ["PBM 業務因大客戶續約讓利，利潤率承壓；報導指出產業藥廠回扣池縮小、雇主減少給付 GLP-1 減重藥", "醫療成本率由 84.8% 升到 85.0%，醫療使用量上升風險", "藥價與 PBM 相關法規改變及訴訟"],
+   "src": [["The Cigna Group 第三季財報新聞稿", "https://finviz.com/news/416544/the-cigna-group-reports-strong-third-quarter-2026-results-raises-2026-outlook"],
+           ["Fierce Healthcare：Cigna 第三季獲利 14 億美元、營收 737 億美元", "https://www.fiercehealthcare.com/payers/cigna-beats-street-14b-profit-737b-revenue-q3"],
+           ["24/7 Wall St.：Cigna Q3 2026 連續五季優於預期、財測上調", "https://247wallst.com/cards/cigna-q3-2026-earnings-ci-01m6np9hx11zqnhkwce5t02mgq"],
+           ["Cigna 新聞稿：Brian Evanko 接任執行長", "https://newsroom.thecignagroup.com/2026-03-03-The-Cigna-Group-Announces-President-COO-Brian-Evanko-to-Succeed-David-M-Cordani-as-Chief-Executive-Officer"]]
+ }],
+ "tl": [["2027-01", "預定退出個人與家庭醫療保險計畫"],
+        ["2026-07", "Brian Evanko 7 月 1 日接任執行長，David Cordani 轉任董事會執行主席；第三季財報已由 Evanko 以執行長身分發布"]]
+}
