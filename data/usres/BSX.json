@@ -1,0 +1,28 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-28",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "網路攻擊衝擊下營收僅年增 1.5%，第四季營收預估年減 1%～3%，管理層稱 2027 年是谷底",
+   "sub": "2026Q3 營收 51.38 億美元、年增 1.5%（有機成長 1.5%），GAAP 毛利率約 66.7%，GAAP EPS 0.40 美元、調整後 EPS 0.73 美元（去年同期 0.75 美元）",
+   "kp": [["第四季營收財測", "年減 1.0%～3.0%", "報告與有機口徑相同"],
+          ["第四季調整後 EPS 財測", "0.77～0.79 美元", ""],
+          ["全年營收成長財測", "報告約 4.25%、有機約 3.75%", "較先前下修"],
+          ["全年調整後 EPS 財測", "3.16～3.18 美元", ""]],
+   "say": [["網路攻擊影響", ["8 月 26 日首次揭露的資安事件打亂營運，公司估計使本季調整後 EPS 減少約 0.07 美元（報導）", "執行長 Mike Mahoney 稱讚團隊恢復營運並支援客戶，表示對長期策略仍有信心"]],
+           ["電生理與 Watchman", ["本季電生理營收約年減 5%、Watchman 約年減 6%（報導）", "Mahoney 說電生理市占壓力加劇，資安事件又加速這個趨勢（報導）"]],
+           ["2027 年與後續", ["管理層認為 2027 年是這一輪的谷底，假設 Watchman 市場沒有明顯回升（報導）", "預期 2028 年靠 FARAWAVE Ultra（2028 年初）等新產品與組織調整，營收與獲利明顯改善（報導）", "中國 2027 年還有額外降價壓力（報導）"]]],
+   "risk": ["資安事件仍影響營運，泌尿與內視鏡營收年減", "電生理（PFA）競爭加劇，Edwards 的左心耳封堵系統 Ecliptis 6 月取得 FDA 許可，威脅 Watchman（報導）", "本季認列訴訟淨費用 8,100 萬美元、重組費用 6,300 萬美元、無形資產減損 3,900 萬美元"],
+   "src": [["Boston Scientific 第三季財報 8-K（SEC）", "https://www.sec.gov/Archives/edgar/data/0000885725/000088572526000066/earningsrelease_live.htm"],
+           ["MD+DI：網路攻擊後遺症加上電生理、Watchman 下滑，波士頓科學下修展望", "https://www.mddionline.com/business/boston-scientific-slashes-outlook-cyber-hangover-meets-ep-watchman-slump"],
+           ["247 Wall St.：資安事件籠罩第三季財報", "https://247wallst.com/cards/boston-scientific-q3-2026-earnings-bsx-01m611ggcm2zk8npsf2vd8g6tg"],
+           ["MedTech Dive：出售周邊栓塞線圈事業，為併購 Penumbra 鋪路", "https://www.medtechdive.com/news/boston-scientific-offloads-peripheral-embolization-coils-ahead-of-penumbra/876563/"]]
+ }],
+ "tl": [["2026-10", "法說會下修全年財測，第四季營收預估年減"],
+        ["2026-08", "8 月 26 日揭露資安事件，營運受干擾"],
+        ["2026-03", "併購 Penumbra 收到美國 FTC 第二次資料要求（報導）"],
+        ["2026-01", "宣布以每股 374 美元、企業價值約 145 億美元併購 Penumbra"]],
+ "pipe": [["WATCHMAN Elite", "驗證", "新一代左心耳封堵器 Elite AF 臨床試驗開始收案", "試驗收案進度與上市時程"],
+          ["FARAWAVE Ultra", "研發", "新一代脈衝場消融導管，管理層預計 2028 年初上市（報導）", "能否扭轉電生理市占流失"],
+          ["Penumbra 併購", "驗證", "FTC 審查中；另同意以 7.5 億美元把周邊栓塞線圈事業賣給 Merit Medical（以併購完成為條件），兩案預計 2027 年初完成（報導）", "FTC 核准與交割時間"]]
+}

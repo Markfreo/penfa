@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-27",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "營收 47.3 億美元、年增 5.3%，新醫院爬坡慢、手術量轉弱，全年獲利預期落在財測低端",
+   "sub": "9 月季營收 47.3 億美元，EPS 5.22 美元（去年同期 5.86 美元），扣除少數股權後調整後 EBITDA 6.25 億美元、年減約 7%，營益率 9.6%",
+   "kp": [["2026 年淨營收（財測）", "185.0～187.6 億美元", "維持 7 月公布的財測範圍"],
+          ["2026 年獲利（財測）", "接近區間低端", "財務長 Steve Filton 說全年結果將落在 7 月財測的低端；調整後 EBITDA 財測約 26.1～27.2 億美元（報導）"],
+          ["2026 年資本支出", "略低於 10 億美元", "含新建醫院與門診設施"],
+          ["2027 年 Medicaid 補充給付", "減少約 1.75～2 億美元", "管理層估計的 2027 年逆風"]],
+   "say": [["急性照護醫院", ["同院調整後住院人次年增 4.9%，同院淨營收年增 4.7%", "每調整後住院人次營收年減 1.7%，因內科住院比重提高、外科手術比重下降", "腸胃與骨科等手術持續移往門診與診所"]],
+          ["行為健康（精神醫療）", ["同院調整後住院人次年增 2.5%、病床日年增 2.1%，淨營收年增 4.0%", "人力狀況改善、門診服務擴大，帶動量能小幅回升", "Laurel Ridge 院區仍在重新認證、持續虧損"]],
+          ["Talkspace 與新院", ["8 月中以 8.35 億美元完成收購線上心理諮詢平台 Talkspace，公司預期綜效主要來自營收", "Palm Beach Gardens、Cedar Hill 等新醫院爬坡比預期慢，拖累本季獲利", "人力成本緩和，外包人力減少，薪資漲幅接近疫情前水準"]]],
+   "risk": ["Medicaid 補充給付刪減與可能的工作要求，2027 年營收承壓", "健保交易所（exchange）投保人數下滑，影響付費者組合", "新醫院爬坡與 Laurel Ridge 重新認證進度不如預期"],
+   "src": [["Fierce Healthcare：Universal Health Services grows revenues, trims earnings in Q3", "https://www.fiercehealthcare.com/providers/universal-health-services-grows-revenues-trims-earnings-q3"],
+           ["StockStory：UHS Q3 2026 Deep Dive", "https://stockstory.org/us/stocks/nyse/uhs/news/earnings-call/uhs-q3-2026-deep-dive-outpatient-expansion-surgical-mix-shift-and-talkspace-integration-shape-outlook"],
+           ["Becker's：UHS posts 9.6% operating margin in Q3: 8 things to know", "https://www.beckershospitalreview.com/finance/uhs-posts-9-6-operating-margin-in-q3-8-things-to-know/"],
+           ["Zacks：UHS Misses Q3 Earnings Estimates Despite Higher Patient Volumes", "https://www.zacks.com/stock/news/3017675/uhs-misses-q3-earnings-estimates-despite-higher-patient-volumes"]]
+ }],
+ "tl": [["2026-08", "以 8.35 億美元完成收購線上心理諮詢平台 Talkspace"]],
+ "pipe": [["Talkspace 整合", "量產", "已完成收購，整合技術、轉診流程與新門診方案", "營收綜效與行為健康門診量"],
+          ["新建醫院（Palm Beach Gardens、Cedar Hill）", "試產", "已開業但爬坡比預期慢", "虧損收斂與住院量"]]
+}

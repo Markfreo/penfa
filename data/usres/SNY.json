@@ -1,0 +1,27 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-30",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "Dupixent 單季 56.9 億歐元、年增 34.8%，營收年增 14.3%，上調 2026 年財測",
+   "sub": "2026Q3 營收 144.4 億歐元、固定匯率年增 14.3%，Business 毛利率 81.0%、營益率 37.6%，Business EPS 3.55 歐元（固定匯率年增 19.6%）、IFRS EPS 2.52 歐元",
+   "kp": [["2026 年營收成長財測", "固定匯率低雙位數百分比", "原為約 10%"],
+          ["2026 年 Business EPS 成長財測", "固定匯率中雙位數百分比", "匯率影響約 −1%"],
+          ["本季 Business 營業利益", "54.3 億歐元", "固定匯率年增 19.7%"],
+          ["本季研發費用", "18.5 億歐元", "持平，占營收 12.8%"]],
+   "say": [["Dupixent 與新藥", ["Dupixent 營收 56.9 億歐元、年增 34.8%，第二次單季超過 50 億歐元", "新上市藥品營收 13.9 億歐元、年增 31.4%，主要來自 ALTUVIIIO、Ayvakit、Rezurock", "執行長 Belén Garijo 說商業與財務動能強勁，因此上調 2026 年財測"]],
+           ["疫苗", ["疫苗營收 31.9 億歐元、年減 6.6%，主因流感疫苗出貨時點延到第四季", "Beyfortus 營收 6.3 億歐元、年減 15.4%，美國年減 39.3%，因 CDC 集中採購減少", "全年疫苗營收預估低個位數百分比下滑"]],
+           ["策略與交易", ["Garijo 說首要任務是在 Dupixent 專利到期後守住獲利，手段包括提升研發效率與併購", "擴大與 Regeneron 合作，預付 10 億美元、里程碑最高 70 億美元", "將 20 項成熟藥品與 3 座工廠移轉給 Cheplapharm，換取 26.4% 股權"]]],
+   "risk": ["Dupixent 未來十年內將失去專利保護，營收高度依賴單一產品", "Regeneron 分潤成本上升壓抑其他營業費用", "Lantus 受惠競爭對手供貨中斷屬暫時現象，預期會降溫"],
+   "src": [["Sanofi 第三季財報新聞稿（SEC 6-K）", "https://www.sec.gov/Archives/edgar/data/0001121404/000112140426000009/pressreleaseq32026english.htm"],
+           ["Zacks：Sanofi 第三季營收優於預期、上調 2026 年財測", "https://www.zacks.com/stock/news/3019711/sanofi-q3-earnings-sales-beat-2026-view-up-shares-rise"],
+           ["MarketBeat：Sanofi 第三季法說會重點", "https://www.marketbeat.com/instant-alerts/transcript-sanofi-q3-earnings-call-highlights-2026-10-30/"],
+           ["Fierce Pharma：Sanofi 撤換 Paul Hudson，延攬 Belén Garijo", "https://www.fiercepharma.com/pharma/sanofi-ousts-paul-hudson-after-bumpy-ride-poaches-merck-kgaa-ceo-lead-company"]]
+ }],
+ "tl": [["2026-10", "上調 2026 年營收與 Business EPS 成長財測"],
+        ["2026-04", "Belén Garijo 於股東會後接任執行長（前 Merck KGaA 執行長）"],
+        ["2026-02", "董事會決定不續任執行長 Paul Hudson，2 月 17 日卸任"]],
+ "pipe": [["Sarclisa 可移植多發性骨髓瘤", "驗證", "三期試驗進行中", "2026 年第四季三期數據"],
+          ["Fluzone High-Dose／Efluelda 50 歲以上", "驗證", "美國審查中", "2026 年第四季美國核准決定"],
+          ["venglustat（GD3）", "驗證", "美國審查中", "2026 年第四季美國核准決定"]]
+}

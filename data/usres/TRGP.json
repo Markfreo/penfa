@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-05",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "9 月季調整後 EBITDA 15 億美元、年增 18%，全年財測上調至至少 60 億美元並預告 2027 年股利加 20%",
+   "sub": "第三季營收 56.0 億美元、年增約 35%；歸屬淨利 6.58 億美元、EPS 3.04 美元；二疊紀盆地進氣量、NGL 運輸與分餾量皆創新高",
+   "kp": [["2026 年調整後 EBITDA（財測）", "至少 60 億美元", "公司說比 2025 年成長約 21%"],
+          ["2026 年淨成長資本支出", "約 50 億美元", "多座處理廠、分餾廠與管線同時興建"],
+          ["2027 年普通股股利（擬議）", "年化每股 6.00 美元", "較目前增加 20%，2027 年第一季起適用"],
+          ["Speedway NGL 管線", "2027 年第三季上線", "設計運量每日 100 萬桶，初期 50 萬桶"]],
+   "say": [["二疊紀盆地成長", ["公司預期 2027 年二疊紀運量成長幅度與 2026 年相近，並看到多年雙位數百分比成長", "Delaware 的 Copperhead 廠提前試車，Yeti、Yeti II 提前到 2027 年第二、三季啟用", "為支援與 ExxonMobil 新合約，8 月宣布 Wrangler、Ranger、Ranger II 三座處理廠，預計 2028 年第二季上線"]],
+           ["下游 NGL 與出口", ["11 月宣布 Mont Belvieu 新的 15 萬桶／日分餾廠 Train 14，預計 2029 年第一季啟用", "Train 14 完工後 Mont Belvieu 分餾產能約每日 180 萬桶", "LPG 出口擴建後出口能力約每月 1,900 萬桶，預計 2027 年第三季完成"]],
+           ["財務與股東回饋", ["第三季股利每股 1.25 美元，比一年前增加 25%", "本季買回 5,200 萬美元庫藏股，9 月底總負債 198 億美元、流動性約 29 億美元", "正式的 2027 年財測將在 2027 年 2 月公布"]]],
+   "risk": ["二疊紀天然氣外送管線不足時，當地天然氣價格偏低甚至為負，影響實現價格", "多項大型工程同時進行，資本支出與負債維持高檔", "NGL 與原油價格波動影響商品型收入"],
+   "src": [["Targa：Third Quarter 2026 Financial Results and 20% Increase to its 2027 Common Dividend", "https://www.targaresources.com/news-releases/news-release-details/targa-resources-corp-reports-third-quarter-2026-financial"],
+           ["The Motley Fool：Targa Resources (TRGP) Q3 2026 Earnings Call Transcript", "https://www.fool.com/earnings/call-transcripts/2026/11/05/targa-resources-trgp-q3-2026-earnings-call-transcript/"],
+           ["Stock Analysis：Targa Resources Q3 2026 Earnings Call Transcript", "https://stockanalysis.com/stocks/trgp/transcripts/726506-q3-2026/"]]
+ }],
+ "tl": [["2026-08", "宣布三座 Delaware 天然氣處理廠，支援與 ExxonMobil 的新合約"], ["2026-11", "宣布 Mont Belvieu 分餾廠 Train 14，並訂購另三座二疊紀處理廠長交期設備"], ["2026-11", "預告 2027 年普通股股利提高 20%"]],
+ "pipe": [["Speedway NGL 管線", "試產", "興建中、進度符合預期，已加訂泵浦以提高運量", "2027 年第三季是否如期上線"],
+          ["Train 13／Train 14 分餾廠", "研發", "Train 13 預計 2028 年第一季、Train 14 預計 2029 年第一季啟用", "工程進度與二疊紀 NGL 供應"],
+          ["Galena Park LPG 出口擴建", "試產", "完成後出口能力約每月 1,900 萬桶", "2027 年第三季完工"]]
+}

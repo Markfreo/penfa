@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-10",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "營收年增 23% 至 29.9 億美元、有機成長 14%，2027 會計年度調整後 EPS 財測 47.09～47.94 美元",
+   "sub": "會計年度 2026Q4（9 月 30 日止）營收 29.88 億美元、年增 23%，毛利率約 59.0%，GAAP EPS 10.33 美元、調整後 EPS 12.44 美元（年增 15%）",
+   "kp": [["2027 會計年度營收財測", "119.5～121.5 億美元", "2026 會計年度 105.57 億美元，中位數年增約 14%"],
+          ["2027 會計年度調整後 EPS 財測", "47.09～47.94 美元", "GAAP EPS 財測 42.06～42.91 美元"],
+          ["2027 會計年度 EBITDA As Defined", "61.95～63.45 億美元", "利潤率約 52.0%，2026 會計年度為 52.7%"],
+          ["2026 會計年度併購＋買回", "併購約 44 億美元、買回 28 億美元", "合計資金運用超過 70 億美元"]],
+   "say": [["本季成績", ["執行長 Mike Lisman 說第四季營收與 EBITDA As Defined 都超過上次財測上緣", "EBITDA As Defined 15.83 億美元、年增 20%，利潤率 53.0%，其中近期併購拉低約 2 個百分點"]],
+           ["各市場展望", ["Lisman 說進入 2027 會計年度，商用售後市場展望仍正面", "2027 會計年度假設：商用原廠（OEM）高個位數到低雙位數成長，商用售後市場與國防都是高個位數成長", "法人看法：本季商用售後年增 17%、商用 OEM 年增 15%、國防年增 12%（皆為報導的備考口徑）"]],
+           ["併購與資本配置", ["2026 會計年度併購 Simmonds Precision、Jet Parts Engineering、Victor Sierra Aviation、Prince & Izant 及 12 家小型公司", "Prince & Izant 於 9 月 28 日完成，金額約 10.7 億美元；第四季買回庫藏股 9.43 億美元", "Lisman 說公司流動性充足，有能力繼續併購"]]],
+   "risk": ["併購公司利潤率較低，2027 會計年度 EBITDA 利潤率預估降到約 52%", "利息支出增加使本季稅後淨利年減 4% 至 5.86 億美元", "2027 會計年度 EPS 財測低於市場預期，股價盤前下跌約 4%（報導）"],
+   "src": [["TransDigm FY2026 第四季財報新聞稿（SEC 8-K）", "https://www.sec.gov/Archives/edgar/data/0001260221/000126022126000073/exhibit991tdg2026q4earning.htm"],
+           ["Benzinga：TransDigm 第四季各市場成長", "https://www.benzinga.com/node/63099406"],
+           ["Finviz：TransDigm 2027 財測低於預期股價跌 4%", "https://finviz.com/news/420228/transdigm-shares-fall-4-as-fy2027-earnings-outlook-misses-estimates-despite-q4-revenue-growth"],
+           ["Zacks：TransDigm 第四季獲利優於預期", "https://www.zacks.com/stock/news/3027384/transdigms-q4-earnings-surpass-estimates-sales-increase-yy"]]
+ }],
+ "tl": [["2026-09", "完成併購 Prince & Izant，約 10.7 億美元現金"],
+        ["2026-09", "2026 會計年度買回庫藏股 28 億美元、約 230 萬股"],
+        ["2025-10", "宣布向 RTX 收購 Simmonds Precision Products，已於 2026 會計年度完成"]]
+}

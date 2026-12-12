@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-28",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第三季營收 376 億歐元、年增 1%，淨損縮小 90%，維持 2026 年財測",
+   "sub": "9 月季淨營收 376.1 億歐元，淨損 4.53 億歐元，調整後營業利益（AOI）2.56 億歐元、利潤率 0.7%；工業自由現金流負 40.1 億歐元；出貨 128.6 萬輛、年減 1%",
+   "kp": [["2026 年淨營收（財測）", "年增中個位數百分比", "前三季淨營收 1,192 億歐元、年增 7%"],
+          ["2026 年 AOI 利潤率（財測）", "低個位數百分比", "前三季 AOI 利潤率 1.7%、年增 1.1 個百分點"],
+          ["工業自由現金流", "2026 年較去年改善、2027 年轉正", "2026 年含約 16 億歐元 2025 下半年費用的現金支出"],
+          ["2026 年關稅淨成本", "約 10 億歐元", "截至 9 月已認列 6 億歐元"]],
+   "say": [["各地區表現", ["北美淨營收 155.9 億歐元、年減 3%，Jeep 部分車款計畫性停產使出貨年減 12%；北美市占 7.5%，Ram 帶動", "歐洲出貨年增 10%（電動車成長），但歐洲 AOI 為負 3.11 億歐元", "南美與中東非洲 AOI 利潤率分別約 10.5% 與 14.6%，是主要獲利來源"]],
+          ["第四季展望", ["第四季出貨量將高於第三季，售價大致持平", "記憶體晶片與召回成本會比第三季高", "價值創造計畫（VCP）第四季節省約數億歐元，約為第三季的兩倍"]],
+          ["FaSTLAne 2030 與合作", ["執行長 Antonio Filosa 表示 FaSTLAne 2030 計畫初步執行有進展，推出新車並加速合作", "Leapmotor 在歐洲銷量成長近 4 倍，B10、C10 在馬來西亞開始生產", "北美推出 Ram 1500 HEMI V8、Ram 1500 TRX、Jeep Cherokee 油電車"]]],
+   "risk": ["工業自由現金流仍大幅為負，報導指出低於分析師預期", "Takata 安全氣囊召回等一次性費用本季合計 5.87 億歐元", "美國關稅、記憶體晶片漲價與召回成本"],
+   "src": [["Stellantis 6-K：Q3 2026 Financial Results", "https://www.sec.gov/Archives/edgar/data/0001605484/000160548426000090/stellantisnvq32026pressrel.htm"],
+           ["Stellantis Media：Stellantis Reports Q3 2026 Financial Results", "https://www.media.stellantis.com/em-en/corporate/press/stellantis-reports-q3-2026-financial-results"],
+           ["just-auto：Stellantis operating income up as cost cuts continue", "https://www.just-auto.com/news/stellantis-operating-income-up-as-cost-cuts-continue/"]]
+ }],
+ "tl": [["2026-09", "Leapmotor B10、C10 在馬來西亞開始生產"],
+        ["2026-10", "公布第三季財報，維持 2026 年財測與 2027 年工業自由現金流轉正目標"]],
+ "pipe": [["Jeep Cherokee 油電車", "量產", "第三季在北美推出", "北美出貨與市占變化"],
+          ["Leapmotor International", "量產", "Stellantis 持股 51%，歐洲銷量成長近 4 倍", "歐洲電動車銷量與獲利貢獻"]]
+}

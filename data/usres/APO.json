@@ -1,0 +1,26 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-03",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "管理費相關盈餘 8.02 億美元創新高、年增 23%，單季放款與投資發起 1,140 億美元也創紀錄",
+   "sub": "9 月季調整後淨利 12.9 億美元、每股 2.07 美元；GAAP 營收 47.4 億美元、年減約 52%，Athene 投資未實現損失使 GAAP 歸屬淨損 10.6 億美元、EPS −1.78 美元；管理資產 1.07 兆美元",
+   "kp": [["2026 年管理費相關盈餘（FRE）成長目標", "逾 20%", "公司說維持在軌道上"],
+          ["2027 年 FRE 成長目標", "逾 20%", "管理費成長逾 15%；利差相關盈餘（SRE）預期成長 10%"],
+          ["第四季 SRE 預估", "約 10 億美元", "以替代投資長期報酬 11% 計算，全年約成長 10%"],
+          ["科技與系統投資", "約 3.5 億美元", "未來 24 個月投入私募資產定價、交易與交割系統"]],
+   "say": [["放款發起與信用品質", ["執行長 Marc Rowan 說本季發起 1,140 億美元，其中債權 980 億美元、逾八成為投資等級", "過去 12 個月發起總額 3,560 億美元，平均利差高於美國公債 330 個基點", "估值偏高、利差偏窄，公司偏好投資等級與有擔保債權，股權投資選擇低槓桿結構"]],
+           ["資管募資與手續費", ["本季資金流入 530 億美元，資管 350 億美元、Athene 190 億美元", "資本解決方案手續費 2.9 億美元創新高，連續 6 季超過 2 億美元", "FRE 利潤率約 58%，年增約 150 個基點"]],
+           ["Athene 退休金業務", ["Athene 淨投資資產 3,220 億美元、年增 13%，今年以來流入 610 億美元", "第三季精算假設年度檢視帶來 6,500 萬美元不利影響", "AI 相關融資以電力與晶片為主，例如為 SpaceX 安排 400 億美元 GPU 融資（報導）"]]],
+   "risk": ["利率上升造成 Athene 投資未實現損失，GAAP 由盈轉虧", "市場估值偏高、信用利差偏窄，信用風險上升", "部分大型融資手續費分多季認列，短期手續費波動"],
+   "src": [["Apollo：Apollo Reports Third Quarter 2026 Results", "https://ir.apollo.com/_assets/_2f46e15c8e8887a523c52fda6a3cb0b4/apollo/db/2247/22889/full_earnings_release/AGM_Earnings_Release_3Q%272026.pdf"],
+           ["Yahoo Finance（MarketBeat）：Apollo Global Management Q3 Earnings Call Highlights", "https://finance.yahoo.com/markets/stocks/articles/apollo-global-management-q3-earnings-221410888.html"],
+           ["Apollo：3Q'26 Earnings Call Transcript", "https://ir.apollo.com/_assets/_2f46e15c8e8887a523c52fda6a3cb0b4/apollo/db/2247/22889/webcast_transcript/APO_3Q%2726_Earnings_Call_Transcript.pdf"],
+           ["TradingKey：Apollo Posts Q3 Loss as Fee Earnings and Origination Hit Records", "https://www.tradingkey.com/news/presentation/262270533-"]]
+ }],
+ "tl": [["2026-07", "以約 77 億美元（每股 7.15 英鎊）出價收購英國廉航 easyJet，勝過 Castlelake"],
+        ["2026-11", "easyJet 股東會通過收購案，仍待英國法院與各國主管機關核准，預計 2027 年第一季底前完成（報導）"],
+        ["2026-11", "同意少數股權投資 Mubadala Capital；Ares Capital 同意收購旗下 BDC MidCap Financial（MFIC）"]],
+ "pipe": [["私募資產交易基礎設施", "研發", "未來 24 個月投入約 3.5 億美元，信用產品已改為每日估值", "2027 年透過合作推出信用資產保管與交割"],
+          ["AMAPS／APADS 投資等級私募信用產品", "量產", "AMAPS 已達 300 億美元，兩者合計約 400 億美元", "後續發行規模"]]
+}

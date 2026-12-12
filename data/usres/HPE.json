@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-23",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第四季營收 145 億美元、年增 50%，伺服器營收近倍增，FY2027 營收財測上調到年增 27%～35%",
+   "sub": "FY2026 第四季（截至 10 月底）營收 145 億美元，非 GAAP 毛利率 38.2%，GAAP EPS 1.26 美元、非 GAAP EPS 1.43 美元，皆優於財測；AI 訂單未出貨（backlog）105 億美元",
+   "kp": [["FY2027 第一季營收（財測）", "140～146 億美元", "年增 51%～57%；非 GAAP EPS 1.30～1.40 美元"],
+          ["FY2027 全年營收（財測）", "594～631 億美元", "年增 27%～35%，前次財測為 13%～17%"],
+          ["FY2027 非 GAAP EPS（財測）", "5.05～5.35 美元", "自由現金流至少 55 億美元"],
+          ["股東回饋", "新增 50 億美元庫藏股授權", "總額度約 73 億美元；FY2027 目標回饋至少 75% 自由現金流"]],
+   "say": [["AI 伺服器需求", ["雲端與 AI 部門營收 113 億美元、年增 68.6%，其中伺服器 88 億美元、年增 94.7%", "年底 AI 訂單未出貨達 105 億美元", "執行長 Antonio Neri 說採購承諾第三季增加 100%、第四季再增 25%，出貨速度取決於供貨而非需求"]],
+          ["Juniper 整合與網通", ["網通營收 31 億美元、年增 12.3%，營益率 22.1%", "財務長 Marie Myers 表示 HPE 史上最大併購 Juniper 整合順利", "AMD Helios 機櫃方案結合 HPE 運算、液冷與 Juniper 乙太網路交換器"]],
+          ["毛利率與供應鏈", ["記憶體、NAND 等關鍵零組件短缺可能延續到至少 2028 年下半年", "管理層預期 FY2027 毛利率會隨投入成本漲幅高於售價而逐步下滑", "雲端與 AI 部門 FY2027 營益率指引約 14%，低於第四季的 18.4%"]]],
+   "risk": ["記憶體等零組件短缺與漲價，壓縮毛利率並限制出貨", "AI 伺服器毛利率較低，產品組合轉變拉低整體利潤率（報導指為投資人主要爭議）", "財報後股價一度下跌約 11%～13%（報導）"],
+   "src": [["HPE Reports Fiscal 2026 Fourth Quarter Results（Business Wire）", "https://finviz.com/news/426451/hpe-reports-fiscal-2026-fourth-quarter-results"],
+           ["SDxCentral：HPE CEO Antonio Neri pins supply constraint plight through 2028", "https://www.sdxcentral.com/news/hpe-ceo-antonio-neri-pins-supply-constraint-plight-through-2028/"],
+           ["Blocks & Files：HPE customers ravenous for AI servers in its latest quarter", "https://www.blocksandfiles.com/ai-ml/2026/11/24/hpe-customers-ravenous-for-ai-servers-in-its-latest-quarter/5311861"],
+           ["Constellation Research：HPE Q4 shines as AI infrastructure spurs upgrade cycle", "https://www.constellationr.com/insights/news/hpe-q4-shines-ai-infrastructure-spurs-upgrade-cycle"]]
+ }],
+ "tl": [["2026-11", "公布 FY2026 第四季財報，新增 50 億美元庫藏股授權，上修 FY2027 財測"]],
+ "pipe": [["AMD Helios 機櫃方案", "量產", "結合 HPE 運算、液冷與 Juniper 乙太網路 scale-up 交換器，也可單獨賣網通模組給其他廠商", "AI 訂單轉營收速度與供貨情形"]]
+}

@@ -1,0 +1,25 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-29",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "9 月季出口 188 船創新高，全年 EBITDA 財測第三度上調至 87.5～92.5 億美元，季配息調高逾 12%",
+   "sub": "第三季營收約 61.7 億美元、年增約 39%；歸屬淨利約 11.7 億美元、EPS 5.65 美元；合併調整後 EBITDA 19 億美元、可分配現金流 12 億美元",
+   "kp": [["2026 年合併調整後 EBITDA（財測）", "87.5～92.5 億美元", "原本 79～84 億美元；比 2 月初版中位數高 20 億美元"],
+          ["2026 年可分配現金流（財測）", "60.5～65.5 億美元", "公司說每股逾 30 美元"],
+          ["2027 年 LNG 產量初步預估", "5,600 萬～5,800 萬噸", "中位數比 2026 年的 5,300 萬～5,400 萬噸多逾 300 萬噸"],
+          ["季配息", "每股 0.625 美元", "調高逾 12%"]],
+   "say": [["產能與營運", ["CCL Stage 3 第 7 座中型產線 8 月完工，比保證時程提前且未超出預算，總產能增加逾 20%", "本季生產並出口 188 船、684 TBtu，年增約 17%；法說當週創下單日逾 8.33 TBtu 生產紀錄", "8 月出口第 5,000 船 LNG"]],
+           ["擴產計畫", ["CCL 第 8、9 座中型產線（約 500 萬噸）完工率 58.6%，預計 2028 年下半年完工，2027 年產量預估未計入", "Sabine Pass 擴建第一期（逾 600 萬噸）接近最終投資決定，公司預期年底前取得 Sabine 許可", "加上第 8、9 座產線，整體平台規模將朝約 7,500 萬噸發展"]],
+           ["市場與商務", ["本季歐洲 TTF 與亞洲 JKM 均價分別超過每百萬英熱單位 21 與 22 美元", "與 QatarEnergy 簽下最多 400 萬噸、到 2054 年的長期購銷合約", "S&P 將 Corpus Christi Holdings 信評調升至 A−"]]],
+   "risk": ["國際氣價波動影響非長約貨量的獲利，GAAP 淨利受衍生品評價大幅波動", "全球 LNG 新產能陸續上線，可能壓低未來價差（報導）", "擴建工程仰賴主管機關許可與融資條件"],
+   "src": [["Cheniere：Third Quarter 2026 Results, Raises Full Year 2026 Financial Guidance, and Increases Quarterly Dividend by Over 12%", "https://lngir.cheniere.com/news-events/press-releases/detail/349/cheniere-reports-third-quarter-2026-results-raises-full"],
+           ["Fortune：Cheniere Energy (LNG) Q3 2026 Earnings Call Transcript", "https://fortune.com/company/cheniere-energy/earnings/q3-2026/"],
+           ["Cheniere：Positive Final Investment Decision on the First Phase of the SPL Expansion Project", "https://lngir.cheniere.com/news-events/press-releases/detail/354/cheniere-announces-positive-final-investment-decision-on"],
+           ["TradingView（Zacks）：Cheniere Q3 Earnings Call Highlights Higher Guidance and LNG Demand", "https://www.tradingview.com/news/zacks:86f1e2675094b:0-cheniere-q3-earnings-call-highlights-higher-guidance-and-lng-demand/"]]
+ }],
+ "tl": [["2026-08", "CCL Stage 3 第 7 座產線完工，Stage 3 全數完成"], ["2026-11", "與 Enel 集團延長並增加長期購銷合約量；發行 12 億美元 2037 年到期公司債"], ["2026-11", "11 月 30 日宣布 Sabine Pass 擴建第一期最終投資決定（新增 650 萬～700 萬噸），並取得 32.5 億美元定期貸款"], ["2026-12", "獲納入 S&P 500 指數，12 月 21 日生效（報導）"]],
+ "pipe": [["CCL 第 8、9 座中型產線", "試產", "約 500 萬噸，9 月底完工率 58.6%", "2028 年下半年完工，公司說有機會提前"],
+          ["Sabine Pass 擴建第一期（Train 7）", "研發", "11 月底通過最終投資決定，新增 650 萬～700 萬噸", "工程進度，公司預期 2030 年代初整體產能增加逾 10%"],
+          ["Corpus Christi 擴建第一期", "研發", "近期簽下近 500 萬噸長約，許可預計 2027 年第三季中取得", "取得許可與最終投資決定"]]
+}

@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-27",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "調整後 EBITDA 22.4 億美元、年增 6%，今年第三度上修全年財測",
+   "sub": "9 月季營收 124.6 億美元、年增 44%，EPS 2.13 美元（含 3.36 億美元一次性非現金稅務利益，約 0.53 美元）；Permian 墨西哥灣沿岸 NGL 量年增 16%",
+   "kp": [["2026 年調整後 EBITDA（財測）", "85～86 億美元", "中位數 85.5 億美元，比上季財測高 2 億美元、比 2 月原始財測高 4.5 億美元"],
+          ["2026 年歸屬母公司 EPS（財測）", "中位數約 6.30 美元", "淨利財測 40.9～42.7 億美元"],
+          ["2026 年資本支出", "約 35 億美元", "主要用於成長型專案與 Brazos 併購後的投資"],
+          ["季配息", "每股 1.07 美元", "年化 4.28 美元"]],
+   "say": [["Brazos 併購與 Apollo 投資", ["以 44.25 億美元收購 Brazos Midstream 的 Permian Midland 盆地集輸與處理資產，預估今年貢獻約 7,500 萬美元", "Apollo 旗下基金投資 90 億美元取得新控股公司無表決權少數權益，其中約 50 億美元用於還債", "9 月清償近 55 億美元債務本金，S&P 與 Fitch 將信評調升到 BBB+"]],
+          ["Medford 分餾廠", ["Medford 一期預計 12 月中投入營運", "上線前進料超過分餾產能，公司先累積未分餾 NGL 庫存", "相關收費型獲利預計主要在 2027 年第一季認列，2027 年初可望滿載"]],
+          ["2027 年展望", ["公司預期 2027 年獲利成長，來自 Brazos 全年貢獻、新完工專案與商業優化", "正式 2027 年財測將在 2 月公布第四季財報時提出", "財務長 Walt Hulse 預期槓桿幾年內降到 3 倍以下，3.5 倍是目標區間上限"]]],
+   "risk": ["NGL 部門調整後 EBITDA 7.18 億美元、年減，分餾產能不足時需累積庫存", "Apollo 少數權益每年要付出報酬（前 9 年 IRR 上限 7%），會分走部分獲利", "本季 EPS 含一次性稅務利益，不會持續"],
+   "src": [["ONEOK 8-K：Third-Quarter 2026 Earnings Release", "https://www.sec.gov/Archives/edgar/data/0001039684/000103968426000036/okeq32026earningsrelease.htm"],
+           ["Morningstar／GlobeNewswire：ONEOK Closes $9 Billion Minority Equity Investment with Apollo", "https://www.morningstar.com/news/globe-newswire/9824830/oneok-closes-9-billion-minority-equity-investment-with-apollo"],
+           ["RBN Energy：Q3 2026 Earnings Calls – ONEOK Flexes Midland Muscle", "https://rbnenergy.com/daily-posts/analyst-insight/q3-2026-earnings-calls-oneok-flexes-midland-muscle"]]
+ }],
+ "tl": [["2026-08", "宣布以 44.25 億美元收購 Brazos Midstream Permian Midland 盆地資產，並引進 Apollo 90 億美元少數股權投資"],
+        ["2026-09", "Apollo 投資完成交割，清償近 55 億美元債務，信評調升到 BBB+"],
+        ["2026-12", "Medford 分餾廠一期預計 12 月中投入營運"]],
+ "pipe": [["Medford 分餾廠一期", "試產", "預計 2026 年 12 月中投入營運，上線前先累積 NGL 庫存", "2027 年第一季收費型獲利認列與滿載情形"]]
+}

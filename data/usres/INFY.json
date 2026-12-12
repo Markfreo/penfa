@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-23",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "AI 營收季增 29%、占比升到 10.5%，但全年固定匯率營收成長財測下修到 1%～2%",
+   "sub": "FY27 第二季（2026 年 7～9 月）營收 51.45 億美元、固定匯率年增 1.5%、季增 1.2%，營益率 21.0%，稅後淨利 7,823 億盧比（7,823 crore）年增 6.2%，每股盈餘 19.32 盧比",
+   "kp": [["FY27 營收成長財測", "固定匯率 1%～2%", "原為 1.5%～3%"],
+          ["FY27 營益率財測", "20%～22%", "維持不變"],
+          ["大型合約總價值（TCV）", "52 億美元", "62% 為全新合約，上季 36 億美元"],
+          ["自由現金流", "9.28 億美元", "為淨利的 113.3%"]],
+   "say": [["AI 業務", ["AI 營收季增 29%，占總營收 10.5%（上季 8.2%）", "執行長 Salil Parekh 說 Infosys 仍是大客戶首選的 AI 策略與導入夥伴"]],
+           ["接單與合約", ["拿下一筆與大型跨國公司、為期 7 年、金額超過 20 億美元的全新合約，另有一筆 10 億美元續約", "與 Crocs 簽下 10 年策略合作合約"]],
+           ["獲利與人力", ["財務長 Jayesh Sanghrajka 說靠成本與營運效率措施（Project Maximus）在波動中維持營益率", "本季淨增 4,480 名員工、總數 332,542 人，FY27 仍目標招募約 2 萬名新鮮人；過去 12 個月自願離職率降到 12.7%"]]],
+   "risk": ["全年營收成長財測下修，製造、零售、高科技等產業營收年減（報導）", "法人看法：客戶可能延後傳統 IT 專案，AI 提升效率也可能壓低既有服務價格（報導）", "以盧比計價的淨利受匯率影響，美元口徑成長遠低於盧比口徑"],
+   "src": [["CRN Asia：Infosys 第二季財報與執行長說法", "https://www.crnasia.com/india/news/2026/infosys-q2-earnings-we-remain-the-preferred-ai-strategy-and-deployment-partner-for-our-top-clients-ceo-says"],
+           ["INDmoney：Infosys FY27 第二季 AI 成長與財測下修", "https://www.indmoney.com/blog/stocks/infosys-q2-results-fy27-ai-growth-profit-and-guidance-cut"],
+           ["Dataquest：AI 營收大增但成長展望轉弱", "https://www.dqindia.com/news/infosys-q2-fy27-results-ai-revenue-surges-as-growth-outlook-weakens-12742451"],
+           ["Staffing Industry Analysts：營收小增、下修全年展望", "https://www.staffingindustry.com/news/global-daily-news/infosys-q2-revenue-edges-up-but-trims-full-year-revenue-outlook"]]
+ }],
+ "tl": [["2026-10", "下修 FY27 營收成長財測至 1%～2%；宣布每股 26 盧比期中股利，年增 13%"]],
+ "pipe": []
+}

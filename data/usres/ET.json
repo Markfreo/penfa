@@ -1,0 +1,25 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-03",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "9 月季調整後 EBITDA 50.3 億美元、年增 31%，全年財測上調至 197～199 億美元",
+   "sub": "第三季營收約 371 億美元、年增約 86%；歸屬合夥人淨利 12.1 億美元、每單位淨利 0.33 美元；可分配現金流 25.2 億美元、年增 33%",
+   "kp": [["2026 年調整後 EBITDA（財測）", "197～199 億美元", "原本 188～191 億美元，中位數上調 8.5 億美元"],
+          ["2026 年成長資本支出", "54～56 億美元", "不含 Sunoco 與 USA Compression"],
+          ["2027 年成長資本支出", "約 70 億美元", "高於 2026 年的 54～56 億美元"],
+          ["季配息", "每單位 0.3425 美元", "年增逾 3%，連續第 20 次調高"]],
+   "say": [["各事業成長與市場機會", ["NGL 與成品油事業 EBITDA 約 12 億美元，Nederland、Marcus Hook 出口與 Mont Belvieu 分餾量增加", "NGL 價差擴大與波動加大，行銷毛利增加約 1.77 億美元", "財務長 Dylan Bramhall 說 2026 年整體套利（optimization）收益約 15 億美元，一般規劃只抓 2～4 億美元"]],
+           ["新專案與併購", ["宣布以約 26.25 億美元（現金加 ET 單位）收購 Vaquero Midstream，擴大二疊紀天然氣收集處理網路", "Mont Belvieu 第 10 座分餾廠（Frac X）通過最終投資決定，Nederland 乙烷出口擴建上調至每日約 30 萬桶", "South Mississippi 管線（215 英里、36 吋）通過最終投資決定，ET 持股 51%；Mustang Draw II 處理廠 10 月啟用"]],
+           ["電廠與資料中心需求", ["2025 年初以來已和超大型雲端業者、資料中心與電廠簽下逾每日 950 萬 MMBtu 天然氣合約", "資料中心相關專案以投資等級客戶、母公司保證等方式控管信用風險", "Desert Southwest 管線專案進度順利"]]],
+   "risk": ["本季部分獲利來自價差與波動帶來的套利，屬一次性；約 1 億美元原油市場利得將在第四季被衍生品損失抵銷", "未實現商品避險損失 2.76 億美元，商品價格波動影響 GAAP 獲利", "2027 年資本支出增至約 70 億美元，負債與執行風險上升"],
+   "src": [["Energy Transfer：Energy Transfer Reports Third Quarter 2026 Results", "https://ir.energytransfer.com/news-releases/news-release-details/energy-transfer-reports-third-quarter-2026-results"],
+           ["TradingView（MarketBeat）：Energy Transfer Q3 Earnings Call Highlights", "https://fr.tradingview.com/news/marketbeat:3f2163f26094b:0-energy-transfer-q3-earnings-call-highlights/"],
+           ["Yahoo Finance：Energy Transfer LP (ET) Q3 FY2026 earnings call transcript", "https://finance.yahoo.com/quote/ET/earnings/ET-Q3-2026-earnings_call-723811.html"],
+           ["Energy Transfer：Energy Transfer Completes Acquisition of Vaquero Midstream", "https://ir.energytransfer.com/news-releases/news-release-details/energy-transfer-completes-acquisition-vaquero-midstream"]]
+ }],
+ "tl": [["2026-10", "宣布以約 26.25 億美元收購 Vaquero Midstream"], ["2026-10", "South Mississippi 管線與 Mont Belvieu 第 10 座分餾廠通過最終投資決定"], ["2026-11", "11 月 19 日完成收購 Vaquero Midstream"]],
+ "pipe": [["Desert Southwest 天然氣管線", "試產", "興建中，公司說進度良好", "完工上線時程"],
+          ["Nederland 乙烷出口擴建", "研發", "擴大至每日約 30 萬桶乙烷，另增 5.5 萬桶 LPG 與兩座 NGL 碼頭", "工程進度與出口合約"],
+          ["Mont Belvieu Frac X 分餾廠", "研發", "已通過最終投資決定，承接二疊紀與 Vaquero 增量", "啟用時程"]]
+}

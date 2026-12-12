@@ -1,0 +1,28 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-04",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "固定匯率營收成長 11.2% 優於預期，TMTT 年增 44%，今年第三度上調全年財測",
+   "sub": "2026Q3 營收 17.2 億美元、年增 10.5%（固定匯率 11.2%），GAAP 毛利率 78.5%、調整後 78.7%，GAAP EPS 0.53 美元、調整後 EPS 0.80 美元（年增 19%）",
+   "kp": [["第四季營收財測", "16.7～17.5 億美元", "調整後 EPS 0.61～0.69 美元"],
+          ["2026 全年財測", "營收成長約 11.5%、調整後 EPS 2.97～3.05 美元", "營收原 10%～11%；TAVR 成長上調至 9.0%～9.5%"],
+          ["2026 TMTT 營收財測", "7.8～7.9 億美元", "原 7.6～7.8 億美元"],
+          ["2027 財測（12/4 投資人會議）", "營收 71.5～75.5 億美元、調整後 EPS 3.35～3.45 美元", "固定匯率成長 8.5%～10.5%"]],
+   "say": [["TAVR 主力", ["TAVR 營收 12.4 億美元、年增 8.0%（固定匯率 8.8%）", "本季美國 CMS 公布 TAVR 最終版全國給付規範（NCD），PROGRESS 試驗結果同步刊登於《新英格蘭醫學期刊》", "管理層表示未來 TAVR 成長將更依賴手術量擴大，而非再搶市占（報導）"]],
+           ["TMTT 二尖瓣與三尖瓣", ["TMTT 營收 2.07 億美元、年增 44.0%，EVOQUE 持續強勁成長，經頸靜脈途徑取得美國與歐洲核准", "PASCAL Precision 10 月取得 FDA 核准用於三尖瓣逆流；SAPIEN M3 需求強，RESILIA 組織版本在歐洲上市"]],
+           ["外科與新產品", ["外科營收 2.64 億美元、年增 2.5%，全年維持中個位數成長", "外科左心耳封堵系統 ECLIPTIS 在美國以醫師訓練為主逐步推出", "執行長 Bernard Zovighian 說第三季成長 11.2% 超出預期"]]],
+   "risk": ["本季認列 2.202 億美元無形資產與固定資產減損（來自過去併購的研發中資產），GAAP EPS 僅 0.53 美元", "TAVR 成長轉向依賴手術量，市占提升空間變小（報導）", "併購 JenaValve 遭 FTC 取得初步禁制令，2026 年 1 月放棄交易（報導）"],
+   "src": [["Edwards 第三季財報 8-K（SEC）", "https://www.sec.gov/Archives/edgar/data/0001099800/000109980026000053/ex-991q32026.htm"],
+           ["Edwards 第三季法說會逐字稿", "https://s27.q4cdn.com/788244549/files/content_files/EW-Q3-2026-Earnings-Call-Transcript.pdf"],
+           ["MedTech Dive：TAVR 強勁，Edwards 上調營收財測", "https://www.medtechdive.com/news/edwards-bumps-up-sales-forecast-on-tavr-strength-in-q3/873876/"],
+           ["Edwards 2026 年度投資人會議新聞稿", "https://s27.q4cdn.com/788244549/files/doc_news/Edwards-Lifesciences-Outlines-Strategy-to-Advance-Structural-Heart-Patient-Care-at-Annual-Investor-Conference-2026.pdf"]]
+ }],
+ "tl": [["2026-12", "12 月 4 日投資人會議公布 2027 年財測，並以 2028 年起平均每年營收成長約 10% 為目標"],
+        ["2026-09", "今年以來買回約 7 億美元庫藏股，授權餘額約 13 億美元"],
+        ["2026-06", "ECLIPTIS 左心耳封堵系統取得 FDA 許可（報導）"],
+        ["2026-01", "法院核准 FTC 初步禁制令，放棄併購 JenaValve（報導）"]],
+ "pipe": [["TAVR 中度主動脈瓣狹窄適應症", "驗證", "PROGRESS 試驗結果已發表", "預計 2027 年取得美國核准"],
+          ["SAPIEN 3 Ultra RESILIA＋Commander RS", "驗證", "新一代 TAVR 瓣膜與輸送系統", "預計 2027 年取得美國核准"],
+          ["PASCAL Precision 三尖瓣", "量產", "10 月取得 FDA 核准用於三尖瓣逆流", "美國推出後對 TMTT 成長的貢獻"]]
+}

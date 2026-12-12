@@ -1,0 +1,25 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-28",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "9 月季營收 43.1 億美元、年增 61%，有機訂單年增逾 100%，全年財測全面上調",
+   "sub": "有機營收成長 55%、併購貢獻約 6%；毛利率約 38.1%，調整後營益率 25.2%；GAAP EPS 1.95 美元（年增 91%）、調整後 EPS 2.21 美元（年增 78%）",
+   "kp": [["2026 年營收（財測）", "144.5～148.5 億美元", "中位數 146.5 億美元，比 7 月財測上調 6.5 億美元"],
+          ["2026 年調整後 EPS（財測）", "7.10～7.20 美元", "年增 69%～71%，上調 0.45 美元"],
+          ["第四季營收（財測）", "43.1～45.1 億美元", "有機成長 49%～51%；調整後 EPS 2.22～2.28 美元"],
+          ["2026 年調整後自由現金流", "26～28 億美元", "第三季末流動性 62 億美元、維持淨現金"]],
+   "say": [["訂單與需求", ["公司不揭露訂單金額，但說第三季有機訂單年增超過 100%，且建立在上半年強勁訂單之上", "EMEA 案源年增約一倍，亞太有機訂單大幅成長", "確定訂單通常提供 12～18 個月出貨能見度（報導）"]],
+           ["各區營收", ["美洲營收約 30 億美元、年增 75%（有機 66%）", "亞太年增 50%（有機 48%）", "EMEA 營收 5.45 億美元、年增 23%（有機 19%）"]],
+           ["產品與併購布局", ["法說前一天（10 月 27 日）完成以約 14.5 億美元現金收購 UtilityInnovation Group，切入微電網控制與表後供電，另有最高 11.5 億美元業績對賭款", "推出 800 VDC 直流供電產品線，因應 AI 伺服器用電密度上升（報導）", "持續擴大液冷產品，NVIDIA 法說提到與 Vertiv 合作 DSX POD 模組化 AI 工廠設計（報導）"]]],
+   "risk": ["營收高度依賴 AI 資料中心投資，雲端業者資本支出放緩會直接影響訂單", "公司不揭露訂單數字，外界較難追蹤需求變化（報導）", "關稅與全球貿易衝突影響成本，快速擴產帶來執行壓力"],
+   "src": [["Vertiv：Third Quarter 2026 with Net Sales Growth of 61%, Raises Full Year 2026 Guidance", "https://investors.vertiv.com/news/news-details/2026/Vertiv-Reports-Strong-Third-Quarter-2026-with-Net-Sales-Growth-of-61-Organic-Orders-Growth-over-100-and-Diluted-EPS-Growth-of-91-Adjusted-Diluted-EPS-Growth-of-78-Raises-Full-Year-2026-Guidance-Across-All-Key-Metrics/default.aspx"],
+           ["Investing.com：Earnings call transcript: Vertiv tops Q3 2026 estimates and raises outlook", "https://www.investing.com/news/transcripts/earnings-call-transcript-vertiv-tops-q3-2026-estimates-and-raises-outlook-93CH-4980196"],
+           ["Vertiv：Vertiv completes acquisition of UtilityInnovation Group", "https://www.vertiv.com/en-us/about/news-and-events/corporate-news/2026/vertiv-completes-acquisition-of-utilityinnovation-group/"],
+           ["Inside Deep Tech：Vertiv: 800 VDC, Liquid Cooling, UIG Deal and Limits", "https://www.insidedeeptech.com/vertiv-800-vdc-liquid-cooling-uig-deal-full-guide/"]]
+ }],
+ "tl": [["2026-10", "完成以約 14.5 億美元收購 UtilityInnovation Group（微電網與表後供電）"], ["2026-10", "第三季財報後全面上調 2026 年財測"], ["2026-12", "在阿聯酋 Ras Al Khaimah 啟用第二座製造廠（報導）"]],
+ "pipe": [["800 VDC 直流供電產品線", "驗證", "因應下一代 AI 機櫃高功率需求推出（報導）", "客戶導入與出貨時程"],
+          ["液冷（CDU 等）方案", "量產", "高密度液冷訂單帶動成長（報導）", "下一代 GPU 平台採用進度"],
+          ["UIG 微電網與表後供電", "量產", "已併入，預估約為 UIG 2027 年 EBITDA 的 13 倍", "業績對賭目標與整合綜效"]]
+}
