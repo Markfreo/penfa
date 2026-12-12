@@ -810,7 +810,7 @@ function renderInd(k){const s=ST[k],etf=isETF(k),grp=groups(k).filter((g,i,a)=>a
  const ck=d&&d.ck||pf&&pf.checked;
  $('#i-card').innerHTML=`<div class="icard"><div class="ihd ${lv}"><div><h3>${link}</h3>${sub}</div><span class="rel ${lv}">${rl}</span></div>${b}</div>`+(ck?`<p class="note">整理於 ${esc(ck)}，來源為公開新聞、法說會與財報。</p>`:'');
  $('#i-ph').textContent=`同族群比較・${g.name}`;
- if(!(k in DEEP)){DEEP[k]=null;loadDeepL().then(()=>{if(deepL.has(k))getJ(`data/deep/${k}.json`).then(j=>{if(j){DEEP[k]=j;if(cur===k)renderInd(k)}})})}}
+ if(s.us)loadRes(k);else if(!(k in DEEP)){DEEP[k]=null;loadDeepL().then(()=>{if(deepL.has(k))getJ(`data/deep/${k}.json`).then(j=>{if(j){DEEP[k]=j;if(cur===k)renderInd(k)}})})}}
 $('#i-ch').addEventListener('click',e=>{const b=e.target.closest('[data-pt]');if(b){peerT=b.dataset.pt;renderAnalysis(cur)}});
 $('#s-peer').addEventListener('click',e=>{const t=e.target.closest('[data-k]');if(t&&t.dataset.k!==cur)location.hash=(ST[t.dataset.k].us?'us-':'stock-')+t.dataset.k});
 smP.then(sm=>{if(sm){$('#ai-box').hidden=false;$('#ai-none').hidden=true}});
@@ -1421,7 +1421,13 @@ new ResizeObserver(()=>{if(tab==='chip')for(const id in FC)if(id[0]==='c'&&FC[id
 /* research tab */
 const RES={},RS={sub:'call',ci:0,trk:false,intro:false};let resL=null,resP=null;
 const loadResL=()=>resP||(resP=getJ('data/res/_list.json').then(j=>resL=new Set(Array.isArray(j)?j:[])));
-function loadRes(k){if(k in RES)return;RES[k]='p';loadResL().then(()=>{if(!resL.has(k)){RES[k]=null;if(cur===k&&tab==='res')renderRes();return}getJ(`data/res/${k}.json`).then(j=>{RES[k]=j;if(cur===k&&tab==='res')renderRes()})});
+let uResL=null,uDeepL=null,uLP=null;
+// 美股研究：data/usres（法說解析）、data/usdeep（深度圖解），各自有 _list.json
+function loadUsRes(k){if(k in RES)return;RES[k]='p';
+ uLP=uLP||Promise.all([getJ('data/usres/_list.json'),getJ('data/usdeep/_list.json')]).then(([a,b])=>{uResL=new Set(Array.isArray(a)?a:[]);uDeepL=new Set(Array.isArray(b)?b:[])});
+ uLP.then(()=>Promise.all([uResL.has(k)?getJ(`data/usres/${k}.json`):null,uDeepL.has(k)?getJ(`data/usdeep/${k}.json`):null])).then(([r,d])=>{RES[k]=r;DEEP[k]=d||null;if(cur!==k)return;if(tab==='res')renderRes();if(tab==='ind')renderInd(k)})}
+const usUnit=h=>h.replace(/（億元）/g,'（億美元）').replace(/（元）/g,'（美元）').replace(/ 億</g,' 億美元<').replace(/ 元</g,' 美元<').replace(/ 元(?=[^<]*<\/)/g,' 美元').replace(/FinMind 整理/g,'美國證管會 SEC');
+function loadRes(k){if(ST[k]&&ST[k].us)return loadUsRes(k);if(k in RES)return;RES[k]='p';loadResL().then(()=>{if(!resL.has(k)){RES[k]=null;if(cur===k&&tab==='res')renderRes();return}getJ(`data/res/${k}.json`).then(j=>{RES[k]=j;if(cur===k&&tab==='res')renderRes()})});
  if(!(k in DEEP)){DEEP[k]=null;loadDeepL().then(()=>{if(deepL.has(k))getJ(`data/deep/${k}.json`).then(j=>{if(j){DEEP[k]=j;if(cur===k&&tab==='res')renderRes()}})})}}
 const qLab=d=>`${d.slice(0,4)}Q${Math.ceil(+d.slice(5,7)/3)}`,qZh=d=>`${d.slice(0,4)} 年第${'一二三四'[Math.ceil(+d.slice(5,7)/3)-1]}季`;
 const pctS=(v,d=1)=>v==null||!isFinite(v)?'—':(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(d)+'%',ppS=v=>v==null||!isFinite(v)?'—':(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(2)+' 個百分點';
@@ -1479,22 +1485,22 @@ function deepCards(k,R){const dp=DEEP[k],d=dp&&(dp._||dp[Object.keys(dp)[0]]),Q=
  cards.push(['資料來源',`<p class="rnote">公司定位、產品、客戶與優劣勢取自產業分頁的查證整理（${esc(d.ck||'')}）；財務數字取自公司財報；時間軸與產品線取自法說會報導。不構成投資建議。</p>`]);
  const n=cards.length;return cards.map(([t,b],j)=>rCard(j+1,n,'深度圖解',t?esc(t):'',b,j?'':'rcover')).join('')}
 function kLab(c){const k=c.k||'法說會';return k==='報導整理'?'財報報導整理':k+'解析'}
-function renderRes(){const k=cur,box=$('#r-body');if(!k||!box)return;loadRes(k);
+function renderRes(){const k=cur,box=$('#r-body');if(!k||!box)return;loadRes(k);const U=h=>ST[k].us?usUnit(h):h;
  $$('#r-sub button').forEach(b=>b.setAttribute('aria-selected',b.dataset.r===RS.sub));
  $('#r-intro').innerHTML=RS.sub==='call'?`<b>本站整理：法說解析</b><p${RS.intro?'':' class="clamp"'}>由本站整理的法人說明會解析。財務數字取自公司財報，公司說法取自法說會的公開報導並附上出處與日期；若找不到法說會，則以財報報導整理並標明；不含買賣評等或目標價。</p><button class="lnk" id="r-more">${RS.intro?'收合 ▲':'展開 ▼'}</button>`:
   `<b>本站整理：深度圖解</b><p${RS.intro?'':' class="clamp"'}>這家公司做什麼、賣給誰、技術在哪、近幾季獲利能力，以及擴產和新產品走到哪一步。內容取自產業分頁的查證整理、財報與法說會報導，每段標註出處。</p><button class="lnk" id="r-more">${RS.intro?'收合 ▲':'展開 ▼'}</button>`;
  $('#r-more').onclick=()=>{RS.intro=!RS.intro;renderRes()};
  const R=RES[k];
- if(R==='p'||(DEEP[k]===null&&deepL==null)){box.innerHTML='<p class="mut" style="margin-top:20px">載入中…</p>';$('#r-pick').innerHTML='';return}
- if(RS.sub==='deep'){$('#r-pick').innerHTML='';const h=deepCards(k,R);box.innerHTML=h||`<p class="mut rnone">${isETF(k)?'ETF 沒有公司深度圖解。':(ST[k].us?'美股的深度圖解還沒做，目前只涵蓋台股題材裡的 125 家公司。':'這家公司的深度圖解還沒做，目前先涵蓋題材裡的 125 家公司。')}</p>`;return}
+ if(R==='p'||(!ST[k].us&&DEEP[k]===null&&deepL==null)){box.innerHTML='<p class="mut" style="margin-top:20px">載入中…</p>';$('#r-pick').innerHTML='';return}
+ if(RS.sub==='deep'){$('#r-pick').innerHTML='';const h=U(deepCards(k,R));box.innerHTML=h||`<p class="mut rnone">${isETF(k)?'ETF 沒有公司深度圖解。':(ST[k].us?'這家美股公司的深度圖解還沒做，正在依市值大小一家一家補上。':'這家公司的深度圖解還沒做，目前先涵蓋題材裡的 125 家公司。')}</p>`;return}
  if(R&&R.nf){$('#r-pick').innerHTML='';box.innerHTML='<p class="mut rnone">查不到這家公司最近一季法說會的公開報導。</p>';return}
- if(!R||!R.calls||!R.calls.length){$('#r-pick').innerHTML='';box.innerHTML=`<p class="mut rnone">${isETF(k)?'ETF 沒有法說會。':(ST[k].us?'美股的法說會解析還沒做，目前只涵蓋台股題材裡的 125 家公司。':'這家公司的法說會解析還沒做，目前先涵蓋題材裡的 125 家公司。')}</p>`;return}
+ if(!R||!R.calls||!R.calls.length){$('#r-pick').innerHTML='';box.innerHTML=`<p class="mut rnone">${isETF(k)?'ETF 沒有法說會。':(ST[k].us?'這家美股公司的法說會解析還沒做，正在依市值大小一家一家補上。':'這家公司的法說會解析還沒做，目前先涵蓋題材裡的 125 家公司。')}</p>`;return}
  RS.ci=Math.min(RS.ci,R.calls.length-1);
  $('#r-pick').innerHTML=`<div class="mchips">${R.calls.map((c,j)=>`<button data-ci="${j}" aria-pressed="${!RS.trk&&j===RS.ci}">${c.d.replace(/-/g,'/')}</button>`).join('')}</div><button class="tg rtrkb" id="r-trk" aria-pressed="${RS.trk}">📈 季度軌跡</button>`;
  $$('#r-pick [data-ci]').forEach(b=>b.onclick=()=>{RS.ci=+b.dataset.ci;RS.trk=false;renderRes()});
  $('#r-trk').onclick=()=>{RS.trk=!RS.trk;renderRes()};
- if(RS.trk){box.innerHTML=trackHTML(k,R);$('#r-trk-x').onclick=()=>{RS.trk=false;renderRes()};return}
- box.innerHTML=callCards(k,R.calls[RS.ci],R.calls[RS.ci+1])}
+ if(RS.trk){box.innerHTML=U(trackHTML(k,R));$('#r-trk-x').onclick=()=>{RS.trk=false;renderRes()};return}
+ box.innerHTML=U(callCards(k,R.calls[RS.ci],R.calls[RS.ci+1]))}
 $('#r-sub').onclick=e=>{const b=e.target.closest('[data-r]');if(b){RS.sub=b.dataset.r;RS.trk=false;RS.intro=false;renderRes()}};
 /* news tab */
 const NEWS={};let NH=[];try{NH=JSON.parse(localStorage.getItem('penfa-news-hide')||'[]')}catch(e){}
