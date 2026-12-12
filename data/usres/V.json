@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-27",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "會計年度第四季淨營收 121 億美元、年增 13%，全年營收創新高 460 億美元；預告 2027 年營收低雙位數成長",
+   "sub": "淨營收 121 億美元（年增 13%）、淨利 60 億美元、EPS 3.19 美元（調整後 3.48 美元，年增 17%）；全年淨營收約 460 億美元、年增 15%",
+   "kp": [["2027 會計年度淨營收成長", "低雙位數 %", "公司說第二季會是成長最低點，假設總經大致穩定"],
+          ["2027 會計年度調整後 EPS 成長", "低雙位數到 13～14% 左右", "法說會提供（報導）"],
+          ["加值服務營收成長", "固定匯率約 20%～25%", "2027 會計年度預估（報導）"],
+          ["季度股息", "每股 0.78 美元", "調高約 16%"]],
+   "say": [["交易量", ["跨境交易量（不含歐洲境內）年增 14%", "處理交易筆數 742 億筆、年增 10%", "執行長 Ryan McInerney 說 2026 會計年度是里程碑的一年，淨營收創 460 億美元新高"]],
+           ["營收組成", ["服務營收 52.6 億美元、年增 14%；國際交易營收 41.2 億美元、年增 8%", "其他營收（顧問、行銷等）16.5 億美元、年增 40%", "給發卡銀行的客戶獎勵金 51.2 億美元、年增 21%，成長快於營收"]],
+           ["資本運用與併購", ["第四季買回庫藏股約 40 億美元，全年買回約 205 億美元（報導）", "以 24 億美元現金收購行為生物辨識防詐公司 BioCatch，McInerney 說「信任」是 Visa 下一個成長方向", "第四季認列美國商家訴訟費用 4.69 億美元、存入託管帳戶 4.05 億美元"]]],
+   "risk": ["客戶獎勵金年增 21%，侵蝕營收成長；法人認為財測可能讓部分投資人失望", "美國商家交換費訴訟持續需提撥費用", "總體經濟與跨境旅遊變化"],
+   "src": [["Visa Fiscal Fourth Quarter and Full-Year 2026 Financial Results", "https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22876.html"],
+           ["Finsee：Visa (V) Q4 2026 earnings review", "https://finsee.ai/earnings/v/2026/q4/en/"],
+           ["Business Today：Visa posts record US$46 billion revenue for fiscal 2026", "https://www.businesstoday.com.my/2026/10/28/visa-posts-record-us46-billion-revenue-for-fiscal-2026/"],
+           ["Finance Magnates：Visa Completes $2.4 Billion BioCatch Deal", "https://financemagnates.com/fintech/payments/visa-completes-24-billion-biocatch-deal-to-fight-ai-fraud"]]
+ }],
+ "tl": [["2026-12", "完成以 24 億美元現金收購 BioCatch，早於原定 2027 會計年度第二季（報導）"],
+        ["2026-10", "季度股息調高約 16% 至每股 0.78 美元"],
+        ["2026-08", "宣布收購防詐公司 BioCatch（報導）"]]
+}

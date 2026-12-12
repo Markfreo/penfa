@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-04",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "9 月季營收 103 億美元、年減 8%，手機晶片大減 26%，資料中心喊出 FY2027 營收 50 億美元",
+   "sub": "FY2026 第四季營收 103.2 億美元、年減 8.4%，毛利率約 50.7%，GAAP EPS 1.17 美元、非 GAAP EPS 2.17 美元；汽車營收約 20 億美元創新高",
+   "kp": [["12 月季營收（財測）", "104～112 億美元", "QCT（晶片）90～96 億美元、QTL（授權）13～15 億美元"],
+          ["12 月季非 GAAP EPS（財測）", "2.15～2.35 美元", "低於市場預期約 2.37 美元（報導）"],
+          ["FY2027 資料中心營收目標", "50 億美元", "12 月季起逾 6.5 億美元，FY2027 底年化 70 億美元；FY2029 目標每年超過 150 億美元"],
+          ["12 月季 QCT 稅前利潤率（財測）", "20～22%", "9 月季為 24%，資料中心投入拉低約 3 個百分點"]],
+   "say": [["手機業務", ["手機晶片營收 51.4 億美元、年減 26%", "管理層預期 2027 年全球手機出貨持平到小幅下滑", "記憶體價格上漲墊高手機成本；逐步不再供應 Apple 數據機仍是逆風（報導）"]],
+          ["多元化成長", ["汽車與物聯網合計營收 38.8 億美元、年增 36%，汽車單季約 20 億美元創新高", "FY2026 底汽車營收年化規模約 80 億美元", "公司預估非手機營收年增超過 60%"]],
+          ["資料中心", ["執行長 Cristiano Amon 表示資料中心 FY2027 營收可達 50 億美元，首波營收來自兩家客戶", "管理層形容成長受限於供貨而非需求", "Amon 強調 AI 的關鍵是以最低功耗產生最多 token"]]],
+   "risk": ["手機市場疲弱與記憶體成本上升，手機晶片營收持續下滑", "Apple 數據機訂單流失", "資料中心先期投入壓低利潤率，放量受供貨限制"],
+   "src": [["Qualcomm 8-K：FY2026 第四季財報（Longbridge 摘要）", "https://longbridge.com/news/304333852"],
+           ["Zacks：QCOM Q4 Earnings Beat Estimates on Robust Automotive Growth", "https://zacks.com/stock/news/3024519/qcom-q4-earnings-beat-estimates-on-robust-automotive-growth"],
+           ["Futurum：Qualcomm Q4 FY 2026: Custom Silicon Drives Non-Handset Expansion", "https://futurumgroup.com/insights/qualcomm-q4-fy-2026-custom-silicon-drives-non-handset-expansion/"],
+           ["Constellation Research：Qualcomm's diversification push comes into view for Q4", "https://www.constellationr.com/insights/news/qualcomms-diversification-push-comes-view-q4"]]
+ }],
+ "tl": [["2026-11", "公布 FY2026 第四季財報，FY2026 全年營收約 431 億美元；宣示 FY2027 資料中心營收 50 億美元"]],
+ "pipe": [["資料中心 AI 晶片", "量產", "12 月季營收逾 6.5 億美元，首波來自兩家客戶，受供貨限制", "FY2027 能否達 50 億美元與客戶名單"],
+          ["汽車晶片（Snapdragon Digital Chassis）", "量產", "單季約 20 億美元創新高，年化規模約 80 億美元", "汽車營收成長延續性"]]
+}

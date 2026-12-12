@@ -1,0 +1,25 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-13",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第三季淨利 52 億美元、年增 40%，ROTCE 11.5%，上調全年報酬率目標到 11% 以上",
+   "sub": "營收 238 億美元（年增 8%，十年來最佳第三季）、淨利 52 億美元、EPS 2.85 美元；效率比率 58.5%、CET1 比率 12.8%",
+   "kp": [["2026 年 ROTCE 目標", "11% 以上", "原為 10%～11%"],
+          ["2026 年淨利息收入（不含交易業務）", "成長約 6% 中高段", "原為 5%～6%"],
+          ["2026 年效率比率", "低於 60%", "原為約 60%"],
+          ["第四季交易業務營收", "季減約 20% 或略多", "季節性因素"]],
+   "say": [["獲利來源", ["服務（Services）營收 66 億美元、年增 15%，淨利 26 億美元，ROTCE 31.2%", "財富管理營收 33 億美元、年增 15%，淨利年增 93%", "美國信用卡營收 47 億美元持平，淨利年減 8%"]],
+           ["經營環境與費用", ["執行長 Jane Fraser 說第三季景氣略為轉弱，但仍會超越原訂報酬率目標並提前投入投資", "約 5 億美元投資與資遣支出移到 2026 年下半年，今年資遣費已超過 10 億美元", "財務長 Gonzalo Luchetti 出於審慎，預估第四季報酬率降到高個位數"]],
+           ["資本運用與 Banamex", ["第三季買回庫藏股 30 億美元，今年累計 133 億美元；300 億美元多年期回購計畫進行中", "季度股息調高 12%", "已出售 Banamex 共 49% 股權，預計 2027 年初不再併表，之後視市場與監管條件辦理 IPO"]]],
+   "risk": ["Banamex 不再併表時預計認列約 90 億美元累積換算調整損失（不影響監管資本）", "總體經濟轉弱使信用損失準備增提，本季提存 26 億美元", "第四季交易業務季節性下滑，庫藏股買回速度放慢"],
+   "src": [["Money365：Citigroup Q3 2026 Earnings: EPS Beat, RoTCE Target Raised", "https://www.money365.market/articles/citigroup-q3-2026-earnings-analysis"],
+           ["Vested Finance：Citigroup Q3 2026 results: Net income rises 40% as revenue grows 8%", "https://vestedfinance.com/blog/us-stocks/citigroup-q3-earnings-2026/"],
+           ["Fortune：Citigroup (C) Q3 2026 Earnings Call Transcript", "https://fortune.com/company/citigroup/earnings/q3-2026/"],
+           ["Bloomberg Government：Citi Plans for Banamex IPO", "https://news.bgov.com/capital-markets/citi-plans-for-banamex-ipo-as-chico-pardos-sons-tout-turnaround"]]
+ }],
+ "tl": [["2026-10", "Banamex 再出售 1.4% 股權，累計出售 49%；預計 2027 年初不再併表"],
+        ["2026-05", "董事會通過 300 億美元多年期庫藏股買回計畫（報導）"],
+        ["2026-03", "Gonzalo Luchetti 接任財務長"]],
+ "pipe": [["Banamex 分拆上市", "驗證", "已出售 49% 股權，IPO 日期未定", "2027 年初不再併表與 IPO 時程"]]
+}

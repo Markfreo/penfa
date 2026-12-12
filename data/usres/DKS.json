@@ -1,0 +1,25 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-24",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "10 月季營收 51.3 億美元、年增 23%，Dick's 本業同店銷售 +2.6%，Foot Locker 同店轉正，上調全年 EPS 財測",
+   "sub": "FY2026 第三季（2026 年 10 月 31 日止）營收 51.3 億美元、年增約 23%，毛利率約 32.4%，營益率約 4.7%，GAAP EPS 1.87 美元",
+   "kp": [["FY2026 全年 GAAP EPS（財測）", "11.40～12.25 美元", "上調，原為 10.94～11.94 美元"],
+          ["Foot Locker 全年營收（財測）", "74～75 億美元", "維持；預估同店銷售 -2%～持平"],
+          ["Foot Locker 全年營業損失（財測）", "4,000 萬～8,000 萬美元", "維持"],
+          ["Dick's 本業同店銷售", "+2.6%", "去年同期 +5.7%、上一季 +4.9%"]],
+   "say": [["Dick's 本業", ["執行長 Lauren Hobart 表示 10 月天氣偏暖拖累刷毛與外套銷售，但核心業務仍持續搶下市占", "財務長 Navdeep Gupta 表示平均客單價年增 3.7%、交易筆數年減 1.1%", "公司公布 Vuori、Arc'teryx 等品牌進駐 House of Sport 大型店"]],
+          ["Foot Locker 整併", ["Foot Locker 同店銷售（擬制基礎）+0.5%，去年同期為 -4.7%", "北美同店 +1.3%、國際 -1.8%，美國 Foot Locker 品牌同店成長超過 4%", "執行董事長 Ed Stack 表示將在北美、歐洲、澳洲與紐西蘭再關閉表現不佳的 Foot Locker 門市"]],
+          ["展店", ["Stack 表示每家 House of Sport 首年全通路營收仍預估約 3,500 萬美元", "Hobart 表示 Field House 門市首年營收預估約 1,700 萬美元，優於原先預期", "Foot Locker 第四季起納入同店銷售計算"]]],
+   "risk": ["Dick's 本業同店成長放緩，天氣影響季節性商品銷售", "Foot Locker 仍處虧損，國際市場同店下滑，關店與整併成本", "毛利率較去年同期約 33.1% 下滑"],
+   "src": [["DICK'S 8-K：第三季財報新聞稿（SEC）", "https://www.sec.gov/Archives/edgar/data/0001089063/000108906326000039/dks-20261031xex991earnings.htm"],
+           ["DICK'S 3Q26 法說會逐字稿（公司 IR）", "https://s205.q4cdn.com/510074553/files/content_files/3Q26_DKS_Transcript_vF.pdf"],
+           ["Bicycle Retailer：Dick's net sales increase 23% in Q3, Foot Locker shows signs of growth", "https://bicycleretailer.com/industry-news/2026/11/24/dicks-net-sales-increase-23-q3-foot-locker-shows-signs-growth"],
+           ["Shop Eat Surf：Dick's Raises Forecast, Names Vuori, Arc'teryx Among House of Sport Brands", "https://shop-eat-surf-outdoor.com/news/dicks-raises-forecast-names-vuori-arcteryx-among-house-of-sport-brands/625027/"]]
+ }],
+ "tl": [["2026-11", "公布 FY2026 第三季財報，上調全年 GAAP EPS 財測"],
+        ["2026-11", "宣布再關閉北美、歐洲、澳紐表現不佳的 Foot Locker 門市"]],
+ "pipe": [["House of Sport 大型體驗店", "量產", "每家首年全通路營收預估約 3,500 萬美元，新增 Vuori、Arc'teryx 等品牌", "展店數與新店營收"],
+          ["Foot Locker 轉型", "驗證", "同店銷售轉正，美國品牌同店成長超過 4%，持續關閉虧損門市", "第四季納入同店後的表現與虧損收斂"]]
+}

@@ -1,0 +1,25 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-21",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "調整後 EPS 年增 9.7% 至 1.24 美元，再生能源與儲能待建案量達 36.7 GW",
+   "sub": "2026Q3 營收 80.9 億美元，GAAP EPS 2.28 美元（含避險評價利益）、調整後 EPS 1.24 美元",
+   "kp": [["2026 年調整後 EPS 財測", "3.92～4.02 美元", "目標區間高端"],
+          ["長期調整後 EPS 成長", "每年 8% 以上", "以 2025 年 3.71 美元為基準，延伸到 2035 年"],
+          ["FPL 全年資本支出", "約 120 億美元", "第三季約 24 億美元"],
+          ["本季新增待建案量", "3.7 GW", "其中電池儲能 2.4 GW；待建案量合計約 36.7 GW"]],
+   "say": [["兩大事業", ["執行長 John Ketchum 說成長來自 FPL 與 NextEra Energy Resources 兩邊的穩健表現", "FPL 淨利 16.2 億美元、每股 0.77 美元；NEER 調整後淨利 12.5 億美元、每股 0.59 美元"]],
+           ["資料中心與天然氣", ["正與 30 個大型用電（資料中心）園區洽談，年底前預期增加到 40 個", "已簽 3 個聯邦能源園區案（德州 2 個、賓州 1 個），合計約 16.5 GW；與 Chesapeake Utilities 合資 12 億美元南佛州天然氣管線"]],
+           ["核能", ["愛荷華州 Duane Arnold 核電廠最晚 2029 年第一季重啟，美國能源部提供最高 19 億美元貸款", "簽下威斯康辛州 Point Beach 約 1 GW、20 年購電合約，待州公用事業委員會核准"]]],
+   "risk": ["併購 Dominion Energy 需 FERC、核管會與維吉尼亞、北卡、南卡監管機關核准，維吉尼亞監管幕僚建議以現行方案駁回（報導）", "營收 80.9 億美元低於市場預估（報導）；GAAP 獲利受避險評價大幅影響", "資本支出龐大，仰賴利率與融資環境"],
+   "src": [["Securities.io：NextEra 第三季調整後 EPS 增 9.7%、待建案量 36.7 GW", "https://www.securities.io/nextera-energy-q3-adjusted-eps-rises-9-7-as-backlog-reaches-36-7-gw/"],
+           ["24/7 Wall St.：NextEra 第三季 EPS 優於預期、Dominion 併購進展", "https://247wallst.com/cards/nextera-energy-q3-2026-earnings-nee-01m5f4gwr48rwk2zjpkchrhsz5"],
+           ["Utility Dive：美國司法部結束 NextEra／Dominion 反壟斷調查", "https://www.utilitydive.com/news/doj-closes-nextera-dominion-antitrust-probe-as-state-hearings-continue/875489/"]]
+ }],
+ "tl": [["2026-11", "維吉尼亞州公司委員會 11 月 17 日起舉行 Dominion 併購案聽證；美國司法部已結束反壟斷調查，州與聯邦核准仍待審（報導）"],
+        ["2026-09", "雙方股東會通過 668 億美元合併 Dominion Energy 案，預計 2027 年下半年完成"],
+        ["2026-05", "宣布合併 Dominion Energy"]],
+ "pipe": [["Duane Arnold 核電廠重啟", "研發", "取得能源部最高 19 億美元貸款", "最晚 2029 年第一季重啟"],
+          ["資料中心能源園區", "驗證", "洽談中 30 個園區、已簽 3 個聯邦能源園區案", "年底是否增加到 40 個及簽約進度"]]
+}

@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-14",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "9 月季淨流入 2,050 億美元、管理資產達 15.5 兆美元，調整後 EPS 15.93 美元年增 38%",
+   "sub": "第三季營收 77.5 億美元、年增 19%，GAAP EPS 10.57 美元（受併購或有對價公允價值變動影響），調整後 EPS 15.93 美元；有機基本費用成長 11%",
+   "kp": [["管理資產規模（AUM）", "約 15.5 兆美元", "9 月底，創新高"],
+          ["第三季淨流入", "約 2,050 億美元", "長期資金淨流入 1,750 億美元，其中 ETF 1,350 億美元；近 12 個月淨流入 8,690 億美元"],
+          ["有機基本費用成長", "11%", "連續第 9 季達 5% 以上"],
+          ["私募市場近 12 個月募資", "680 億美元", "含 HPS 私募信貸 250 億美元"]],
+   "say": [["資金流向", ["固定收益淨流入約 782 億美元、股票約 524 億美元、主動型策略約 660 億美元", "私募市場本季淨流入約 153 億美元，主要來自基礎建設與私募信貸資金投入，以及一筆新的不動產委託", "管理層表示帶著加速的動能進入季節性最強的第四季"]],
+          ["私募市場與併購整合", ["HPS 加入後第一個完整年度，私募信貸募資 250 億美元", "執行長 Larry Fink 表示 GIP 與 HPS 的費用相關收益利潤率超過 50%", "公司提到常青型（evergreen）基金有待處理的贖回申請"]],
+          ["科技與整合平台", ["營收成長來自市場上漲、有機基本費用成長、績效費提高，以及科技服務與訂閱收入增加", "公司強調結合公開市場、私募市場與 Aladdin 風險管理平台，掌握 AI 基礎建設融資與退休解決方案需求"]]],
+   "risk": ["營收與管理資產規模隨股債市場波動", "常青型私募基金出現贖回申請，私募信貸市場若轉弱會影響資金流", "GAAP 獲利受併購相關或有對價公允價值變動影響，與調整後數字落差大"],
+   "src": [["BlackRock Reports Third Quarter 2026 Results", "https://www.blackrock.com/corporate/newsroom/media/press-releases/blackrock-reports-third-quarter-2026"],
+           ["BlackRock 8-K 第三季財報附件（SEC）", "https://www.sec.gov/Archives/edgar/data/0002012383/000119312526420979/blk-ex99_1.htm"],
+           ["Longbridge：BlackRock Q3 2026 Earnings Call: $205 Billion Inflows and 38% EPS Growth", "https://longbridge.com/news/301881451"],
+           ["InvestmentNews：BlackRock books Q3 earnings beat as AI rally offsets rate hike jitters", "https://www.investmentnews.com/alternatives/blackrock-books-q3-earnings-beat-as-ai-rally-offsets-rate-hike-jitters/268598"]]
+ }],
+ "tl": [["2026-10", "公布第三季財報，管理資產規模達 15.5 兆美元"]],
+ "pipe": [["私募市場平台（GIP、HPS）", "量產", "近 12 個月私募募資 680 億美元，HPS 私募信貸 250 億美元", "私募市場募資與常青基金贖回狀況"],
+          ["AI 基礎建設融資", "量產", "透過 GIP 等平台承接 AI 基礎建設資金需求", "相關基金募資與投資進度"]]
+}

@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-19",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第三季營收持平、營業利益年增約 25%，行銷費用大砍 17%，公司說仍在加碼商家扶持與供應鏈",
+   "sub": "營收 1,083 億人民幣（約 162 億美元，年增 0%）、毛利率約 58%、營業利益 312 億人民幣（約 46 億美元）、每股 ADS 盈餘 2.99 美元（非 GAAP 3.14 美元）",
+   "kp": [["現金與短期投資", "4,554 億人民幣（約 679 億美元）", "截至 2026-09-30"],
+          ["營業活動現金流", "430 億人民幣（約 64 億美元）", "去年同期 457 億人民幣"],
+          ["銷售與行銷費用", "253 億人民幣", "年減約 17%；去年同期 303 億人民幣"],
+          ["研發費用", "51 億人民幣（約 7.6 億美元）", "年增約 17%"]],
+   "say": [["國內商家生態", ["共同執行長趙佳臻說持續加深對商家生態的支持，並繼續投資商家工具與服務", "財務副總劉珺說「千億扶持」計畫仍在策略投入期，單季費用率不應視為趨勢", "趙佳臻說國內競爭仍激烈，沒有平台在退縮"]],
+           ["全球業務", ["共同執行長陳磊說全球業務面對貿易與監管規則變化帶來的新挑戰，中小商家壓力不小", "公司將持續深化供應鏈投資，並提供共享海外倉等服務", "法說會與新聞稿都沒有揭露 Temu 的營收或獲利數字"]],
+           ["營收結構", ["線上行銷服務營收 598 億人民幣、年增 12%，首度高於交易服務", "交易服務營收 485 億人民幣、年減 12%", "營業利益成長，但利息與投資收入減少、所得稅增加，淨利僅年增約 1%"]]],
+   "risk": ["美國取消小額包裹免稅、歐盟自 2026-07 起對小額包裹每件收 3 歐元，衝擊跨境電商", "歐盟執委會 2026-11-17 就 Temu 商品安全檢查提出初步調查結果，最高可罰全球營收 6%（報導）", "國內電商補貼競爭激烈"],
+   "src": [["PDD Holdings Announces Third Quarter 2026 Unaudited Financial Results（Finviz 轉載）", "https://finviz.com/news/425032/pdd-holdings-announces-third-quarter-2026-unaudited-financial-results"],
+           ["PPC Land：Temu owner PDD cuts marketing spend 17% as revenue stalls", "https://ppc.land/temu-owner-pdd-cuts-marketing-spend-17-as-revenue-stalls/"],
+           ["Nasdaq：PDD Q3 2026 Earnings Call Transcript", "https://www.nasdaq.com/articles/pdd-pdd-q3-2026-earnings-call-transcript"],
+           ["MarketBeat：PDD Q3 Earnings Call Highlights", "https://www.marketbeat.com/instant-alerts/transcript-pdd-q3-earnings-call-highlights-2026-11-19/"]]
+ }],
+ "tl": [["2026-11", "歐盟執委會就 Temu 不安全商品檢查發布初步調查結果（報導）"],
+        ["2026-07", "歐盟開始對 150 歐元以下包裹每件收取 3 歐元費用"],
+        ["2026-05", "歐盟依《數位服務法》對 Temu 開罰 2 億歐元（報導）"]]
+}

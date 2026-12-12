@@ -1,0 +1,25 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-26",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第三季後付手機淨增 40.6 萬戶、五年來同期最佳，第三度上調全年財測",
+   "sub": "營收 343 億美元（年增 1.5%）、行動與寬頻服務營收約 235 億美元（年增 2.9%）；EPS 1.25 美元（調整後 1.31 美元，年增 8.3%）；自由現金流 78 億美元",
+   "kp": [["2026 年後付手機淨增", "110～120 萬戶", "原為 75～100 萬戶區間的上半部"],
+          ["2026 年調整後 EPS 成長", "7%～7.5%", "原為 6%～7%"],
+          ["2026 年資本支出", "160～165 億美元", "維持不變"],
+          ["2026 年自由現金流成長", "接近 12%", "原為 9%～10%（報導）"]],
+   "say": [["不靠補貼搶客", ["執行長 Dan Schulman 說不再用促銷、免費手機或補貼競爭", "促銷獲客成本年減 41%、留客成本年減 30%", "不補貼的 Simplicity 方案帶來 26.6 萬戶消費者後付手機淨增"]],
+           ["成本與 Frontier 整合", ["Schulman 說 90 億美元營運費用與資本支出降本計畫進度符合目標", "財務長 Tony Skiadas 說併購 Frontier 整合進度超前，2028 年前每年可省逾 10 億美元營運成本", "淨無擔保負債對調整後 EBITDA 降到 2.3 倍，預計 2027 年達目標區間"]],
+           ["光纖與 AI 新業務", ["年底光纖覆蓋預計超過 3,200 萬戶，中期目標 4,000～5,000 萬戶", "AI Connect 已簽約約 40 億美元，含與 AWS 逾 20 億美元暗光纖合約，2027 年開始貢獻營收", "2027 年財測將在下一次法說會公布"]]],
+   "risk": ["後付帳戶平均營收（ARPA）年減 1.9%、手機設備營收年減 9%", "固網無線（FWA）淨增年減 39%，預付卡用戶流失", "SpaceX／Starlink 等衛星業者可能成為新競爭者"],
+   "src": [["Verizon：3Q 2026 Earnings Call Transcript", "https://www.verizon.com/about/sites/default/files/2026-11/vz_3q26_transcript_2026-10-26rem_0.pdf"],
+           ["TelecomLead：Verizon Q3 2026 results: revenue hits $34.3 billion", "https://telecomlead.com/5g/verizon-q3-2026-results-revenue-hits-34-3-billion-fiber-subscribers-jump-44-capex-at-16-16-5-billion-128387?amp=1"],
+           ["Benton：Verizon 3Q 2026 results", "https://www.benton.org/headlines/verizon-3q-2026-results"],
+           ["The Singju Post：Verizon 3Q 2026 Earnings Call Transcript", "https://singjupost.com/verizon-communications-vz-3q-2026-earnings-call-transcript/"]]
+ }],
+ "tl": [["2026-10", "AI Connect 與 AWS 簽訂逾 20 億美元暗光纖合約；與 Corning 簽多年期光纖採購協議"],
+        ["2026-01", "完成收購 Frontier Communications"]],
+ "pipe": [["光纖到府擴建", "量產", "光纖連線 1,107 萬戶、年增 44%（含 Frontier）", "2026 年底覆蓋是否超過 3,200 萬戶"],
+          ["AI Connect（資料中心光纖與邊緣運算）", "試產", "已簽約約 40 億美元", "2027 年開始認列營收"]]
+}

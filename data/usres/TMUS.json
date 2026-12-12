@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-28",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "9 月季營收 236 億美元、年增 7%，EPS 3.22 美元優於預期，上調全年 EBITDA 與自由現金流財測",
+   "sub": "第三季營收 235.8 億美元、年增 7.4%，營益率約 24%，稅後淨利 34.6 億美元、年增約 27%，EPS 3.22 美元；後付費淨增帳戶 27.4 萬戶",
+   "kp": [["2026 全年核心調整後 EBITDA（財測）", "373.5～374.5 億美元", "中位數上調 1 億美元；第三季為 96.2 億美元、年增 10.8%"],
+          ["2026 全年調整後自由現金流（財測）", "187～188 億美元", "上調；第三季為 51 億美元、年增 5%"],
+          ["2026 全年後付費淨增帳戶（財測）", "約 100 萬戶", "落在原先 95～105 萬戶區間中位數"],
+          ["2026 全年資本支出", "約 100 億美元", "維持不變"]],
+   "say": [["用戶與營收", ["服務營收約 194 億美元、年增約 6%；後付費服務營收 163 億美元、年增 9%", "併購 UScellular 與 Metronet、每帳戶消費提高與綁約方案帶動成長，預付卡服務營收下滑部分抵銷", "後付費 ARPA（每帳戶平均營收）155.73 美元、年增 4%，全年 ARPA 成長預估上調到約 3.5%"]],
+          ["策略方向", ["執行長 Srini Gopalan 表示在核心無線、寬頻與周邊服務仍有很大成長空間", "公司稱本季後付費手機與 5G 寬頻淨增用戶仍居業界領先", "Gopalan 表示不考慮與 SpaceX／Starlink 合作虛擬電信，因為無法擴大公司可服務市場"]],
+          ["第四季展望", ["管理層提醒第四季會受假期促銷競爭、iPhone 分批上市與手機漲價影響", "帳戶流失率第四季通常會較上季升高", "公司也談到 6G 布局與實體 AI 應用測試，未揭露 AI 營收數字"]]],
+   "risk": ["後付費淨增帳戶年減約 31%，帳戶流失率 1.09% 高於去年同期 0.97%", "假期促銷競爭激烈，第四季用戶增長與獲利可能受壓", "營業費用年增 3%，含併購整合、網路建設與重整成本；營業現金流年減 2.1%"],
+   "src": [["T-Mobile Newsroom：Q3 2026 Earnings", "https://www.t-mobile.com/news/business/t-mobile-q3-2026-earnings"],
+           ["Fierce Network：T-Mobile raises profit, adds 274K accounts in Q3", "https://www.fierce-network.com/wireless/t-mobile-raises-profit-adds-274k-accounts-q3"],
+           ["PhoneArena：T-Mobile Q3 call highlights", "https://www.phonearena.com/news/t-mobile-q3-2026_id184426"],
+           ["Light Reading：T-Mobile: We'll be first with 6G, and no to SpaceX MVNO", "https://lightreading.com/6g/t-mobile-we-ll-be-first-with-6g-and-no-to-spacex-mvno"]]
+ }],
+ "tl": [["2026-10", "公布第三季財報，上調全年核心 EBITDA 與自由現金流財測"]],
+ "pipe": [["光纖寬頻（Metronet 等）", "量產", "併購後納入營收，光纖 ARPU 約 70.35 美元、季減 4.3%（報導）", "光纖用戶數與 ARPU 走勢"],
+          ["6G 與實體 AI 應用", "研發", "管理層表示要在 6G 搶先，並測試網路支援實體 AI", "相關合作與商轉時程"]]
+}

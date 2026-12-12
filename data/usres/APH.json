@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-28",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "營收 102 億美元、年增 65%，AI 帶動 IT 數據通訊，訂單 122 億美元、接單出貨比 1.19",
+   "sub": "2026Q3 營收 102.3 億美元、年增 65%（有機 37%），調整後營益率 29.7%，GAAP EPS 0.79 美元、調整後 EPS 0.80 美元（年增 74%）",
+   "kp": [["Q4 營收財測", "103～105 億美元", "年增約 60%，不含尚未完成的併購"],
+          ["Q4 調整後 EPS 財測", "0.81～0.83 美元", ""],
+          ["2026 全年營收財測", "369～371 億美元", "全年調整後 EPS 2.82～2.84 美元、年增約 70%"],
+          ["CommScope CCS 全年營收", "約 51 億美元", "原本預估 46 億美元，貢獻 EPS 0.18 美元"]],
+   "say": [["AI 與 IT 數據通訊", ["IT 數據通訊市場成長明顯加速，AI 相關產品約占該市場營收四分之三（StockStory）", "執行長 R. Adam Norwitt 表示七大終端市場中有五個有機成長超過 20%"]],
+           ["其他終端市場", ["工業市場全面成長，涵蓋樓宇自動化、替代能源、工廠自動化與重型機械", "國防營收強勁，受惠各國投資新一代軍事科技", "法人看法：第四季 IT 數據通訊預估季增中個位數、行動裝置增約 35%、通訊網路續降（報導）"]],
+           ["併購與股東回饋", ["CommScope 整合優於預期", "9 月完成 Empire Electronics 併購，AdvancedPCB、Humanetics Sensors、Dexgreen 待完成，四件合計約 16 億美元", "季配息調高 20% 至 0.15 美元，2027 年起新 3 年 40 億美元庫藏股計畫"]]],
+   "risk": ["供應鏈吃緊可能限制出貨", "新併購整合，短期可能稀釋利潤率", "原物料成本上升"],
+   "src": [["Amphenol 第三季財報新聞稿（Finviz）", "https://finviz.com/news/409950/amphenol-reports-record-third-quarter-2026-results-and-announces-dividend-increase-and-new-stock-repurchase-program"],
+           ["StockStory：Amphenol Q3 AI 需求與併購推升成長", "https://stockstory.org/us/stocks/nyse/aph/news/earnings-call/aph-q3-deep-dive-ai-demand-and-acquisitions-drive-exceptional-growth-and-outlook"],
+           ["I-Connect007：Amphenol 第三季創新高、調高股利", "https://iconnect007.com/article/152188/amphenol-reports-record-q3-results-raises-dividend/152185/flex"]]
+ }],
+ "tl": [["2026-10", "季配息調高 20%，宣布 2027 年起 40 億美元庫藏股"],
+        ["2026-09", "完成 1 拆 2 股票分割；完成 Empire Electronics 併購"],
+        ["2026-11", "待完成併購 AdvancedPCB、Humanetics Sensors、Dexgreen，預計 2026Q4～2027Q1 完成交易"]]
+}

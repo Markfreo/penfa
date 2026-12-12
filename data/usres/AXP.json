@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-23",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第三季營收創新高 201 億美元、EPS 5.42 美元年增 31%，上調全年每股盈餘財測",
+   "sub": "淨營收 201 億美元（年增 9%）、淨利 37 億美元（年增 28%）、EPS 5.42 美元；排除出售 GBTG 持股利益與重組費用後調整後 EPS 4.68 美元（年增 13%）",
+   "kp": [["2026 年 EPS 財測（GAAP）", "18.30～18.60 美元", "原為 17.30～17.90 美元"],
+          ["2026 年調整後 EPS 財測", "17.60～17.90 美元", "排除 GBTG 持股出售利益與重組費用"],
+          ["2026 年營收成長", "約 10%", "維持不變"],
+          ["簽帳金額（billed business）", "4,540 億美元", "年增 8%"]],
+   "say": [["成長動能", ["執行長 Steve Squeri 說今年可望再交出營收成長 10% 的成績", "營收成長來自持卡人消費、淨利息收入與年費收入增加", "國際市場連續多季兩位數成長，新客戶以千禧世代與 Z 世代為主（報導）"]],
+           ["費用與組織調整", ["美國白金卡改版使持卡人回饋等變動費用增加", "公司計畫裁減約 5% 人力，Squeri 說要減少管理層級、加快決策（報導）", "本季認列 3.36 億美元稅前重組費用"]],
+           ["信用與監管", ["信用損失提存 10 億美元，去年同期 13 億美元，本季為釋出準備", "淨沖銷率 1.8%，去年同期 1.9%", "Squeri 說美國金融監理署（OCC）反洗錢罰款不影響 2026 年財測與 2027 年展望"]]],
+   "risk": ["OCC 對旗下銀行處 3.5 億美元反洗錢罰款並下達停止令，需第三方回溯審查", "白金卡改版等回饋成本上升", "市場競爭與消費景氣變化"],
+   "src": [["American Express 8-K：Q3 2026 Earnings Release", "https://www.sec.gov/Archives/edgar/data/0000004962/000000496226000405/q326exhibit991.htm"],
+           ["Proactive Investors：American Express Q3 2026", "https://www.proactiveinvestors.com/companies/news/1100621"],
+           ["American Banker：Amex touts AI plans, 5% downsizing", "https://www.americanbanker.com/payments/news/amex-touts-ai-plans-5-downsizing"],
+           ["OCC：Civil Money Penalty Against American Express", "https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-87.html"]]
+ }],
+ "tl": [["2026-10", "OCC 對 American Express National Bank 處 3.5 億美元罰款並下達停止令，聯準會同步對母公司下令"],
+        ["2026-10", "出售 Global Business Travel Group 持股，認列稅前利益 9.82 億美元"],
+        ["2026-10", "宣布裁減約 5% 人力（報導）"]]
+}

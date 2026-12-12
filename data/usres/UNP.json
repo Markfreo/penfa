@@ -1,0 +1,25 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-22",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "9 月季營收 72 億美元、年增 15%，EPS 3.49 美元年增 16%，貨櫃聯運量大增、油價墊高成本",
+   "sub": "第三季營收 72.0 億美元、年增約 15%，營業比率（營業成本占營收）59.1%，稅後淨利 20.8 億美元，EPS 3.49 美元（調整後 3.53 美元）；總車廂數年增 6%",
+   "kp": [["2026 全年 EPS 成長（財測）", "高個位數", "維持原財測"],
+          ["2026 全年資本支出", "約 35 億美元", "維持不變"],
+          ["第三季營業比率", "59.1%（調整後 58.8%）", "油價上漲拖累約 1.4 個百分點"],
+          ["併購 Norfolk Southern", "預計 2027 下半年完成", "仍在美國地面運輸委員會（STB）審查中"]],
+   "say": [["運量與貨種", ["總車廂數年增 6% 至 229 萬車", "貨櫃聯運量年增 11% 至 95.6 萬個，聯運營收年增 27% 至 15.2 億美元", "煤炭運量下滑，主因天然氣價格偏低與庫存偏高；汽車運輸仍疲弱"]],
+          ["成本與效率", ["平均燃料價格年增約 64%，燃料附加費推升營收，但拖累營業比率", "管理層表示油價偏高會讓營業比率改善更困難", "執行長 Jim Vena 強調營運效率與定價帶動獲利成長"]],
+          ["第四季展望與併購", ["預期第四季國際聯運量雙位數成長，國內聯運有望連續第三年創新高", "Vena 表示對併購案獲准「99.999%」有信心（報導）", "公司期待 STB 審查下一步；外界報導公開意見期自 11 月 18 日起"]]],
+   "risk": ["燃料價格偏高，持續壓抑營業比率改善", "煤炭與汽車運量疲弱", "Norfolk Southern 併購案仍需 STB 核准，審查時程與條件不確定"],
+   "src": [["Union Pacific Reports Third Quarter 2026 Results（Business Wire）", "https://finviz.com/news/406338/union-pacific-reports-third-quarter-2026-results"],
+           ["Railway Age：UP Reports 16% Increase in 3Q26 Earnings", "https://www.railwayage.com/news/up-reports-16-increase-in-3q26-earnings/"],
+           ["24/7 Wall St.：Union Pacific Q3 2026: Five Straight Beats, Intermodal Surges 27%", "https://247wallst.com/cards/union-pacific-q3-2026-earnings-unp-01m5hq787xkrgfhwb1scf2fr37"],
+           ["STB：UP–NS 併購案修正申請受理公告", "https://www.stb.gov/news-communications/latest-news/pr-26-13/"]]
+ }],
+ "tl": [["2026-05", "STB 受理 UP 併購 Norfolk Southern 的修正申請，要求補件"],
+        ["2026-10", "公布第三季財報，維持全年 EPS 高個位數成長財測"],
+        ["2026-11", "併購案進入公開意見期（報導）"]],
+ "pipe": [["併購 Norfolk Southern", "驗證", "STB 審查中，公司預計 2027 下半年完成", "STB 審查進度與附加條件"]]
+}

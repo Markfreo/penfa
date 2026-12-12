@@ -1,0 +1,21 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-13",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "營收年增 23% 至 186.8 億美元、EPS 17.01 美元，股票交易營收大增 72%、併購顧問收入創新高",
+   "sub": "2026Q3 淨營收 186.8 億美元、年增 23%，淨利 52.9 億美元，EPS 17.01 美元（一年前 12.25 美元），股東權益報酬率 18.7%",
+   "kp": [["投資銀行手續費", "32.2 億美元", "年增 21%，其中顧問收入 16.5 億美元創新高（報導）"],
+          ["股票業務營收", "64.4 億美元", "年增 72%，史上第二好的一季"],
+          ["資產監管規模（AUS）", "4.10 兆美元", "創新高，連續 35 季淨流入"],
+          ["另類資產募資", "370 億美元", "單季創新高；另類資產監管規模年增 26%"]],
+   "say": [["投資銀行", ["併購顧問收入創新高，維持全球併購排名第一", "執行長 David Solomon 表示在複雜環境下，客戶更依賴高盛的顧問與交易執行能力", "財務贊助人（私募基金）交易仍低於歷史平均，若回溫有上行空間"]],
+           ["交易與融資", ["股票業務中介與融資雙成長，亞洲客戶活動特別強", "預期美國資料中心與 AI 基礎建設帶動融資與顧問需求，但規模與速度難以預估"]],
+           ["資產與財富管理", ["資產與財富管理營收年增 14% 至 50.5 億美元", "宣布收購 NEOS（衍生性收益 ETF）與 LCN Capital Partners（私募不動產），擴充產品線"]]],
+   "risk": ["投資銀行手續費待執行案量（backlog）較第二季底下降、略低於 2025 年底（報導）", "利率、監管與地緣政治波動可能影響客戶交易活動", "信用損失提列 3.68 億美元，高於一年前的 3.39 億美元"],
+   "src": [["Zacks：高盛 Q3 獲利優於預期，股票與投行收入強勁", "https://www.zacks.com/stock/news/3006356/goldman-q3-earnings-beat-on-strong-equities-ib-revenues-shares-rise"],
+           ["StockStory：GS Q3 法說會深度解析", "https://stockstory.org/us/stocks/nyse/gs/news/earnings-call/gs-q3-deep-dive-investment-banking-and-asset-management-momentum-drive-results"],
+           ["Grafa：高盛 Q3 營收 186.8 億美元", "https://grafa.com/en/news/united-states/goldman-sachs-reports-1868-billion-q3-2026-revenue-growth"]]
+ }],
+ "tl": [["2026-10", "宣布收購 NEOS 與 LCN Capital Partners，擴大 ETF 與私募不動產產品"]]
+}

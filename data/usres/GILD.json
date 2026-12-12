@@ -1,0 +1,27 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-29",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第三季營收 83 億美元、年增 7%，愛滋病產品大增 18%，再度上調全年產品銷售財測",
+   "sub": "總營收 83 億美元（年增 7%）、排除 Veklury 產品銷售 82 億美元（年增 16%）；非 GAAP 產品毛利率 88.1%；EPS 1.94 美元（非 GAAP 2.55 美元）",
+   "kp": [["2026 年產品銷售財測", "310～313 億美元", "原為 301～304 億美元"],
+          ["2026 年非 GAAP 每股盈餘財測", "−1.20～−0.85 美元", "原為 −0.65～−0.30 美元；含約 124 億美元收購研發費用"],
+          ["Yeztugo 全年銷售", "約 10 億美元", "公司維持預期（報導）"],
+          ["Biktarvy 2028 年 Medicare 降價影響", "年營收約減少 15 億美元", "CMS 公布的最高公平價格 2028-01-01 生效"]],
+   "say": [["愛滋病（HIV）事業", ["HIV 銷售 62.5 億美元、年增 18%，是 2018 年以來最高成長", "Biktarvy 41 億美元、年增 10%，美國治療市占率創新高 53%", "長效預防針 Yeztugo 本季 3.05 億美元，超過七成使用者回診打第二針"]],
+           ["腫瘤與新藥", ["Trodelvy 銷售 5.06 億美元、年增 42%，年化規模達 20 億美元", "細胞療法銷售年減 18%，主因競爭；正準備多發性骨髓瘤 CAR-T 新藥 anito-cel 上市", "FDA 核准單錠 HIV 新藥 Bixlenvo"]],
+           ["資本運用", ["本季發放股息 10 億美元、買回庫藏股 3.7 億美元", "今年收購 Arcellx、Tubulis、Ouro、PepStar，認列約 124 億美元收購研發費用", "宣布第四季每股股息 0.82 美元"]]],
+   "risk": ["Medicare 藥價協商使 Biktarvy 自 2028 年起每年營收約少 15 億美元", "細胞療法面臨競爭、銷售下滑", "藥價政策、通路組合與研發支出變化"],
+   "src": [["Gilead Sciences Announces Third Quarter 2026 Financial Results", "https://www.gilead.com/news/news-details/2026/gilead-sciences-announces-third-quarter-2026-financial-results"],
+           ["StockStory：GILD Q3 Deep Dive: HIV Franchise Drives Growth as Policy Headwinds Loom", "https://stockstory.org/us/stocks/nasdaq/gild/news/earnings-call/gild-q3-deep-dive-hiv-franchise-drives-growth-as-policy-headwinds-loom"],
+           ["Zacks：GILD Beats Q3 Earnings on HIV Strength, Trodelvy Sales Growth", "https://zacks.com/stock/news/3019881/gild-beats-q3-earnings-on-hiv-strength-trodelvy-sales-growth"],
+           ["Gilead Sciences Completes Acquisition of Arcellx", "https://www.gilead.com/news/news-details/2026/gilead-sciences-completes-acquisition-of-arcellx-ahead-of-potential-commercial-launch-of-anito-cel"]]
+ }],
+ "tl": [["2026-10", "第三季財報宣布 FDA 已核准單錠 HIV 治療藥 Bixlenvo（bictegravir／lenacapavir）"],
+        ["2026-04", "完成收購 Arcellx（每股 115 美元現金，另加或有價值權利），取得 anito-cel 全部權益"],
+        ["2026-02", "宣布以約 78 億美元收購 Arcellx（報導）"]],
+ "pipe": [["anito-cel（多發性骨髓瘤 CAR-T）", "驗證", "上市申請審查中，FDA 預定 2026-12-23 前做出決定（報導）", "FDA 是否核准與上市後採用速度"],
+          ["一年一次 lenacapavir 愛滋病預防", "研發", "第三期 PURPOSE-365 試驗進行中", "試驗結果與上市申請"],
+          ["emvistegrast（潰瘍性結腸炎）", "研發", "第二期 SWIFT 試驗結果正向", "預計 2027 年展開第三期"]]
+}

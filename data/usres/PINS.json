@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-29",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "月活躍用戶創新高 6.61 億，但歐洲營收零成長、第四季財測低於預期",
+   "sub": "2026Q3 營收 11.74 億美元、年增 12%，GAAP EPS 0.04 美元、非 GAAP EPS 0.46 美元，調整後 EBITDA 3.39 億美元（利潤率 29%）",
+   "kp": [["第四季營收財測", "14.25～14.75 億美元", "年增 8%～12%，假設小幅匯率逆風"],
+          ["第四季調整後 EBITDA 財測", "5.38～5.88 億美元", "中位數低於市場預估（報導）"],
+          ["全球月活躍用戶（MAU）", "6.61 億", "年增 10%，其他地區年增 13% 至 3.94 億"],
+          ["歐洲 ARPU", "1.21 美元", "年減 7%；美加 ARPU 8.38 美元、年增 10%"]],
+   "say": [["歐洲法規衝擊", ["執行長 Bill Ready 說法規影響比預期大，歐洲取消小額免稅（de minimis）後，跨境賣家大幅削減廣告支出（報導）", "公司預期壓力延續到第四季，新的營收動能還不足以完全抵銷"]],
+           ["國際業務調整", ["國際業務改組，換上新的業務主管並重新分配客戶，短期造成干擾，已有初步穩定跡象（報導）", "推進程式化廣告與 DSP 合作，需要時間才會反映在營收"]],
+           ["AI 購物體驗", ["Ready 說 AI 驅動的視覺搜尋與購物功能讓平台對用戶與廣告主更有價值", "推出 Pinterest Assistant、Ask 模式、Restyle 與視覺搜尋廣告"]]],
+   "risk": ["歐洲跨境賣家廣告預算持續縮減，歐洲營收 1.93 億美元與去年持平", "GAAP 淨利 2,150 萬美元、年減 77%，營益率 2.6%（報導）", "財報後股價一度重挫 14.2%（報導）"],
+   "src": [["Pinterest 第三季財報新聞稿（SEC 8-K）", "https://www.sec.gov/Archives/edgar/data/0001506293/000150629326000151/q3-26xpressrelease.htm"],
+           ["StockStory：法規逆風與國際轉型拖累 Pinterest 成長", "https://stockstory.org/us/stocks/nyse/pins/news/earnings-call/pins-q3-deep-dive-regulatory-headwinds-and-international-transition-weigh-on-growth"],
+           ["StockStory：Pinterest 第三季營收低於預期、股價跌 14.2%", "https://stockstory.org/us/stocks/nyse/pins/news/earnings/pinterest-nysepins-misses-q3-2026-sales-expectations-stock-drops-142percent"]]
+ }],
+ "tl": [["2026-09", "前九月累計買回庫藏股 20.25 億美元，第三季未再買回"],
+        ["2026-01", "宣布裁員不到 15%，把資源轉向 AI 與產品開發"]],
+ "pipe": [["Pinterest Assistant 等 AI 購物功能", "量產", "已推出 Assistant、Ask 模式、Restyle", "能否提高商業意圖與廣告變現"]]
+}

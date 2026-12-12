@@ -1,0 +1,26 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-21",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "併入 Exact Sciences 後營收年增 14.5% 達 130 億美元，全年 EPS 財測收窄至 5.50～5.55 美元",
+   "sub": "2026Q3 營收 130.1 億美元、年增 14.5%（可比成長 7.0%），GAAP EPS 0.53 美元、調整後 EPS 1.42 美元（年增 9.2%）",
+   "kp": [["第四季調整後 EPS 財測", "1.62～1.67 美元", ""],
+          ["全年調整後 EPS 財測", "5.50～5.55 美元", "維持中位數，原區間 5.45～5.60 美元"],
+          ["全年可比營收成長", "約 6%", "可比口徑把 Exact Sciences 兩期都算入並排除匯率"],
+          ["癌症診斷營收", "約 9.68 億美元", "原 Exact Sciences，可比成長 13.8%"]],
+   "say": [["電生理與 Volt", ["Volt 脈衝場消融（PFA）系統 8 月中在美國全面上市，第四季將在日本上市", "執行長 Robert Ford 說左心耳（LAA）市場變化帶來短期逆風，預期延續到第四季"]],
+           ["糖尿病照護", ["Ford 說連續血糖監測（CGM）市場已一段時間沒有新的健保給付擴大，因此下修糖尿病事業展望", "Libre Duo 血糖＋酮體雙感測器 8 月取得 FDA 核准"]],
+           ["營養品分拆與 Exact Sciences", ["計畫在 2027 年底前把營養品事業分拆成獨立上市公司", "Exact Sciences 於 3 月 23 日完成併購，併入後列為癌症診斷事業，帶動診斷營收年增 46.7%"]]],
+   "risk": ["左心耳市場與 CGM 給付停滯，壓抑電生理與糖尿病事業成長", "調整後數字排除 15.57 億美元（每股 0.89 美元）稅後特定費用，GAAP EPS 由 0.94 美元降到 0.53 美元", "9 月同意支付 3.85 億美元和解 2022 年嬰兒奶粉召回相關訴訟（報導）"],
+   "src": [["Abbott 第三季財報新聞稿（Finviz 轉載）", "https://finviz.com/news/405133/abbott-reports-third-quarter-2026-results-and-reaffirms-full-year-eps-guidance"],
+           ["MD+DI：左心耳與糖尿病壓力如何影響亞培財測", "https://www.mddionline.com/business/how-laa-and-diabetes-pressures-shaped-abbott-s-q3-guidance-cut"],
+           ["Business News Today：Exact Sciences 帶動診斷成長 47%", "https://business-news-today.com/abbott-sales-reach-13bn-as-exact-sciences-deal-drives-47-diagnostics-growth/"],
+           ["Grafa：亞培第三季營收 130 億美元與營養品分拆", "https://grafa.com/en/news/united-states/abbott-q3-2026-revenue-13-billion-nutrition-spinoff"]]
+ }],
+ "tl": [["2026-10", "宣布 2027 年底前分拆營養品事業為獨立上市公司"],
+        ["2026-09", "同意支付 3.85 億美元和解嬰兒奶粉召回相關訴訟（報導）"],
+        ["2026-03", "完成併購 Exact Sciences，列為癌症診斷事業"]],
+ "pipe": [["Volt PFA 消融系統", "量產", "8 月中美國全面上市", "第四季日本上市後的電生理成長"],
+          ["FreeStyle Libre Duo", "量產", "8 月取得 FDA 核准，全球首款血糖＋酮體雙感測器（報導）", "上市後對 CGM 營收的貢獻"]]
+}
