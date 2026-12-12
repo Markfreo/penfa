@@ -1,0 +1,15 @@
+{"u":"2026-12-12",
+ "calls":[{
+  "d":"2026-10-30",
+  "q":"2026-09-30",
+  "k":"法說會",
+  "t":"第三季營收 174.04 億美元、年增 10.3%，Skyrizi＋Rinvoq 合計 84.8 億美元，上調全年財測",
+  "sub":"營收 174.04 億美元；GAAP EPS 2.37 美元、調整後 EPS 3.82 美元；調整後毛利率 85.1%",
+  "kp":[["2026 全年調整後 EPS 財測","13.95～13.99 美元","原 13.76～13.96 美元，已含前三季 0.69 美元研發里程碑費用"],["2027 年季配息","每股 1.82 美元","由 1.73 美元調升 5.2%"],["Skyrizi 第三季營收","57.76 億美元","年增 22.7%"],["Rinvoq 第三季營收","27.06 億美元","年增 23.9%"]],
+  "say":[["免疫藥接棒 Humira",["免疫藥營收 91.65 億美元、年增 16.3%；Humira 營收 6.83 億美元、年減 31.2%","Skyrizi 克隆氏症皮下注射誘導療法獲 FDA 核准，公司預期有助提升市占","Rinvoq 白斑症與圓禿適應症將陸續上市"]],["神經科學成長快",["神經科學營收 33.89 億美元、年增 19.4%，Vraylar 10.68 億美元、Botox 治療用 10.8 億美元","帕金森氏症新藥 Juvmo（tavapadon）獲 FDA 核准","偏頭痛藥 Qulipta 在經期偏頭痛三期試驗達標"]],["研發管線與併購",["完成收購 Apogee Therapeutics，取得異位性皮膚炎與氣喘抗體藥","多發性骨髓瘤藥 etentamig 已送件申請上市；與 Genmab 合作的 Epkinly 三期試驗達標","公司說併購以補強既有治療領域為主，不追求大型交易"]]],
+  "risk":["Humira 遭生物相似藥侵蝕持續年減逾三成；Imbruvica 年減 26.1%","醫美營收 11.76 億美元、年減 1.4%，需求仍待回穩","新藥上市需給保險端回扣換取給付；藥價政策與關稅屬公司列示風險"],
+  "src":[["AbbVie 2026Q3 財報新聞稿（8-K）","https://www.sec.gov/Archives/edgar/data/0001551152/000155115226000033/abbv-20260930xexhibit991.htm"],["BioSpace：AbbVie Reports Third-Quarter 2026 Financial Results","https://biospace.com/press-releases/abbvie-reports-third-quarter-2026-financial-results"],["StockStory：ABBV 第三季法說會重點","https://stockstory.org/us/stocks/nyse/abbv/news/earnings-call/abbv-q3-deep-dive-immunology-and-neuroscience-drive-growth-pipeline-progress-continues"]]
+ }],
+ "tl":[["2026-10","完成收購 Apogee Therapeutics"],["2026-10","宣布 2027 年季配息調升 5.2% 至每股 1.82 美元"]],
+ "pipe":[["etentamig（多發性骨髓瘤）","驗證","已向 FDA 送件申請上市","預計 2027 年取得核准"],["lutikizumab（化膿性汗腺炎）","研發","三期 INTREPID 試驗達主要指標","2027 下半年送件"],["Juvmo（tavapadon，帕金森氏症）","量產","已獲 FDA 核准上市","商業與聯邦醫療保險給付擴大後的放量速度"]]
+}

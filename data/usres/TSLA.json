@@ -1,0 +1,27 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-21",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "營收 280 億美元與去年持平，毛利率回升到 19.6%；Cybercab 已在奧斯汀載客，Optimus 開始早期生產",
+   "sub": "第三季營收 280.5 億美元、年增 0%；毛利率 19.6%、營益率 2.6%；GAAP EPS 0.22 美元、非 GAAP EPS 0.48 美元",
+   "kp": [["2026 年資本支出", "約 200 億美元", "第二季法說時說超過 250 億美元，主要靠營運現金流支應"],
+          ["Optimus 對外交貨", "約 2027 年底", "Fremont 產線規劃年產約 100 萬台"],
+          ["客戶車輛加入 Robotaxi", "約 2027 年第二季", "Cybercab 11 月起在達拉斯載客"],
+          ["2030 年汽車年產目標", "約 500 萬輛", "管理層重申"]],
+   "say": [["汽車本業", ["交車 48.65 萬輛、年減 2%，連兩季超過 48 萬輛；汽車營收 205.6 億美元、年減 3%", "北美新車交車有超過 75% 同時訂閱付費 FSD，較上季增加約 20 個百分點", "毛利率改善主因是亞太地區交車占比提高"]],
+           ["自駕與 Robotaxi", ["9 月 3 日起在奧斯汀用 Cybercab 載客，無人監督 Robotaxi 累計里程季增 8 倍、接近 200 萬英里（報導）", "目標 2026 年底前達到全天候營運、上高速道路", "Robotaxi 每英里成本目標 0.30 美元（報導）"]],
+           ["Optimus、晶片與能源", ["Musk 說 Optimus 在 Fremont 高產能產線進入早期生產，機械手是主要設計難題", "AI5 晶片預計 2027 年 4 月左右導入 Optimus；奧斯汀自建晶圓廠（Terafab）建設中", "儲能部署 13.7 GWh、年增 10%，但能源營收 28.8 億美元、年減 16%；能源毛利率 33.1% 含 5.26 億美元關稅退款"]]],
+   "risk": ["營業費用年增 39%，營益率由去年 5.8% 降到 2.6%", "能源毛利率含一次性關稅退款，公司說正常水準約在 20% 出頭到中段", "Robotaxi 與 Optimus 時程多次延後，量產與法規仍有不確定性"],
+   "src": [["Tesla Q3 2026 Update（Tesla IR）", "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf"],
+           ["CNBC：Tesla beats on earnings and sales even as auto revenue declines", "https://www.cnbc.com/2026/10/21/tesla-tsla-q3-2026-earnings-report.html"],
+           ["Yahoo Finance：Tesla Q3 FY2026 earnings call transcript", "https://finance.yahoo.com/quote/TSLA/earnings/TSLA-Q3-2026-earnings_call-712902.html/"],
+           ["SEC-API：Financial analysis of Tesla Q3 2026 earnings", "https://sec-api.io/insights/financial-analysis-of-tesla-tsla-q3-2026-earnings"]]
+ }],
+ "tl": [["2026-09", "9 月 3 日起在奧斯汀以 Cybercab 提供 Robotaxi 載客"],
+        ["2026-10", "全年資本支出指引由逾 250 億美元調整為約 200 億美元"],
+        ["2026-11", "Cybercab 在達拉斯開始載客（公司於法說會預告）"]],
+ "pipe": [["Cybercab 無人計程車", "試產", "奧斯汀已載客，目標 2026 年底前小量交給客戶", "達拉斯等新城市擴點與全天候營運"],
+          ["Optimus 人形機器人", "試產", "Fremont 產線早期生產，機械手仍是設計難題", "2027 年 4 月導入 AI5 晶片、2027 年底對外交貨"],
+          ["AI5 晶片與 Terafab 晶圓廠", "研發", "奧斯汀晶圓廠建設中", "2027 年中第一顆測試晶片（報導）"]]
+}

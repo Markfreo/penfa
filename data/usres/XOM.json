@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-30",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "煉油利差大增，單季獲利 154 億美元約為去年同期兩倍，2027 年回購 200 億美元",
+   "sub": "2026Q3 營收 1,131.6 億美元，GAAP 淨利 154.1 億美元、EPS 3.72 美元；調整後淨利 175.1 億美元、EPS 4.23 美元",
+   "kp": [["2027 年庫藏股", "200 億美元", "前提是市場狀況合理"],
+          ["第四季股利", "每股 1.07 美元", "連續 44 年調升每股股利"],
+          ["第三季自由現金流", "191.1 億美元", "營業現金流 256.5 億美元"],
+          ["第三季資本支出", "70.0 億美元", "前三季累計 199.8 億美元"]],
+   "say": [["各事業表現", ["能源產品（煉油）調整後獲利 90.5 億美元，第二季為 41.0 億美元", "上游調整後獲利 73.1 億美元，第二季為 91.9 億美元，主因油價下跌與蓋亞那產量分成的影響", "化學品調整後獲利 7.3 億美元，低於第二季的 12.1 億美元"]],
+           ["產量與專案", ["第三季上游產量每日 449.6 萬桶油當量，第二季為 451.4 萬", "蓋亞那與加拿大 Kearl 累計產量各達 10 億桶，PNG LNG 累計 1 億噸", "接手 Papua LNG 營運權、持股提高到 34%；Rovuma LNG 持股提高到 50%"]],
+           ["成本與財務", ["2019 年以來結構性成本累計節省 169 億美元，今年前九個月新增 18 億美元", "執行長 Darren Woods 說，產量增加同時效率提升，這些改善不只是油價與利差帶來的"]]],
+   "risk": ["中東情勢影響產量，前三季中東相關損失 9.21 億美元", "油價下跌壓低上游獲利", "煉油利差波動大，本季高利差未必延續"],
+   "src": [["ExxonMobil Announces Third-Quarter 2026 Results", "https://investor.exxonmobil.com/company-information/press-releases/detail/1213/exxonmobil-announces-third-quarter-2026-results"],
+           ["Oil & Gas Journal：埃克森美孚第三季獲利因煉油利差倍增", "https://www.ogj.com/general-interest/companies/news/55415606/exxonmobil-third-quarter-profit-doubles-as-refining-margins-surge"],
+           ["World Oil：Rovuma LNG 持股提高到 50%、Papua LNG 34%", "https://www.worldoil.com/news/2026/10/30/exxonmobil-to-raise-rovuma-lng-stake-to-50-papua-lng-to-34-as-guyana-passes-1-bbbl/"]]
+ }],
+ "tl": [["2026-10", "宣布 2027 年庫藏股 200 億美元，第四季股利調升至每股 1.07 美元"],
+        ["2026-10", "Rovuma LNG（莫三比克）持股提高到 50%，接手 Papua LNG 營運並持股 34%"],
+        ["2026-10", "Nucor 碳捕捉封存（CCS）專案啟動，Rose 碳封存專案通過投資"]]
+}

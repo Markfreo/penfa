@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-21",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第三季營收 646 億美元、年增 26%，第四季財測 730～760 億美元；約 99 億美元訴訟和解費用拉高全年費用",
+   "sub": "第三季廣告營收 631 億美元，EPS 3.83 美元（扣除和解費用為 7.40 美元）；營業利益約 130 億美元，單季資本支出 349 億美元、自由現金流轉負",
+   "kp": [["第四季營收（財測）", "730～760 億美元", "中位數高於市場預期約 736 億美元（報導）"],
+          ["2026 年總費用（財測）", "1,750～1,790 億美元", "原為 1,650～1,690 億美元，上調主因州檢察長和解費用"],
+          ["2026 年資本支出（財測）", "1,350～1,450 億美元", "由 1,300～1,450 億美元收窄"],
+          ["Reality Labs 2027 年虧損", "約 150 億美元", "公司預期明年虧損縮小"]],
+   "say": [["廣告與用戶", ["廣告曝光數年增 10%，平均每則廣告價格年增 14%", "Susan Li 說廣告價格上漲來自廣告成效改善與總經環境比去年好；美加地區廣告價格年增 23%", "9 月全家族應用每日活躍人數 36.4 億、年增 3%"]],
+          ["AI 產品", ["Zuckerberg 說 8 月推出的個人 AI 代理 Muse，美國與加拿大已有超過 1,000 萬人開通帳號", "公司將持續積極投資 AI 運算基礎設施"]],
+          ["2027 年展望", ["不提供 2027 年全年營收財測，但預期 2027 年整體營收維持強勁成長", "2027 年預算與算力規劃仍在制定，將在第四季法說會提供更多數字", "宣布設立新的 Class C 普通股"]]],
+   "risk": ["與州檢察長達成和解，認列約 99 億美元訴訟費用，法律與監管壓力仍在", "資本支出大增，第三季自由現金流為負 21 億美元", "營業利益率因費用大增降到約兩成（報導推算）"],
+   "src": [["Meta Reports Third Quarter 2026 Results（Meta IR）", "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx"],
+           ["investingLive：Meta Q3 beats on revenue and EPS as $9.9B legal charge lifts full-year expense outlook", "https://investinglive.com/stocks/meta-q3-beats-on-revenue-and-eps-as-9-9b-legal-charge-lifts-full-year-expense-outlook/"],
+           ["bestmediainfo：Meta Q3 ad revenue rises 26% to $63.1 bn as ad volumes grow 10%, prices climb 14%", "https://bestmediainfo.com/mediainfo/mediainfo-digital/meta-q3-ad-revenue-rises-26-to-631-bn-as-ad-volumes-grow-10-prices-climb-14-12716460"],
+           ["AP（Click2Houston）：Meta Q3 revenue tops estimates and Zuckerberg says Muse accounts have topped 10 million", "https://www.click2houston.com/business/2026/10/21/meta-q3-revenue-tops-estimates-and-zuckerberg-says-muse-accounts-have-topped-10-million/"]]
+ }],
+ "tl": [["2026-08", "推出個人 AI 代理 Muse"], ["2026-10", "與州檢察長和解，認列約 99 億美元訴訟費用"], ["2026-10", "宣布設立無投票權的 Class C 普通股"]],
+ "pipe": [["Muse 個人 AI 代理", "量產", "美國與加拿大開通帳號超過 1,000 萬", "使用人數與變現方式"]]
+}

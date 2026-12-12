@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-02",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "9 月季營收 1,145 億美元、年增 12%，記憶體漲價讓下季毛利率降到 45～46%",
+   "sub": "FY2026 第四季營收 1,145 億美元（優於 9～11% 財測），毛利率 47.9%（含關稅退款約 1 個百分點），EPS 2.10 美元；Ternus 接任執行長後首場法說會",
+   "kp": [["12 月季營收（財測）", "年增 7～10%", "公司說將是史上營收最高的一季"],
+          ["12 月季毛利率（財測）", "45～46%", "低於 9 月季的 47.9%，主因記憶體成本與 Siri AI"],
+          ["12 月季服務營收（財測）", "年增 8～9%", "9 月季服務營收 316 億美元、年增約 10%"],
+          ["FY2026 全年營收", "4,790 億美元", "創新高"]],
+   "say": [["產品與需求", ["iPhone 營收 576 億美元、年增約 17%，創 9 月季新高；Mac 年增約 24%", "iPhone Duo 於 10 月 23 日開賣，首批銷售落在 12 月季，部分交期因供貨吃緊延到 2027 年", "供貨限制影響 iPhone、Mac 與 iPad；iPad 與穿戴裝置年減，主因去年新品比較基期高"]],
+          ["毛利率與記憶體", ["Ternus 形容記憶體價格漲幅「前所未見」", "扣除關稅退款，毛利率下滑約 1 個百分點，主要來自記憶體成本", "公司將透過 Mac、iPad、iPhone 調漲售價、既有低價庫存與其他零組件節省，抵銷部分成本"]],
+          ["AI 與股東回饋", ["Siri AI 上線的雲端成本會壓低毛利率，Siri AI 路線圖細節說得不多", "本季營運現金流約 280 億美元，回饋股東約 280 億美元", "每股季配息 0.27 美元"]]],
+   "risk": ["記憶體價格持續上漲，壓縮產品毛利率", "iPhone Duo 等新品供貨吃緊，可能延後出貨", "本季毛利率與 EPS 含一次性關稅退款（約 0.05 美元），不會持續"],
+   "src": [["Apple Newsroom：Apple reports fourth quarter results", "https://www.apple.com/in/newsroom/2026/11/apple-reports-fourth-quarter-results/"],
+           ["9to5Mac：Apple says memory costs and Siri AI will weigh on holiday quarter profit margins", "https://9to5mac.com/2026/11/02/apple-says-memory-costs-and-siri-ai-will-weigh-on-holiday-quarter-profit-margins/"],
+           ["iThinkDiff：Apple Revenue Rises 12% to $114.5 Billion Under CEO John Ternus", "https://www.ithinkdiff.com/apple-q4-2026-results-revenue-114-5-billion/"],
+           ["The Next Web：Apple sees margins falling to 45% as memory chip prices keep climbing", "https://thenextweb.com/news/apple-earnings-q4-2026-memory-costs-margins"]]
+ }],
+ "tl": [["2026-10", "iPhone Duo 於 10 月 23 日開賣"], ["2026-11", "John Ternus 以執行長身分主持首場法說會"]],
+ "pipe": [["iPhone Duo", "量產", "10 月 23 日開賣，供貨吃緊，部分交期延到 2027 年", "12 月季 iPhone 營收與交期變化"],
+          ["Siri AI", "量產", "列入假期新品陣容，雲端成本壓低毛利率", "後續功能推出與成本揭露"]]
+}

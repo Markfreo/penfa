@@ -1,0 +1,25 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-24",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第三季營收 549 億美元、年增 103%，AI 伺服器在手訂單創新高 1,323 億美元，全年財測上調到 2,020 億美元",
+   "sub": "營收 549 億美元（年增 103%）、毛利率 21.0%、營業利益 74 億美元（年增 251%）；EPS 8.82 美元，非 GAAP EPS 9.45 美元",
+   "kp": [["2027 財年（至 2027 年 1 月）營收財測", "2,020 億美元", "原為 1,920 億美元，年增 78%"],
+          ["2027 財年 AI 伺服器營收財測", "780 億美元", "原為 740 億美元，年增 216%"],
+          ["第四季營收財測", "563 億美元", "年增 69%；非 GAAP EPS 8.40 美元"],
+          ["AI 在手訂單", "1,323 億美元", "本季新接 AI 訂單 602 億美元"]],
+   "say": [["AI 伺服器需求", ["AI 最佳化伺服器營收 220 億美元、年增 291%", "營運長 Jeff Clarke 預期 2027 年需求與供給的缺口會擴大", "被問到資料中心延宕時，他說沒有客戶延後訂單"]],
+           ["傳統伺服器與儲存", ["傳統伺服器與網通營收 150 億美元、年增 235%", "儲存營收 49 億美元、年增 24%", "ISG 營業利益率 17.0%"]],
+           ["獲利與股東回饋", ["財務長 David Kennedy 說非 GAAP 營業費用占營收約 7%，是公司 42 年來最低", "本季透過買回與股息回饋股東 49 億美元，董事會另核准 250 億美元庫藏股"]]],
+   "risk": ["零組件供應吃緊，公司把稀缺零件優先分配給伺服器與儲存", "PC 事業獲利下滑：CSG 營業利益年減 6%、消費型 PC 營收年減 15%", "AI 在手訂單轉為營收的時程未揭露"],
+   "src": [["Dell 2027 財年第三季財報新聞稿（SEC 8-K）", "https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm"],
+           ["Constellation Research：Dell delivers blowout Q3", "https://www.constellationr.com/insights/news/dell-delivers-blowout-q3-gains-operating-leverage"],
+           ["Crypto Briefing：Dell Technologies raises fiscal 2027 guidance after record revenue", "https://cryptobriefing.com/dell-raises-fiscal-2027-guidance-ai-servers/"],
+           ["The Next Platform：Dell Is Finally Making Money On GenAI As Traditional Servers Boom", "https://www.nextplatform.com/compute/2026-11-25/dell-is-finally-making-money-on-genai-as-traditional-servers-boom/5312184"]]
+ }],
+ "tl": [["2026-11", "董事會核准新增 250 億美元庫藏股授權"],
+        ["2026-11", "全年營收財測由 1,920 億美元上調到 2,020 億美元"]],
+ "pipe": [["AI 最佳化伺服器", "量產", "第三季營收 220 億美元，在手訂單 1,323 億美元", "第四季約 235 億美元 AI 伺服器營收能否達成"],
+          ["傳統伺服器與網通", "量產", "第三季營收 150 億美元、年增 235%", "零組件供應能否跟上"]]
+}

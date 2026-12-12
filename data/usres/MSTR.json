@@ -1,0 +1,25 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-29",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "比特幣回升帶來 209 億美元營業利益，但今年每股比特幣含量下降，財務長請辭",
+   "sub": "軟體營收 1.25 億美元（年減 3%）、毛利率約 71%；比特幣公允價值利益推升淨利 195.3 億美元、EPS 44.75 美元；前三季仍淨損 12.3 億美元",
+   "kp": [["比特幣持有量", "848,517 顆", "截至 10 月 25 日，總成本約 640.2 億美元、平均每顆約 75,446 美元"],
+          ["今年以來 BTC Yield", "-3.7%", "每股對應的比特幣數量今年下降"],
+          ["美元準備（USD Assets）", "50.7 億美元", "公司說可支應約 3.4 年的特別股股息與利息"],
+          ["STRC 特別股股息率", "12%", "11 月 1 日起改為每日配息"]],
+   "say": [["比特幣與市場看法", ["執行董事長 Michael Saylor 說比特幣正處在下一波多頭的起點", "長期目標是 7 年內讓每股比特幣含量（sats）翻倍"]],
+           ["數位信用（特別股）", ["數位信用產品可能成為買進比特幣的主要資金來源", "目標每年數位信用發行量為比特幣準備的 10%～20%", "STRC 價格低於 100 美元面額時會持續買回，今年已買回約 20.4 億美元"]],
+           ["資金調度與人事", ["第三季買進 7,218 顆比特幣，另賣出 5,552 顆用來支付特別股股息與買回 STRC", "財務長 Andrew Kang 11 月 5 日離任，Reza Virasteh 2027 年 1 月 1 日接任"]]],
+   "risk": ["獲利幾乎全由比特幣價格決定，價格下跌會造成大額帳面虧損", "賣比特幣支應股息與買回，使每股比特幣含量下降", "特別股股息負擔高，仰賴資本市場持續籌資"],
+   "src": [["Bitcoin Treasuries：Strategy Reports Record $21 Billion Q3 Operating Income as CFO Steps Down", "https://bitcointreasuries.net/news/strategy-reports-record-dollar21-billion-q3-operating-income-as-cfo-steps-down"],
+           ["Quartr：Strategy Q3 2026 法說會摘要", "https://quartr.com/events/strategy-inc-mstr-q3-2026_3Pb99vaz"],
+           ["Crypto Briefing：Strategy reports $19.5B Q3 profit on Bitcoin gains", "https://cryptobriefing.com/bitcoin-gains-q3-strategy-insights/"]]
+ }],
+ "tl": [["2026-11", "STRC 特別股改為每日配息；財務長 Andrew Kang 離任"],
+        ["2026-10", "股東會通過 STRF、STRK、STRD 自 2027 年 1 月起改為每日配息"],
+        ["2026-09", "第三季透過普通股 ATM 增資淨募 54.1 億美元，買進 7,218 顆比特幣"]],
+ "pipe": [["數位信用產品（STRC 等特別股）", "量產", "公司說已有十檔、名目價值約 160 億美元", "STRC 能否穩定在 100 美元面額附近"],
+          ["代幣化發行", "研發", "公司預期美國代幣化規範未來 12 個月會演變，未承諾時程", "美國法規進展"]]
+}

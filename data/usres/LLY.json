@@ -1,0 +1,26 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-29",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "營收年增 39% 達 244 億美元，全年營收財測上修到 910～920 億美元",
+   "sub": "第三季營收 244 億美元；毛利率約 83.9%；EPS 7.22 美元（非 GAAP 7.48 美元，含每股 4.57 美元的取得研發中技術費用）",
+   "kp": [["2026 全年營收財測", "910～920 億美元", "前次為 850～870 億美元，中位數上修 55 億美元"],
+          ["2026 全年非 GAAP EPS 財測", "35.00～36.00 美元", "本業上修 4.07 美元，但被第三季併購的 4.57 美元費用抵銷"],
+          ["銷量與價格", "銷量 +53%、實現價格 −15%", "價格下滑抵銷部分銷量成長（報導）"],
+          ["Mounjaro＋Zepbound 營收", "約 161 億美元", "約占總營收 66%"]],
+   "say": [["減重與糖尿病藥", ["Mounjaro 全球營收 107 億美元、年增 65%，美國以外年增 93%（中國納入醫保目錄後價格較低）", "Zepbound 美國營收 53 億美元、年增 48%，受惠需求強勁與美國肥胖用藥給付擴大", "公司簡報顯示 Lilly 在美國以外腸泌素（incretin）市場市占約 58%"]],
+           ["新藥與研發進度", ["口服減重藥 Foundayo（orforglipron）已在全球上市，第三季營收 1.84 億美元，低於市場預期（報導）", "三重促效劑 retatrutide 在第二型糖尿病頭對頭試驗中減重 20%～21%，對照 semaglutide 2 mg 為 9.4%（報導）", "Jaypirca 獲美國 FDA 擴大適應症，用於部分未經治療的 CLL/SLL 病患"]],
+           ["財測與投資", ["公司說營收成長來自 Mounjaro、Zepbound 全球需求、Foundayo 上市，以及腫瘤、免疫、神經科新產品營收倍增", "第三季業務拓展（併購授權）產生每股 4.57 美元的取得研發中技術費用", "管理層在法說會說明 2027 年的成長動能與逆風，但未給數字（報導）"]]],
+   "risk": ["藥價持續下滑，第三季實現價格年減 15%", "Foundayo 初期銷售低於市場預期", "retatrutide 非法黑市與仿製品問題，公司呼籲平台與監管單位處理"],
+   "src": [["Lilly reports third-quarter 2026 financial results（PR Newswire）", "https://www.prnewswire.com/news-releases/lilly-reports-third-quarter-2026-financial-results-raises-full-year-guidance-and-highlights-regulatory-progress-across-the-portfolio-302922907.html"],
+           ["Reuters：Eli Lilly lifts revenue outlook as weight-loss shot demand soars", "https://www.reuters.com/business/healthcare-pharmaceuticals/eli-lilly-lifts-revenue-outlook-weight-loss-drug-sales-trims-profit-view-deal-2026-10-29/"],
+           ["Lilly Q3 2026 Earnings Call 簡報", "https://investor.lilly.com/static-files/4580c401-611c-406b-8964-88cb8d887bd4"],
+           ["AlphaSense：Eli Lilly Q3 2026 Analysis & Highlights", "https://www.alpha-sense.com/earnings/lly/"]]
+ }],
+ "tl": [["2026-10", "全年營收財測上修到 910～920 億美元"],
+        ["2026-10", "Jaypirca 獲 FDA 擴大適應症（未經治療的 CLL/SLL）"],
+        ["2026-12", "FDA 核准 Foundayo，第二型糖尿病與肥胖成人可在美國取得（報導）"]],
+ "pipe": [["Foundayo（orforglipron）口服 GLP-1", "量產", "已全球上市，第三季營收 1.84 億美元", "美國糖尿病適應症放量與國際上市速度"],
+          ["retatrutide 三重促效劑", "驗證", "第二型糖尿病頭對頭試驗減重 20%～21%", "肥胖適應症申請上市時程"]]
+}

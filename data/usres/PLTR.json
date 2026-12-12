@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-02",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "營收年增 96% 首度破 20 億美元，美國商業營收首次超過美國政府營收",
+   "sub": "第三季營收 23.1 億美元、年增 96%；毛利率約 83.4%；GAAP 營益率 47%；GAAP 與調整後 EPS 皆 0.44 美元",
+   "kp": [["第四季營收財測", "26.49～26.53 億美元", "季增約 15%"],
+          ["2026 全年營收財測", "85.30～85.34 億美元", "年增約 91%，再次上修"],
+          ["2026 美國商業營收財測", "超過 35.59 億美元", "年增至少 143%"],
+          ["2026 調整後自由現金流財測", "48～50 億美元", "上修"]],
+   "say": [["美國商業客戶", ["美國商業營收 9.84 億美元、年增 148%、季增 29%，首度超過美國政府營收", "本季簽下美國商業合約總值（TCV）14.63 億美元、年增 11%；美國商業剩餘合約價值 65.17 億美元、年增 79%", "淨美元留存率 165%，較上季提高 8 個百分點"]],
+           ["美國政府", ["美國政府營收 9.53 億美元、年增 96%、季增 18%", "美國總營收 19.37 億美元、年增 119%，占總營收約 84%"]],
+           ["獲利與現金流", ["GAAP 營業利益 10.85 億美元、營益率 47%；調整後營益率 62%", "營業現金流 12.05 億美元、調整後自由現金流 12.2 億美元", "「Rule of 40」分數 158%；Karp 對 CNBC 說企業不要以為可以延後導入 AI"]]],
+   "risk": ["美國商業剩餘合約價值季增僅 4%，新簽合約成長慢於營收成長", "營收高度集中在美國，國際營收約 3.8 億美元、占比約 16%", "美國政府營收受國防預算與合約時程影響"],
+   "src": [["Palantir Reports Q3 2026 U.S. Comm Revenue Growth of 148% Y/Y（Palantir IR）", "https://investors.palantir.com/news-details/2026/Palantir-Reports-Q3-2026-U-S--Comm-Revenue-Growth-of-148-YY-and-Revenue-Growth-of-96-YY-Raises-FY-2026-Revenue-Guidance-to-91-YY-Growth-and-U-S--Comm-Revenue-Guidance-to-143-YY-Crushing-Consensus-Expectations/"],
+           ["CNBC：Palantir reports booming U.S. commercial revenue growth, topping government for first time", "https://www.cnbc.com/2026/11/02/palantir-pltr-earnings-q3-2026.html"],
+           ["Palantir Q3 2026 Business Update", "https://investors.palantir.com/files/Palantir%20-%20Q3%202026%20Business%20Update.pdf"],
+           ["Palantir Q3 2026 Letter to Shareholders", "https://www.palantir.com/q3-2026-letter/en/"]]
+ }],
+ "tl": [["2026-11", "全年營收財測上修到 85.3 億美元，年增約 91%"]],
+ "pipe": []
+}

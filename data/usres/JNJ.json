@@ -1,0 +1,25 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-13",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "營收年增 5.9% 並上調全年財測，但滑石粉和解一次性費用使 GAAP EPS 僅 0.09 美元",
+   "sub": "2026Q3 營收 254.0 億美元、年增 5.9%，GAAP EPS 0.09 美元（去年同期 2.12 美元），調整後 EPS 2.59 美元、年減 7.5%",
+   "kp": [["2026 全年營收財測", "1,010～1,014 億美元", "中位數 1,012 億美元，年增 7.4%；原本中位數 1,011 億美元"],
+          ["2026 全年調整後 EPS 財測", "11.05～11.15 美元", "中位數 11.10 美元，比前次上調 0.06 美元"],
+          ["創新藥物（製藥）營收", "167.6 億美元", "年增 7.7%"],
+          ["醫療科技營收", "86.4 億美元", "年增 2.5%"]],
+   "say": [["製藥成長動能", ["成長來自 TREMFYA、DARZALEX、CARVYKTI、TECVAYLI、RYBREVANT/LAZCLUZE、ERLEADA、SPRAVATO、CAPLYTA", "STELARA 面臨生物相似藥競爭，拖累成長約 6.9 個百分點"]],
+           ["一次性費用與併購", ["提出卵巢癌滑石粉訴訟和解方案，認列一次性特別費用", "完成收購 Firefly Bio（下一代腫瘤藥），並與 Sail Biomedicines 合作開發自體免疫疾病的體內 CAR-T"]],
+           ["新產品與長期目標", ["OTTAVA 手術機器人取得 FDA 上市許可，IMAAVY 取得溫型自體免疫溶血性貧血適應症核准", "執行長 Joaquin Duato 說，更清楚看到本十年末達到雙位數成長"]]],
+   "risk": ["滑石粉和解仍是提案，後續訴訟發展仍有不確定性", "STELARA 生物相似藥侵蝕營收", "醫療科技成長僅 2.5%，骨科分拆進行中"],
+   "src": [["Johnson & Johnson Reports Q3 2026 Results; Raises 2026 Guidance", "https://www.jnj.com/media-center/press-releases/johnson-johnson-reports-q3-2026-results-raises-2026-guidance"],
+           ["MD+DI：嬌生逼近千億美元營收，醫療科技表現較弱", "https://www.mddionline.com/business/j-j-inches-closer-to-100-billion-will-a-medtech-stumble-cloud-the-story-"],
+           ["嬌生 2026 Enterprise Business Review", "https://www.jnj.com/media-center/press-releases/enterprise-business-review-2026"]]
+ }],
+ "tl": [["2026-12", "Enterprise Business Review：預估 2027 年營運營收成長 5～6%，2026～2032 年整體成長目標 7～9%"],
+        ["2026-10", "提出卵巢癌滑石粉訴訟和解方案，第三季認列一次性特別費用"],
+        ["2026-10", "完成收購 Firefly Bio，並與 Sail Biomedicines 合作"]],
+ "pipe": [["OTTAVA 手術機器人", "量產", "已取得 FDA 上市許可", "醫院導入進度"],
+          ["RYBREVANT FASPRO（頭頸癌）", "驗證", "FDA 給予優先審查", "FDA 核准結果"]]
+}

@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-05",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "營收年增 39% 創近四年最快，第三度上調全年財測",
+   "sub": "2026Q3 營收 7.83 億美元、年增 39%，非 GAAP 毛利率 72.4%，非 GAAP EPS 0.38 美元；年化營收突破 30 億美元",
+   "kp": [["第四季營收財測", "8.45～8.46 億美元", "年增約 38%；非 GAAP EPS 0.43 美元"],
+          ["2026 全年營收財測", "29.63～29.64 億美元", "原本 28.64～28.70 億美元，年增約 37%"],
+          ["2026 全年非 GAAP EPS 財測", "1.35 美元", "原本 1.25～1.26 美元"],
+          ["年花費逾 10 萬美元大客戶", "超過 5,000 家", "本季新增家數創紀錄"]],
+   "say": [["AI 代理人帶來的需求", ["執行長 Matthew Prince 說，公司已打造給 AI 網路用的開發平台", "AI 代理人帶動的工作負載會提高對可擴充雲端基礎設施的需求，公司主打 isolate 架構，跟容器式雲端做區隔"]],
+           ["開發者平台與大型合約", ["Workers 活躍開發者突破 1,000 萬", "更多客戶簽訂或續約 pool-of-funds（預付額度）合約，而且用得比預期快，成為主要成長動力"]],
+           ["獲利時程", ["公司預期 2026 年第四季達到 GAAP 獲利，比投資人日設定的 2028 年提前", "第三季自由現金流 8,210 萬美元，占營收 10%"]]],
+   "risk": ["毛利率下滑：非 GAAP 毛利率由一年前的 75.3% 降到 72.4%", "銷售組織轉型的執行風險，營收長 Mark Anderson 退休、由 Christian Smith 接任", "資料中心建置趨勢變化可能影響擴張速度"],
+   "src": [["Cloudflare 第三季財報新聞稿（SEC 8-K）", "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000060/q326exhibit991.htm"],
+           ["StockStory：NET Q3 2026 法說深度整理", "https://stockstory.org/us/stocks/nyse/net/news/earnings-call/net-q3-2026-deep-dive-broad-based-demand-and-ai-momentum-drive-outperformance"],
+           ["The Next Web：Cloudflare 近 4 年最快成長並上調財測", "https://thenextweb.com/news/cloudflare-q3-2026-earnings-39-percent-growth-raises-outlook"],
+           ["Nasdaq：Cloudflare Q3 2026 法說會逐字稿", "https://www.nasdaq.com/articles/cloudflare-net-q3-2026-earnings-call-transcript"]]
+ }],
+ "tl": [["2026-11", "全年營收與 EPS 財測年內第三度上調"],
+        ["2026-11", "任命 Christian Smith 為營收長（President of Revenue），接替退休的 Mark Anderson"]]
+}

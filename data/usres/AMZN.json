@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-29",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "AWS 年增 39% 創近五年最快，營益率 13.9% 創新高，但自由現金流轉為大幅流出",
+   "sub": "第三季營收 2,019 億美元、年增 12%；毛利率約 53.2%；EPS 1.89 美元；營業利益 281 億美元",
+   "kp": [["第四季營收財測", "2,400～2,470 億美元", "年增 12%～16%，匯率約有 0.6 個百分點逆風"],
+          ["第四季營業利益財測", "285～335 億美元", "去年同期 250 億美元"],
+          ["2026 年資本支出", "約 2,200 億美元", "多數用在 AWS；公司說 2027 年會「明顯更多」"],
+          ["AWS 未認列合約（backlog）", "5,780 億美元", "年增三位數百分比"]],
+   "say": [["AWS 與 AI 雲端", ["AWS 營收 460 億美元、年增 39.3%，年化營收規模 1,840 億美元，部門營業利益 178 億美元", "Jassy 預期 AWS 在 2027 與 2028 年都能成長超過 40%，5～10 年內可能成為兆美元營收的事業", "自研晶片 Trainium 與 Graviton 的營收承諾都年增 20 倍以上，Bedrock 多數跑在 Trainium 上；計畫 2027 年底開始對外銷售 Trainium（報導）"]],
+           ["電商與廣告", ["今年 Prime Day 大多移到第二季，若排除此影響，第三季營收年增率約再高 4 個百分點", "廣告營收 196 億美元、年增 12%，公司說受 Prime Day 移期約 8.5 個百分點拖累，第四季預期回到年增百分之十幾後段", "生鮮雜貨與當日到貨持續擴大，Prime 會員每月生鮮訂單一年增加超過 3 倍"]],
+           ["投資與現金流", ["第三季資本支出 759 億美元，主要投入 AWS 與 AI 算力", "近 12 個月自由現金流為流出 424 億美元，一年前為流入 148 億美元", "公司說會加快資本支出回收並延長設備使用年限，看得到具吸引力的投資報酬"]]],
+   "risk": ["AI 資本支出大幅增加，自由現金流連兩季為負", "記憶體等零組件漲價與新設備折舊壓縮 AWS 利潤率", "第三季 EPS 與營收低於市場預期，盤後股價一度跌逾 6%（報導）"],
+   "src": [["Amazon.com Announces Third Quarter Results（Amazon IR）", "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/"],
+           ["CNBC：Amazon Q3 earnings report 2026", "https://www.cnbc.com/2026/10/29/amazon-amzn-q3-earnings-report-2026.html"],
+           ["Amazon Q3 2026 Earnings Call Transcript（TickerTrends）", "https://tickertrends.io/transcripts/AMZN/Q3-earnings-transcript-2026"],
+           ["TrendSpider：Amazon Q3 Earnings: AWS Surges 39% & EPS Miss", "https://trendspider.com/blog/amazon-amzn-q3-2026-earnings-aws-growth-eps-miss/"]]
+ }],
+ "tl": [["2026-10", "第三季資本支出 759 億美元，全年資本支出預估約 2,200 億美元"],
+        ["2026-10", "公司表示 2027 年底起將對外銷售自研 AI 晶片 Trainium（報導）"]],
+ "pipe": [["Trainium 自研 AI 晶片", "量產", "營收承諾年增 20 倍以上，多數 Bedrock 工作負載跑在 Trainium 上", "2027 年底是否如期對外銷售"]]
+}

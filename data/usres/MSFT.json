@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-28",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "FY2027 第一季營收 923 億美元、年增 19%，Azure 年增 48% 並首度揭露營收 332 億美元",
+   "sub": "毛利率約 67.8%、營益率約 49.8%，EPS 4.92 美元；改為兩大部門揭露，商用未履約合約（RPO）年增 73% 到 6,770 億美元",
+   "kp": [["第二季營收（財測）", "960～971 億美元", "中位數年增約 18.8%，高於市場預期約 956 億美元（報導）"],
+          ["第二季 Azure 成長（財測）", "固定匯率年增 49～50%", "市場預期約 45.1%（報導）"],
+          ["第二季資本支出", "超過 500 億美元", "第一季為 452 億美元（含融資租賃），年增約 30%"],
+          ["商用 RPO", "6,770 億美元", "年增 73%"]],
+   "say": [["Azure 與算力", ["Amy Hood 說需求仍大於供給", "部分第三方算力供應商交付延遲，第一季資本支出低於原計畫", "資本支出約 75% 用於 GPU、CPU 等短年限資產，前三季約 66%"]],
+          ["新部門與 Copilot", ["改為「Agents and Infra」與「Devices and Consumer」兩大部門；前者營收 768 億美元、年增 25%，後者 155 億美元、年減 3%", "Microsoft 365 Copilot 使用者季增 50%，Nadella 未揭露付費席次", "Hood 說 Microsoft 365 E7 方案已成長到「數百萬席次」"]],
+          ["現金流與資金", ["自由現金流 186 億美元、年減 27%", "Hood 說 FY2027 全年自由現金流會維持正數，必要時可利用債券市場籌資"]]],
+   "risk": ["算力供不應求，第三方供應商交付延遲", "記憶體與儲存成本上升使 PC 銷售疲弱，裝置與 Windows 授權營收年減 22%", "資本支出大增壓低自由現金流"],
+   "src": [["SiliconANGLE：Microsoft's stock rises on solid earnings and revenue beat with Azure growing 48%", "https://siliconangle.com/2026/10/28/microsofts-stock-rises-on-solid-earnings-and-revenue-beat-with-azure-growing-48/"],
+           ["INSIDE：〈財報〉Azure 成長 48%！微軟 Q1 營收獲利均超預期", "https://www.inside.com.tw/article/42759-microsoft-fy2027-q1-earnings-azure-48-percent-capex-free-cash-flow"],
+           ["Zacks：Microsoft Q1 earnings beat estimates as cloud accelerates", "https://www.zacks.com/stock/news/3018768/microsoft-q1-earnings-beat-estimates-as-cloud-accelerates"],
+           ["Redmond：Microsoft revenue jumps as Azure and AI demand fuel growth", "https://redmondmag.com/articles/2026/10/30/microsoft-revenue-jumps-as-azure-and-ai-demand--fuel-growth.aspx"]]
+ }],
+ "tl": [["2026-10", "財報改為 Agents and Infra、Devices and Consumer 兩大部門，並首度揭露 Azure 營收金額"]],
+ "pipe": [["Microsoft 365 Copilot／E7 方案", "量產", "Copilot 使用者季增 50%，E7 達數百萬席次", "付費席次是否揭露與營收貢獻"]]
+}

@@ -1,0 +1,25 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-05",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "7～9 月營業利益年增 34%、六季來首度成長，上修全年財測並宣布 14 兆日圓股東回饋",
+   "sub": "單季營收 13.44 兆日圓（約 850 億美元）、年增 8.6%；營業利益 1.128 兆日圓（約 71 億美元），營益率約 8.4%；歸屬母公司淨利 7,594 億日圓、年減 18.5%",
+   "kp": [["全年（至 2027 年 3 月）營業利益財測", "3.9 兆日圓（約 248 億美元）", "較前次財測上修約 15%"],
+          ["全年營收財測", "53.5 兆日圓", "由 54 兆日圓小幅下修"],
+          ["全年淨利財測", "3.57 兆日圓", "由 3.25 兆日圓上修"],
+          ["股東回饋計畫", "最多 14 兆日圓（約 890 億美元）", "至 2031 年 3 月，前五年為 7 兆日圓"]],
+   "say": [["獲利與財測", ["上修原因是營運改善、價值鏈收入擴大與美國關稅成本降低，抵銷原物料上漲、洪水與地震干擾", "全年匯率假設改為 1 美元兌 157 日圓（原 160 日圓）", "上半年營收 26.96 兆日圓、年增 9.5%，每股盈餘 185.97 日圓"]],
+           ["油電混合車與中國市場", ["伊朗戰爭後油價大漲，油電混合車需求強勁，是公司抵抗產業下滑的主因（報導）", "財務長宮崎洋一說中國市占率下滑已止住，開始收復部分失土", "上半年北美營業利益 1,662 億日圓，由去年同期虧損轉盈"]],
+           ["資本配置與新事業", ["2030 財年前研發與資本投資至少 22 兆日圓", "2031 年 3 月前把淨流動資產由約 9.5 兆日圓降到 7 兆日圓", "成立機器人事業，提供製造業等產業使用，定位為未來成長支柱"]]],
+   "risk": ["中東局勢與原物料價格上漲推高成本", "中國市場銷量下滑與中國電動車廠競爭", "美國關稅影響尚未完全消化，財務長說還沒從關稅與中東情勢完全恢復"],
+   "src": [["Reuters：Toyota hikes annual outlook and unveils $89 billion shareholder return plan", "https://www.reuters.com/business/autos-transportation/toyota-profit-surges-34-first-rise-six-quarters-2026-11-05/"],
+           ["Toyota Pressroom：TMC Announces April Through September 2026 Financial Results", "https://pressroom.toyota.com/tmc-announces-april-through-september-2026-financial-results/"],
+           ["Yahoo Finance（Just Auto）：Toyota raises annual profit forecast despite lower sales outlook", "https://finance.yahoo.com/markets/stocks/articles/toyota-raises-annual-profit-forecast-104958359.html"],
+           ["CBT News：Toyota raises annual earnings forecast as operating profit climbs 34%", "https://www.cbtnews.com/toyota-annual-earnings-34/"]]
+ }],
+ "tl": [["2026-11", "宣布至 2031 年 3 月最多 14 兆日圓股東回饋計畫，東京股價當日漲 17%"],
+        ["2026-11", "成立機器人事業，定位為未來成長支柱"],
+        ["2026-11", "投資 36 億美元把 Tacoma 皮卡生產移到德州，預計 2030 年前完成（報導）"]],
+ "pipe": [["機器人事業", "研發", "2026 年 11 月宣布成立，提供製造業與其他產業機器人", "產品與客戶落地時程"]]
+}

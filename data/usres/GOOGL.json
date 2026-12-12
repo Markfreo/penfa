@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-28",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第三季營收 1,276 億美元、年增 25%，Google Cloud 營收翻倍到 307 億美元、未認列合約 5,610 億美元",
+   "sub": "營業利益 406 億美元、年增 30%，營益率 31.8%；業外約 82 億美元損失使 EPS 降到 2.12 美元；搜尋營收年增 12%，成長放緩",
+   "kp": [["2026 年資本支出（財測）", "1,950～2,050 億美元", "維持不變；公司說 2027 年將大幅增加"],
+          ["Google Cloud 未認列合約（backlog）", "5,610 億美元", "略超過 55% 預計在 24 個月內認列為營收"],
+          ["第三季資本支出", "514 億美元", "營運現金流 423 億美元，自由現金流約負 91 億美元"],
+          ["Google Cloud 營益率", "36.2%", "一年前為 23.7%"]],
+   "say": [["雲端與 TPU", ["Google Cloud 營收 307 億美元、年增 103%，營業利益 111 億美元", "TPU 系統銷售帶動雲端成長，Pichai 說正努力增加產能以滿足長期需求", "第一方模型 API 每分鐘處理近 320 億個 token，季增 40%"]],
+          ["搜尋與廣告", ["Pichai 說搜尋查詢量年增率為近五年最高", "Philipp Schindler 說正在 AI Overviews 與 AI Mode 擴大高品質廣告", "搜尋營收 634 億美元、年增 12%，較上季放緩；公司說匯率是主因，另有歐盟取消小額免稅影響亞太零售廣告主"]],
+          ["Gemini 與投資", ["Gemini App 使用者突破 10 億", "2027 年資本支出將大幅增加，未給具體數字"]]],
+   "risk": ["廣告營收 820 億美元，低於市場預期（報導）", "資本支出大增，連續兩季自由現金流為負", "算力產能不足限制雲端需求滿足，折舊與能源成本壓縮雲端毛利"],
+   "src": [["9to5Google：Alphabet Q3 2026 earnings", "https://9to5google.com/2026/10/28/alphabet-q3-2026-earnings/"],
+           ["Analytics India Magazine：Alphabet revenue jumps 25% as Google Cloud doubles, search growth slows", "https://analyticsindiamag.com/ai-news/alphabet-revenue-jumps-25-as-google-cloud-doubles-search-growth-slows"],
+           ["Neoteo：Alphabet's Q3 2026 results: search and cloud grow, free cash flow is negative", "https://www.neoteo.com/en/alphabets-q3-2026-results-search-and-cloud-grow-free-cash-flow-is-negative"],
+           ["Quartr：Alphabet Q3 2026 earnings summary", "https://quartr.com/events/alphabet-inc-goog-q3-2026_3ebmqmdr"]]
+ }],
+ "tl": [["2026-10", "Gemini App 使用者突破 10 億"]],
+ "pipe": [["TPU 系統對外銷售", "量產", "帶動 Google Cloud 成長，公司為此備貨", "產能擴充速度與 2027 年資本支出"],
+          ["AI Mode／AI Overviews 廣告", "量產", "正擴大到更多用戶與查詢", "搜尋營收成長能否回升"]]
+}

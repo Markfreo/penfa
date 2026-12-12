@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-13",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第三季淨利 153 億美元，淨利息收入年增 13%，上調全年淨利息收入財測，但庫藏股大減",
+   "sub": "管理基礎營收 509 億美元（年增 8%）、淨利 153 億美元、EPS 5.57 美元（排除證券處分損失為 5.75 美元）；ROTCE 20%、CET1 比率約 13.9%",
+   "kp": [["2026 年淨利息收入財測", "約 1,062 億美元", "7 月時為約 1,055 億美元；不含交易業務約 972 億美元"],
+          ["2026 年調整後費用財測", "約 1,086 億美元", "原為約 1,075 億美元，反映業務量增加"],
+          ["2026 年信用卡淨沖銷率", "約 3.2%", "維持不變，年初為約 3.4%"],
+          ["第四季淨利息收入", "約 280 億美元", "第四季費用約 275 億美元"]],
+   "say": [["獲利來源", ["淨利息收入 271 億美元、年增 13%；非利息收入 238 億美元、年增 3%", "投資銀行手續費 30 億美元、年增 14%；交易業務營收 103 億美元、年增 15%，其中股票交易年增 49%", "資產與財富管理客戶淨流入 2,630 億美元，管理資產 5.2 兆美元"]],
+           ["資本運用", ["本季淨買回庫藏股僅 6.64 億美元，較上季大減", "執行長 Jamie Dimon 說會隨時間以很有吸引力的報酬運用資本", "普通股股息 44 億美元（每股 1.65 美元）"]],
+           ["總體經濟看法", ["Dimon 說企業投資強勁、消費支出持續", "同時點出龐大財政赤字、通膨黏著、資產價格偏高、利率上升與地緣政治風險，認為或許可控"]]],
+   "risk": ["財政赤字、通膨黏著與利率上升等總體風險", "本季增提信用損失準備 5.39 億美元，信用成本可能上升", "有媒體報導調整後 EPS 低於市場預期"],
+   "src": [["Pulse 2.0：JPMorgan Chase Reports $15.3 Billion Q3 Profit As Revenue Rises 8%", "https://pulse2.com/jpmorgan-chase-q3-2026-results"],
+           ["Money365：JPMorgan Q3 2026 Earnings: EPS Miss, Higher NII Outlook, 84% Buyback Cut", "https://www.money365.market/articles/jp-morgan-q3-2026-earnings-analysis"],
+           ["Fortune：JPMorgan Chase Q3 2026 Earnings Call Transcript", "https://fortune.com/company/jpmorgan-chase/earnings/q3-2026/"],
+           ["AP（KSAT 轉載）：Big banks post strong Q3 profits but warn higher rates and inflation could bite", "https://www.ksat.com/business/2026/10/13/big-banks-post-strong-q3-profits-but-warn-higher-rates-and-inflation-could-bite/"]]
+ }],
+ "tl": [["2026-10", "第三季淨買回庫藏股降到 6.64 億美元，較第二季減少約 84%（報導）"],
+        ["2026-10", "上調 2026 年淨利息收入與費用財測"]]
+}

@@ -1,0 +1,22 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-03",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "資料中心營收年增 97% 達 85 億美元，第四季財測上看 170 億美元",
+   "sub": "2026Q3 營收 133.8 億美元、年增 45%，非 GAAP 毛利率 56%，GAAP EPS 1.46 美元、非 GAAP EPS 2.09 美元",
+   "kp": [["第四季營收財測", "約 170 億美元 ±3%", "中位數年增約 66%、季增約 27%"],
+          ["第四季非 GAAP 毛利率財測", "約 55%", "第三季為 56%"],
+          ["資料中心營收占比", "64%", "一年前為 47%"],
+          ["資料中心營益率", "34%", "一年前為 25%"]],
+   "say": [["MI450／Helios", ["本季開始量產出貨 MI455X，Anthropic、Meta、Microsoft、OpenAI、Oracle 已啟用首批 Helios 機櫃", "預期第四季 Helios 部署會大幅增加，OEM 與 ODM 夥伴開始出貨系統"]],
+           ["供需與 CPU", ["需求大於供給，已和供應鏈確保晶圓、載板、先進封裝與記憶體", "AI 代理人工作負載同時帶動加速器與 EPYC 伺服器 CPU 需求，企業端 EPYC 銷售創新高"]],
+           ["2027 展望", ["執行長蘇姿丰說對 2027 年資料中心成長非常樂觀", "財務長 Jean Hu 預期營收與獲利成長加速"]]],
+   "risk": ["遊戲營收年減 40% 至 7.73 億美元，用戶端與遊戲合計年減 8%", "供給吃緊，產能能否跟上需求", "庫存季增 35%，自由現金流 5.54 億美元，低於一年前的 15.3 億美元"],
+   "src": [["Constellation Research：AMD Q3 資料中心營收近倍增", "https://www.constellationr.com/insights/news/amd-q3-shines-data-center-revenue-nearly-doubles"],
+           ["Let's Data Science：AMD Q3 資料中心營收成長 97%", "https://letsdatascience.com/news/amd-reports-record-q3-as-data-center-revenue-rises-97-d2aab34a"],
+           ["24/7 Wall St.：MI450 拉貨推升 AMD 第三季", "https://247wallst.com/cards/amd-q3-2026-earnings-amd-01m6hmj4zqap5g5ben7dy2zv78"]]
+ }],
+ "pipe": [["Instinct MI450 系列（MI455X）", "量產", "第三季開始量產出貨", "第四季出貨規模與毛利率"],
+          ["Helios 機櫃級系統", "量產", "主要客戶已啟用首批機櫃", "第四季 OEM／ODM 出貨後部署量"]]
+}
