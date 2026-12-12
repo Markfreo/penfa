@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-12-02",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第三季營收 116 億美元、年增 13%，非 GAAP EPS 4.14 美元優於預期，但第四季財測受美元走強拖累",
+   "sub": "會計年度 2027 第三季（10 月 31 日止）營收 116.3 億美元，含 Informatica 貢獻 4.7 億美元；毛利率約 77.8%；GAAP EPS 2.47 美元、非 GAAP EPS 4.14 美元（年增 27%）；未來 12 個月合約剩餘履約義務（cRPO）336 億美元、年增 14%",
+   "kp": [["第四季營收財測", "121.4～122.9 億美元", "年增 8%～10%；非 GAAP EPS 3.39～3.41 美元"],
+          ["全年營收財測", "462.5～464 億美元", "年增 11%～12%，中間值上調 7,500 萬美元（固定匯率上調 1.75 億美元）"],
+          ["全年非 GAAP EPS 財測", "17.31～17.33 美元", "非 GAAP 營益率維持 34.3%，GAAP 營益率下修到 20.0%"],
+          ["全年營業與自由現金流成長", "約 4%～5%", "維持不變"]],
+   "say": [["AI 與 Agentforce", ["執行長 Marc Benioff 說 AI 產品的採用與使用量正在加速，第三季 AI 產品訂單年增 180%", "AI 代理工作單位（AWU）累計 152 億，第三季 72 億；公司不再揭露 Agentforce 年化經常性收入", "Benioff 說整條產品線都已加入 AI 代理功能"]],
+           ["客戶與訂單", ["超過 220 家客戶新簽訂單超過 100 萬美元，8 家超過 1,000 萬美元；1,000 萬美元以上訂單年增 167%", "Slackbot 月活躍用戶突破 200 萬、季增 75%；Slack 新客戶年增 41%", "連續第二季續約狀況健康，各客群合約期間拉長"]],
+           ["資本運用", ["250 億美元加速買回庫藏股已完成，註銷 1.33 億股，流通股數減少 14%", "本季發放股息 3.66 億美元"]]],
+   "risk": ["美元走強使第四季匯率順風縮小，財測低於市場預期，盤後股價下跌約 10%（報導）", "營業現金流年減 29%、自由現金流年減 33%", "市場擔心 AI 代理衝擊按使用者人數計價的軟體模式（報導）"],
+   "src": [["Salesforce 新聞稿：Salesforce Delivers Record Third Quarter Fiscal 2027 Results", "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/"],
+           ["Constellation Research：Salesforce delivers strong Q3, Q4 outlook hit by strong US dollar", "https://www.constellationr.com/insights/news/salesforce-delivers-strong-q3-q4-outlook-hit-strong-us-dollar"],
+           ["Let's Data Science：Salesforce drops Agentforce ARR from Q3 results", "https://letsdatascience.com/news/salesforce-drops-agentforce-arr-from-q3-results-reports-72b-bf781284"],
+           ["PPC Land：Salesforce shares drop 11% after hours despite record quarter", "https://ppc.land/salesforce-shares-drop-11-after-hours-despite-record-11-6bn-quarter/"]]
+ }],
+ "tl": [["2026-12", "250 億美元加速買回庫藏股完成，流通股數減少 14%"],
+        ["2026-04", "完成收購 AI 行銷代理公司 Qualified"]]
+}

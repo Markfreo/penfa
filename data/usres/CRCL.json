@@ -1,0 +1,25 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-04",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第三季營收 8.65 億美元、年增 17%，ARC 代幣預售貢獻 1.82 億美元，Arc 主網上線",
+   "sub": "營收與準備金收入 8.65 億美元，準備金收入 6.58 億美元（年減 8%），淨利 2.26 億美元，稀釋 EPS 0.84 美元，調整後 EBITDA 3.17 億美元（年增 85%）",
+   "kp": [["2026 全年其他收入（財測）", "3.1～3.3 億美元", "含已認列的 ARC 代幣預售收入"],
+          ["2026 全年 RLDC 利潤率（財測）", "41.7～43.7%", "第三季為 52%（營收扣掉通路分潤後的比率）"],
+          ["2026 全年調整後營業費用（財測）", "5.70～5.85 億美元", "第三季 1.39 億美元、年增 13%"],
+          ["USDC 流通量長期成長目標", "年複合成長 40%", "多年期目標維持不變"]],
+   "say": [["USDC 規模", ["第三季 USDC 平均流通量 733 億美元、年增 8%，期末 739 億美元與去年持平", "鏈上交易量 13.9 兆美元、年增 49%", "期末穩定幣市占 27%，年減 1.83 個百分點"]],
+          ["Arc 區塊鏈與 ARC 代幣", ["Arc 公開主網 9 月 16 日上線，首日超過 100 家機構與開發者參與", "完成 100 億枚 ARC 代幣創世鑄造，公司說是第一家鑄造新公鏈代幣的上市公司", "計畫 2027 年轉為權益證明（Proof of Stake）機制"]],
+          ["支付網路與合作", ["Circle 支付網路（CPN）年化支付量 413 億美元", "簽約收購新加坡跨境 B2B 支付平台 Tazapay，預計 2027 年完成", "Binance 入股 1 億美元並續約推廣 USDC；Visa Direct 穩定幣預付資金進入商用"]]],
+   "risk": ["準備金收益率年減 0.61 個百分點，利率下行直接壓縮主要收入", "USDC 期末流通量持平、市占下滑", "第三季其他收入大增主要來自一次性的 ARC 代幣預售，並裁員約 5%"],
+   "src": [["Business Wire：Circle Reports Third Quarter 2026 Results", "https://www.financialcontent.com/article/bizwire-2026-11-4-circle-reports-third-quarter-2026-results"],
+           ["Blockonomi：Circle stock rises as Q3 revenue hits $865M", "https://blockonomi.com/circle-crcl-stock-rises-as-q3-revenue-hits-865m-and-usdc-circulation-reaches-73-3b/"],
+           ["Yahoo Finance：Wall Street's most subscribed crypto company eyes new token as profit triples", "https://finance.yahoo.com/news/wall-streets-most-subscribed-crypto-170747178.html"]]
+ }],
+ "tl": [["2026-09", "Arc 公開主網上線，完成 100 億枚 ARC 代幣創世鑄造"],
+        ["2026-11", "第三季財報揭露：已簽約收購新加坡跨境支付平台 Tazapay，預計 2027 年完成"],
+        ["2026-11", "第三季財報揭露：Binance 入股 1 億美元，擴大推廣 USDC 合作"]],
+ "pipe": [["Arc 區塊鏈", "量產", "9 月公開主網上線，私有主網期間已有 1,200 多個專案", "2027 年轉為權益證明機制"],
+          ["Circle 支付網路（CPN）", "量產", "年化支付量 413 億美元", "Tazapay 併購完成後的跨境支付量"]]
+}

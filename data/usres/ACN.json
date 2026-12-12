@@ -1,0 +1,22 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-01",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第四季（2026 會計年度 Q4）營收 186.8 億美元、年增 6%，百萬美元級大單創新高，2027 年度營收財測成長 3～6%",
+   "sub": "營收 186.8 億美元（美元計年增 6%、當地貨幣 7%），毛利率約 32.0%，GAAP 營益率 15.3%，EPS 3.29 美元；新接訂單 222 億美元、訂單出貨比 1.2",
+   "kp": [["下季（2027 年度 Q1）營收（財測）", "189.5～196.0 億美元", "當地貨幣成長 2～6%"],
+          ["2027 年度營收成長（財測）", "當地貨幣 3～6%", "2026 年度實際成長 5%（當地貨幣）"],
+          ["2027 年度 EPS（財測）", "14.39～14.81 美元", "年增 6～9%；營益率 15.9～16.1%"],
+          ["2027 年度回饋股東", "至少 95 億美元", "9 月新增 60 億美元庫藏股授權，季配息調高 5% 至 1.71 美元"]],
+   "say": [["訂單與大客戶", ["單季 1 億美元以上的大單達 141 筆，創新高", "第四季新接訂單 222 億美元，2026 全年訂單 845 億美元", "通訊媒體科技產業成長 10% 最快，健康與公共服務成長 8%"]],
+          ["AI 需求", ["執行長 Julie Sweet 說大型「企業重塑」多由 AI 驅動，客戶需求集中在資料基礎與企業 AI 架構", "她認為 AI 支出是 IT 預算外的「全新類別」，token 成本下降會帶動更大規模使用（Constellation Research 報導）", "以 FedEx、BP 為 AI 重塑客戶案例"]],
+          ["人力與獲利", ["員工約 81.4 萬人，沒有因 AI 而裁員，改為員工技能升級並招募資料與 AI 人才", "2027 年度各市場持續招募，但速度低於 2026 年度", "2026 年度自由現金流 116 億美元，回饋股東 115 億美元"]]],
+   "risk": ["客戶的非必要（discretionary）支出仍偏弱", "2027 年度營收財測被部分分析師認為低於預期（Constellation Research 報導）", "生成式 AI 可能壓縮傳統顧問與委外服務需求"],
+   "src": [["SEC 8-K：Accenture Reports Fourth-Quarter and Full-Year Fiscal 2026 Results", "https://www.sec.gov/Archives/edgar/data/0001467373/000146737326000037/q4fy26earnings8-kexhibit.htm"],
+           ["Constellation Research：Accenture's Q4 results indicate enterprise AI broadening", "https://www.constellationr.com/insights/news/accentures-q4-results-indicate-enterprise-ai-broadening"],
+           ["Finviz：Accenture Reports Fourth Quarter and Full Year Fiscal 2026 Results", "https://finviz.com/news/397511/accenture-reports-fourth-quarter-and-full-year-fiscal-2026-results"]]
+ }],
+ "tl": [["2026-09", "董事會新增 60 億美元庫藏股授權，季配息調高 5% 至每股 1.71 美元"],
+        ["2026-10", "公布 2027 年度財測：營收成長 3～6%、至少回饋股東 95 億美元"]]
+}

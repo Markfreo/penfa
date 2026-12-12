@@ -1,0 +1,97 @@
+{
+ "u": "2026-12-12",
+ "calls": [
+  {
+   "d": "2026-10-27",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第三季營收 36.8 億美元、年增 7%，上調全年財測，並宣布評估分拆 Capital IQ 等資料業務",
+   "sub": "營收 36.78 億美元；調整後營益率 53.5%；GAAP EPS 4.45 美元、年增 26%，調整後 EPS 4.58 美元、年增 9%；指數事業營收年增 20%",
+   "kp": [
+    [
+     "2026 年營收成長財測",
+     "7.4%～8.4%",
+     "原為 5.9%～7.9%；內部固定匯率成長 7.5%～8.5%"
+    ],
+    [
+     "2026 年調整後 EPS 財測",
+     "17.70～17.95 美元",
+     "原為 17.50～17.75 美元；GAAP EPS 下修到 16.25～16.50 美元，主因預期處分利益變動"
+    ],
+    [
+     "2026 年調整後營益率",
+     "擴大 75～100 個基點",
+     ""
+    ],
+    [
+     "2026 年買回庫藏股",
+     "超過 70 億美元",
+     "第三季買回 26 億美元，今年以來超過 40 億美元"
+    ]
+   ],
+   "say": [
+    [
+     "各事業表現",
+     [
+      "指數營收 5.54 億美元、年增 20%，受惠 ETF 資金流入與交易所衍生性商品成長",
+      "市場情報 12.63 億美元、年增 7%；能源 6.45 億美元、年增 6%；信用評等 12.71 億美元、年增 2%",
+      "執行長 Martina Cheung 稱本季非常強勁，成長來自市場對指標與獨家資料的需求"
+     ]
+    ],
+    [
+     "Capital IQ 策略評估",
+     [
+      "評估 Capital IQ 及相關資料業務（Kensho 資料與平台事業主體）的策略選項，包括可能分拆",
+      "預計保留 RatingsDirect、RatingsXpress 與企業解決方案",
+      "沒有設定時程，也不保證會有交易"
+     ]
+    ],
+    [
+     "AI 與成長動能",
+     [
+      "使用 AI 工具的客戶支出成長明顯高於公司平均，API 呼叫量季增近 50%（報導）",
+      "管理層預期全球大量再融資需求支撐信用評等需求（報導）",
+      "與 Cboe 合作延長 25 年，預期 2027 年後帶來增量營收（報導）"
+     ]
+    ]
+   ],
+   "risk": [
+    "AI 帶來的競爭，以及智慧財產遭 AI 濫用的風險",
+    "總體經濟波動與法規變動",
+    "信用評等收入受債券發行量起伏影響，本季僅成長 2%"
+   ],
+   "src": [
+    [
+     "S&P Global 8-K：Third Quarter 2026 Earnings Release",
+     "https://www.sec.gov/Archives/edgar/data/0000064040/000006404026000053/spgi3q2026-earningsrelease.htm"
+    ],
+    [
+     "S&P Global 新聞稿：Announces Strategic Review for Capital IQ",
+     "https://press.spglobal.com/2026-10-27-S-P-Global-Reports-Third-Quarter-Results-Announces-Strategic-Review-for-Capital-IQ-and-Associated-Data-Businesses"
+    ],
+    [
+     "StockStory：SPGI Q3 deep dive",
+     "https://stockstory.org/us/stocks/nyse/spgi/news/earnings-call/spgi-q3-deep-dive-strategic-review-and-ai-drive-business-evolution"
+    ],
+    [
+     "Zacks：S&P Global beats Q3 earnings",
+     "https://www.zacks.com/stock/news/3016376/s&p-global-beats-q3-earnings-on-indices-&-market-intelligence"
+    ]
+   ]
+  }
+ ],
+ "tl": [
+  [
+   "2026-10",
+   "宣布評估 Capital IQ 及相關資料業務的策略選項，包括可能分拆"
+  ],
+  [
+   "2026-09",
+   "第三季買回庫藏股 26 億美元，全年預計超過 70 億美元"
+  ],
+  [
+   "2026-07",
+   "移動數據事業（Mobility）分拆為獨立上市公司 Mobility Global（MBGL），舊期數字改列停業單位"
+  ]
+ ]
+}

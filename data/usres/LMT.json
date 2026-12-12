@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-22",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第三季營收 207 億美元、年增 11%，PAC-3 大單推升在手訂單到 2,920 億美元創新高，全年財測再上修",
+   "sub": "2026 年第三季營收 207.1 億美元（去年同期 186 億美元），事業部營業利益 22.3 億美元、年增 10%（利益率 10.8%），稅後淨利 18 億美元，EPS 7.97 美元，自由現金流 30 億美元",
+   "kp": [["在手訂單", "2,920 億美元", "創新高；含 PAC-3 MSE 七年合約 525 億美元（6 月底為 2,300 億美元）"],
+          ["2026 全年 EPS（財測上修）", "30.35～30.75 美元", "原 29.95～30.65 美元；全年營收 800～820 億美元"],
+          ["2026 全年自由現金流（財測上修）", "78～80 億美元", "原 70～72 億美元"],
+          ["2027 年展望", "營收高個位數成長", "公司說四大事業部都會成長"]],
+   "say": [["飛彈與火控（MFC）", ["MFC 營收與利益都年增 24%，主要來自 PAC-3、THAAD、GMLRS、PrSM", "PAC-3 MSE 七年合約價值最高 586 億美元，上一季另接 350 億美元 THAAD 合約", "在 8 個廠區擴充約 200 萬平方英尺產能，並發包給 Boeing、L3Harris、Northrop；全年 MFC 營收財測上修到 172.5～174.5 億美元"]],
+           ["航空（F-35）", ["航空事業部利益率降到 9.0%（去年 9.4%），F-16 與 C-130 認列 8,000 萬美元不利調整", "F-35 第 20 批以後的量產合約仍在與美國政府談判，下一批合約延到 2027 年", "第 20 批預先採購合約成本已超過目前授權與撥款，若無追加撥款會影響獲利與現金；前 9 月交機 94 架（去年 143 架）"]],
+           ["其他事業與現金流", ["旋翼與任務系統（RMS）利益年增 4%，Heavy Lift 與 Seahawk 有 4,500 萬美元不利調整", "第三季自由現金流 30 億美元，低於去年的 33 億美元，主因去年客戶付款特別多", "航空事業部全年營收財測下修到 311～325 億美元"]]],
+   "risk": ["F-35 第 20 批成本超出撥款，合約延後到 2027 年", "美國 2027 會計年度以臨時預算（continuing resolution）開始，飛彈合約的利潤條件尚未定案", "2027 年需提撥超過 10 億美元退休金，現金稅負利多將消退"],
+   "src": [["Lockheed Martin：Reports Third Quarter 2026 Financial Results", "https://news.lockheedmartin.com/2026-10-22-Lockheed-Martin-Reports-Third-Quarter-2026-Financial-Results"],
+           ["Finviz：Lockheed Martin beats and raises again as munitions boom drives record $292 billion backlog", "https://finviz.com/news/406767/lockheed-martin-beats-and-raises-again-as-munitions-boom-drives-record-292-billion-backlog-but-f-35-timing-clouds-aeronautics"],
+           ["StockStory：LMT Q3 deep dive", "https://stockstory.org/us/stocks/nyse/lmt/news/earnings-call/lmt-q3-deep-dive-backlog-surges-as-munitions-and-f-35-contracts-drive-growth"]]
+ }],
+ "tl": [["2026-09", "第三季 PAC-3 MSE 七年合約入帳，價值最高 586 億美元（第二季已入帳 350 億美元 THAAD 合約）"],
+        ["2026-10", "全年財測連續第二季上修；F-35 十年框架協議提供長期能見度"]],
+ "pipe": [["PAC-3 MSE 攔截飛彈擴產", "量產", "七年大單入帳，在 8 個廠區擴充約 200 萬平方英尺產能", "產能爬坡進度與合約利潤條件定案"],
+          ["F-35 第 20 批以後量產合約", "量產", "仍在談判，下一批合約延到 2027 年，預先採購成本已超出撥款", "國會追加撥款與合約簽訂時間"]]
+}

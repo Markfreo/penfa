@@ -1,0 +1,22 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-15",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "核心淨新增資產 1,904 億美元創單季新高，淨利差擴大到 3.04%",
+   "sub": "2026Q3 淨營收 71.7 億美元、年增 17% 創新高，稅前淨利率 52.7%，GAAP EPS 1.62 美元、調整後 EPS 1.69 美元",
+   "kp": [["核心淨新增資產", "1,904 億美元", "年增 38%，年化成長率 5.8%"],
+          ["淨利差（NIM）", "3.04%", "一年前為 2.88%"],
+          ["客戶總資產", "13.33 兆美元", "年增 15%"],
+          ["新開經紀帳戶", "約 120 萬戶", "活躍經紀帳戶 4,030 萬戶"]],
+   "say": [["客戶成長", ["執行長 Rick Wurster 表示投資人與獨立理財顧問（RIA）持續認同 Schwab 的服務價值", "Schwab Wealth Advisory 淨流入年增 55%"]],
+           ["放款與淨利差", ["管理層預期融資與質押資產信用額度（PAL）放款持續強勁，支撐淨利差擴大，即使存款成長放緩", "PAL 餘額 373 億美元、年增 59%，銀行放款 723 億美元、年增 35%"]],
+           ["新產品與 AI", ["thinkorswim 平台推出個股期貨，計畫擴大 Schwab Crypto 可交易的數位資產", "推出 AI 助理「Charley」，並與 Anthropic 合作提供 Claude for Financial Advisors 給 RIA"]]],
+   "risk": ["財務長提醒未來表現取決於存款趨勢、放款成長與利率環境", "客戶資產配置改變與季節性可能讓存款成長放緩", "營收大致符合預期，財報後股價下跌約 2.4%（報導）"],
+   "src": [["Schwab 8-K：2026 第三季財報新聞稿", "https://www.sec.gov/Archives/edgar/data/0000316709/000031670926000035/a3q26exhibit991.htm"],
+           ["StockStory：SCHW 第三季法說深度整理", "https://stockstory.org/us/stocks/nyse/schw/news/earnings-call/schw-q3-deep-dive-client-engagement-and-ai-initiatives-face-market-skepticism"],
+           ["Securities.io：Schwab 第三季 EPS 創新高", "https://www.securities.io/schwab-posts-record-q3-eps-as-net-new-assets-reach-190-4-billion/"]]
+ }],
+ "tl": [["2026-09", "第三季買回 470 萬股庫藏股，金額 5 億美元"],
+        ["2026-10", "推出個股期貨與 AI 助理 Charley，與 Anthropic 合作服務獨立理財顧問"]]
+}

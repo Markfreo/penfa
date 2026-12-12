@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-20",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第三季核心營業利益 29.8 億美元、年減 2.2%，巨災損失增加，綜合比率升至 84.1%",
+   "sub": "總營收 161.95 億美元；淨利 28.4 億美元、EPS 7.30 美元；核心營業 EPS 7.66 美元、年增 0.8%；前三季核心營業利益 86 億美元創新高",
+   "kp": [["產險綜合比率", "84.1%", "去年同期 81.8%；排除巨災的當年度事故綜合比率 82.6%"],
+          ["巨災損失（稅前）", "7.05 億美元", "去年同期 2.85 億美元"],
+          ["調整後淨投資收益", "18.9 億美元", "年增 6.3%，創新高；固定收益組合殖利率 5.2%，新資金平均殖利率 6.2%"],
+          ["每股帳面價值", "191.43 美元", "年增 5.1%；每股有形帳面價值 126.96 美元、年增 5.7%"]],
+   "say": [["保費與定價", ["淨簽單保費 151.4 億美元、年增 1.9%；北美商業險年減 2.7%，排除大型財產險等主動縮減業務則成長 1.7%", "執行長 Evan Greenberg 說商業產險市場全面更加競爭，北美商業財產險保費價格下降 4.2%，責任險上漲 5.7%", "定價或條件不足的業務寧可持平或縮小，並轉往中型與小型商業客戶"]],
+           ["成長來源與展望", ["海外一般業務保費成長 6.7%，其中亞洲成長 7.5%；北美個人險成長 5.3%", "Greenberg 說完全預期北美商業險成長會在未來幾季改善", "目標維持每股有形帳面價值兩位數成長"]],
+           ["新風險與投資", ["看好資料中心帶動營造、海上與保證保險需求，但許可、能源與人力限制延後專案進度", "AI 責任是新興風險，業界將以條款釐清、除外條款與獨立 AI 責任保單因應", "與 KKR 合作的 Strategic Holdings 將出售 USI 持股給 Aon，預計認列已實現利益 4.6 億美元"]]],
+   "risk": ["商業產險定價轉軟，Greenberg 形容市場上有大量「飢渴又天真」的承保資金", "巨災損失波動，本季巨災損失較去年同期多出約 4.2 億美元", "責任險部分領域價格漲幅跟不上理賠成本"],
+   "src": [["Chubb 8-K 新聞稿：Third Quarter 2026 Results", "https://www.sec.gov/Archives/edgar/data/0000896159/000119312526426866/d160822dex991.htm"],
+           ["Insurance Journal：Chubb Q3 2026", "https://www.insurancejournal.com/news/national/2026/10/21/889758.htm"],
+           ["Reinsurance News：Greenberg 談定價壓力", "https://www.reinsurancene.ws/lots-of-hungry-and-naive-capacity-in-the-market-as-pricing-pressures-mount-chubbs-greenberg/"],
+           ["Coverager：Chubb sees growth in AI risks and data centers", "https://coverager.com/chubb-sees-growth-in-ai-risks-and-data-centers-as-commercial-competition-increases/"]]
+ }],
+ "tl": [["2026-10", "Strategic Holdings（與 KKR 合作）同意將 USI 持股出售給 Aon，預計認列利益 4.6 億美元"],
+        ["2026-09", "第三季買回庫藏股 11.8 億美元，前三季合計 33 億美元"]]
+}

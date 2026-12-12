@@ -1,0 +1,26 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-12-01",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "資料中心營收年增 75% 占 84%，第四季財測 39 億美元、FY2028 營收上看 220 億美元以上",
+   "sub": "FY2027Q3（10 月底止）營收 31.6 億美元、年增 52%，GAAP 毛利率 52.8%、非 GAAP 58.4%，GAAP EPS 0.75 美元、非 GAAP EPS 1.11 美元",
+   "kp": [["第四季營收財測", "39 億美元 ±5%", "中位數季增約 24%、年增逾 75%；非 GAAP 毛利率 59%～60%"],
+          ["第四季 EPS 財測", "非 GAAP 1.47 美元 ±0.09", "GAAP EPS 0.89 美元 ±0.09"],
+          ["FY2028 營收展望（不含 Lumentum）", "超過 220 億美元", "10 月時為 200 億美元；年增逾 80%，非 GAAP EPS 接近 9 美元"],
+          ["客製晶片（custom）展望", "FY2028 倍增以上、FY2029 超過 120 億美元", "FY2027 成長逾 20%"]],
+   "say": [["客製 AI 晶片", ["執行長 Matt Murphy 說 AI 訂單「異常強勁」，第四季資料中心營收預期年增超過一倍", "新的一線大客戶 XPU 主晶片計畫 FY2028 開始貢獻、下半年量產爬坡，FY2029 量大增，客戶需求已確定", "已拿下美國四大雲端業者的 XPU 周邊晶片（attach）設計案"]],
+           ["光通訊與交換器", ["1.6T 光通訊產品已大量出貨，800G 需求持續", "Scale-up 光學互連預期 FY2028 年底年化營收超過 10 億美元，FY2029 達數十億美元；CPO 方案來自 Celestial AI 併購", "Murphy 說專用 UALink 交換器已無市場，轉向乙太網路；FY2028 交換器營收將明顯超過 10 億美元"]],
+           ["Lumentum 合併", ["11 月宣布以全股票收購 Lumentum，企業價值約 1,150 億美元", "合併後 FY2031 預估營收約 1,150 億美元、非 GAAP EPS 逾 35 美元，成本綜效完成一年後年化超過 10 億美元", "完成時間目標提前到 2027 年底，需視主管機關審查"]]],
+   "risk": ["產能仍非常吃緊，FY2027 預付約 10 億美元產能款，庫存季增 21% 至 16.4 億美元", "通訊與其他事業營收年減 9% 至 5.05 億美元", "2028 年雲端資本支出若放緩影響需求；Lumentum 併購需股東與監管核准"],
+   "src": [["Futurum：Marvell Q3 FY2027 FY28 outlook past $22B", "https://futurumgroup.com/insights/marvell-q3-fy-2027-optical-demand-lifts-fy28-outlook-past-22b/"],
+           ["The Singju Post：Marvell Q3 FY2027 法說會逐字稿", "https://singjupost.com/marvell-technology-q3-fy2027-earnings-call-transcript/"],
+           ["Let's Data Science：Marvell guides Q4 revenue to $3.9 billion", "https://letsdatascience.com/news/marvell-guides-q4-revenue-to-39-billion-after-record-quarter-e3bc7ea4"],
+           ["Tom's Hardware：Marvell to buy Lumentum in $115B all-stock deal", "https://www.tomshardware.com/tech-industry/semiconductors/marvell-to-buy-lumentum-in-usd115-billion-all-stock-deal-combined-company-to-supply-scale-up-and-scale-in-optics-for-ai-data-centers"]]
+ }],
+ "tl": [["2026-11", "宣布以全股票收購 Lumentum（每股換 4.5 股 Marvell），企業價值約 1,150 億美元；Marvell 股東持有合併後約 67%"],
+        ["2026-12", "法說會把 Lumentum 交易完成目標由 2028 年上半年提前到 2027 年底（待監管核准）"]],
+ "pipe": [["一線客戶 XPU 主晶片", "驗證", "客戶需求已確定，FY2028 開始貢獻營收", "FY2028 下半年量產爬坡進度"],
+          ["Teralynx T100（102.4T 交換器）", "研發", "下一代交換器，最快明年底爬坡", "2028 年放量與 scale-up 客戶導入"],
+          ["1.6T 光通訊 DSP", "量產", "2025 年底開始出貨、2026 年持續放量", "Scale-out 互連 FY2028 能否再倍增"]]
+}

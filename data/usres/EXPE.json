@@ -1,0 +1,22 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-04",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第三季總預訂額 340 億美元、年增 11% 優於財測，但第四季 EBITDA 財測偏保守，盤後股價跌約 8%",
+   "sub": "2026 年第三季營收 49.4 億美元、年增 12%，營業利益 13.3 億美元（營益率 26.9%），調整後 EBITDA 16.9 億美元、年增 17%，EPS 8.42 美元（年增 15%；調整後 9.39 美元）",
+   "kp": [["第四季總預訂額（財測）", "279～284 億美元", "年增 3.3～5.2%，是 2025 年 8 月以來最低的季度成長區間"],
+          ["第四季營收／調整後 EBITDA（財測）", "36.9～37.5 億美元／8.3～8.8 億美元", "EBITDA 中位數 8.55 億美元，低於市場預估約 9.17 億美元（報導）"],
+          ["2026 全年營收（財測上修）", "163.7～164.3 億美元", "年增 11～12%（原 9～10%）；全年總預訂額 1,314～1,319 億美元、年增 10%"],
+          ["2026 全年調整後 EBITDA 利益率", "年增 1.8～2.0 個百分點", "原財測 1.5～1.75 個百分點"]],
+   "say": [["B2B 與 B2C", ["B2B（替航空公司、銀行等夥伴代訂）預訂額 111 億美元、年增 19%，營收年增 23%，各地區都雙位數成長", "B2C（Expedia、Hotels.com、Vrbo）預訂額 229 億美元、年增 7%", "已完成收購 CarTrawler，並與 Qantas 等夥伴做 AI 代理整合（報導）"]],
+           ["第四季保守原因", ["CFO Derek Andersen 說第四季開局較弱，原因包括美國選舉、中東與歐洲事件影響旅遊", "秋季促銷提前到 9 月，以及 B2B 要對比去年夥伴大型促銷的高基期", "B2B 成長第四季會放緩"]],
+           ["AI 與利潤率", ["CEO Ariane Gorin 說 AI 對話式功能帶動第三季附加購買率創新高，但 AI 新通路的經濟模式「還在摸索」", "併購與策略投資會壓第四季利潤率，公司用 AI 做內容、行銷與客服來抵銷", "本季買回約 200 萬股、5.76 億美元，季配息 0.48 美元"]]],
+   "risk": ["第四季需求開局轉弱，地緣政治與選舉影響旅遊", "B2B 對比基期變高，成長放緩", "AI 新通路與數位廣告競爭加劇，可能墊高取得客戶成本"],
+   "src": [["Expedia Group 8-K：Third Quarter 2026 Results", "https://www.sec.gov/Archives/edgar/data/0001324424/000132442426000059/earningsrelease-q32026.htm"],
+           ["Stock Titan：Expedia Q3 2026 earnings, raised outlook, Q4 bookings slow", "https://www.stocktitan.net/articles/expedia-q3-2026-earnings-raised-outlook-q4-bookings-slow"],
+           ["StockStory：EXPE Q3 2026 deep dive", "https://stockstory.org/us/stocks/nasdaq/expe/news/earnings-call/expe-q3-2026-deep-dive-market-reacts-to-cautious-margin-outlook-b2b-momentum-continues"]]
+ }],
+ "tl": [["2026-11", "全年營收與預訂額財測上修，第四季 EBITDA 財測低於預期，盤後股價跌約 8.5%"],
+        ["2026-11", "完成收購租車平台 CarTrawler（報導）"]]
+}

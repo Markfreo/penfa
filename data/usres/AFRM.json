@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-05",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "9 月季交易額 144 億美元、年增 34%，連續 12 季成長逾 30%，全年交易額財測上修到 652.5 億美元以上",
+   "sub": "FY2027 第一季（9 月 30 日止）營收 12.6 億美元、年增 35%，扣除交易成本後營收（RLTC）6.17 億美元、年增 36%，營業利益 1.87 億美元（去年 6,370 萬美元），稅後淨利 1.64 億美元，EPS 0.47 美元",
+   "kp": [["12 月季交易額 GMV（財測）", "179～182 億美元", "營收 14.35～14.65 億美元，RLTC 7.05～7.20 億美元"],
+          ["FY2027 全年 GMV（財測上修）", "652.5 億美元以上", "上一季財測為 640 億美元以上；營收約占 GMV 8.49%"],
+          ["FY2027 營業利益率（財測）", "GAAP 14.75% 以上", "調整後營業利益率 30.75% 以上"],
+          ["10 月成長速度", "接近 40%（high 30s）", "管理層說 30% 是成長下限，不是上限"]],
+   "say": [["成長來源", ["直接面對消費者的 GMV 年增 55% 到 51 億美元，幾乎全靠 Affirm Card", "Affirm Card GMV 年增 117% 到 33 億美元", "活躍商家年增 48% 到 62.1 萬家；海外市場 FY2027 預期不會有明顯貢獻"]],
+           ["AI 授信", ["推出以 14 年交易資料訓練的 Transformer 授信模型，已在美國上線", "核准率提高帶來 3.4% 的轉換率提升，公司說信用損失維持持平", "管理層預期可在不增加風險下多核准約 2～3 個百分點（報導）"]],
+           ["信用與獲利", ["信用損失提列 2.59 億美元、年增 59%，公司說與服務、卡片擴張、授信改良與 AI 代理購物成長有關", "扣除提列前的 RLTC 8.76 億美元、年增 42%，RLTC 占 GMV 4.3%", "調整後營業利益 3.8 億美元（去年 2.64 億美元）"]]],
+   "risk": ["信用損失提列成長快於營收，景氣轉差時壞帳可能上升", "GAAP EPS 0.47 美元，市場預估說法不一（報導）", "電商滲透率仍低（占美國電商不到 4%），需持續與 Klarna、PayPal 等競爭"],
+   "src": [["Quartr：Affirm (AFRM) Q1 2027 earnings summary", "https://quartr.com/events/affirm-holdings-inc-afrm-q1-2027_3gobqiOl"],
+           ["Panabee：Affirm Fiscal Q1 2027 Revenue Grows 35% to $1.26 Billion", "https://www.panabee.com/news/affirm-earnings-q1-2027"],
+           ["Crypto Briefing：Affirm raises growth floor, AI underwriting", "https://cryptobriefing.com/affirm-raises-growth-floor-ai-underwriting/"],
+           ["Yahoo Finance：Affirm stock soars as Q1 earnings smash expectations", "https://finance.yahoo.com/news/affirm-stock-bounces-q1-earnings-221433209.html"]]
+ }],
+ "pipe": [["Transformer AI 授信模型", "量產", "以 14 年交易資料訓練，已在美國上線，轉換率提升 3.4%", "核准率提升後的信用損失變化"],
+          ["Affirm Card", "量產", "9 月季 GMV 33 億美元、年增 117%", "卡片 GMV 占比與信用表現"]]
+}

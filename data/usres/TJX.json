@@ -1,0 +1,21 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-18",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "10 月季營收 160 億美元、年增 6%，同店銷售 +4% 優於計畫，全年同店財測上修到 4%",
+   "sub": "FY2027 第三季（10 月 31 日止）營收 159.5 億美元、年增 6%，同店銷售年增 4%，毛利率 32.9%，稅前利益率 13.0%，EPS 1.39 美元（年增 9%；扣除關稅退款等調整後 1.34 美元）",
+   "kp": [["第四季同店銷售（財測）", "年增 2～3%", "第四季調整後稅前利益率 11.8～11.9%"],
+          ["第四季 EPS（財測）", "1.39～1.42 美元", "調整後 1.42～1.45 美元"],
+          ["FY2027 全年 EPS（財測）", "5.33～5.36 美元", "調整後 5.17～5.20 美元；全年同店銷售約 +4%（原 3～4%）"],
+          ["FY2027 庫藏股", "約 30 億美元", "前三季已買回 24 億美元、配息 15 億美元"]],
+   "say": [["各事業表現", ["Marmaxx（美國 T.J. Maxx、Marshalls）同店 +2%，低於去年同期的 +6%；HomeGoods +5%", "TJX Canada 同店 +6%、TJX International（歐洲、澳洲）+8%，海外成長最快", "Herrman 說 Marmaxx 的執行問題只集中在少數環節，預計年底前大致解決"]],
+          ["第四季與天氣", ["美國、加拿大天氣異常溫暖，第四季初部分品類需求受影響", "管理層預期假期檔銷售動能會逐步加速", "季底店數 5,349 家，本季淨增 64 家，橫跨 9 個品牌"]],
+          ["關稅退款與獲利", ["本季收到 IEEPA 關稅退款 1.32 億美元，扣除相關獎金提列後稅前淨效益 7,700 萬美元、EPS 約 0.05 美元", "扣除這些項目後，調整後毛利率 32.1%、年減 0.5 個百分點", "第四季不預期再有退款，相關提列約拖累 0.03 美元 EPS"]]],
+   "risk": ["Marmaxx 同店成長放緩，執行問題若未如期改善會拖累最大事業", "本季與前三季獲利含一次性關稅退款，調整後毛利率實際下滑", "天氣異常影響季節性服飾需求"],
+   "src": [["TJX 新聞稿（Finviz 轉載）：Reports Q3 FY27 Results; Comp Sales Growth of 4%", "https://finviz.com/news/424541/the-tjx-companies-inc-reports-q3-fy27-results-comp-sales-growth-of-4-pretax-profit-margin-and-diluted-earnings-per-share-all-above-plan"],
+           ["Nasdaq：TJX Q3 2027 Earnings Call Transcript", "https://nasdaq.com/articles/tjx-tjx-q3-2027-earnings-call-transcript"],
+           ["Finviz：TJX shares jump as third-quarter revenue beats estimates", "https://finviz.com/news/424720/tjx-shares-jump-608-as-third-quarter-revenue-beats-estimates-and-fy2027-outlook-strengthens"]]
+ }],
+ "tl": [["2026-09", "償還 10 億美元、利率 2.25% 到期公司債"], ["2026-11", "全年同店銷售財測上修至約 4%，第三季新增 64 家店"]]
+}

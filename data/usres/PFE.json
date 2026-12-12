@@ -1,0 +1,26 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-03",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "新藥營收年增 32%，全年營收財測上修至 620～640 億美元",
+   "sub": "2026Q3 營收 165.8 億美元、與去年持平，毛利率約 75.7%，GAAP EPS 0.56 美元、調整後 EPS 0.87 美元",
+   "kp": [["2026 全年營收財測", "620～640 億美元", "原為 605～625 億美元，中位數上修 15 億美元"],
+          ["2026 全年調整後 EPS 財測", "2.95～3.05 美元", "原為 2.80～3.00 美元"],
+          ["2026 全年調整後研發費用", "108～118 億美元", "原為 105～115 億美元"],
+          ["學名藥與生物相似藥衝擊", "約 11 億美元", "已納入 2026 年營收財測"]],
+   "say": [["新產品動能", ["排除 Comirnaty 與 Paxlovid，營收按營運基礎年增 7%", "新上市與併購產品營收年增 32%；Eliquis 年增 25%、Padcev 年增 55%、Vyndaqel 家族年增 12%"]],
+           ["研發管線", ["多發性骨髓瘤藥 Elrexfio 三期試驗期中分析達到無惡化存活期主要指標", "白斑症藥 Litfulo 三期試驗有效，計畫全球申請上市", "研發費用年增 18%，主要投入癌症與肥胖症新藥"]],
+           ["2027 展望", ["公司表示約在 12 月中提供 2027 年財測，會考量專利到期、新產品成長、MFN 與 IRA 藥價政策及成本計畫", "新任財務長 Cecile Guegan 11 月 1 日上任"]]],
+   "risk": ["新冠產品持續萎縮：Paxlovid 年減 63%、Comirnaty 年減 29%", "專利到期衝擊：公司先前表示 2027 年專利到期影響可能擴大到約 45 億美元，Ibrance、Xtandi 將於 2027 年失去專利保護（報導）", "美國藥價政策（MFN 最惠國定價、IRA 降價）壓抑價格"],
+   "src": [["Pfizer 新聞稿：第三季財報並上修 2026 財測（BioSpace 轉載）", "https://biospace.com/press-releases/pfizer-reports-strong-third-quarter-2026-results-and-raises-2026-guidance"],
+           ["Pfizer：第三季成果反映信心與動能", "https://www.pfizer.com/news/articles/pfizer_s_third_quarter_results_reflect_confidence_and_momentum"],
+           ["Pulse 2.0：Pfizer 第三季營收 166 億美元、新藥成長 32%", "https://pulse2.com/pfizer-16-6-billion-q3-revenue-supports-higher-2026-guidance-as-newer-medicines-grow-32/"],
+           ["BioSpace：Pfizer 加速肥胖症計畫因應專利懸崖", "https://www.biospace.com/business/jpm26-pfizer-fast-tracks-obesity-programs-in-race-against-patent-cliff"]]
+ }],
+ "tl": [["2026-11", "Cecile Guegan 接任財務長；上修 2026 全年營收與 EPS 財測"],
+        ["2026", "與信達生物（Innovent）簽授權合作，認列一次性 6.5 億美元研發費用"]],
+ "pipe": [["Elrexfio（多發性骨髓瘤）MagnetisMM-32", "驗證", "三期試驗期中分析達到主要指標", "擴大適應症申請"],
+          ["Litfulo（白斑症）", "驗證", "三期 TRANQUILLO 試驗有效", "全球上市申請"],
+          ["Metsera 長效肥胖症藥物", "研發", "已推進到三期，目標 2028 年上市（報導）", "三期試驗數據"]]
+}

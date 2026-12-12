@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-03",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "綜合比率改善到 88.7，但個人車險成長放緩、競爭轉趨激烈",
+   "sub": "2026Q3 營收 231.9 億美元、年增 3%，淨簽單保費 223 億美元、年增 4%，稅後淨利 25.4 億美元、年減 3%，EPS 4.37 美元",
+   "kp": [["全年承保利潤目標", "至少 4%", "即綜合比率不高於 96%，維持不變；Q3 承保利潤率 11.3%"],
+          ["有效保單數", "約 4,050 萬張", "年增 6%，Q3 淨增 26.3 萬張"],
+          ["商業險淨簽單保費", "年增 9%", "保單數年增 5%、新件申請年增 11%"],
+          ["10 月單月淨簽單保費", "70.8 億美元", "年增 1%；10 月淨利 8.28 億美元、年減 2%"]],
+   "say": [["個人車險成長", ["個人險長 Lori Niederst 說 9 月個人車險保單成長較弱，主因直銷新件申請減少", "執行長 Tricia Griffith 說消費者比價（shopping）處於歷史高點，光車險就被報價超過 5,000 萬次"]],
+           ["競爭與廣告", ["Griffith 形容環境「波動」，新業務競爭會持續激烈，不會跟進同業偏低的費率", "財務長 Andrew Quigg 說直銷與經紀人通路都會有效率地花錢衝成長，廣告只在獲客成本合理時才加碼"]],
+           ["費率、理賠與新成長來源", ["個人車險、住宅險與核心商業車險的費率在多數州已足夠", "整體理賠嚴重度（severity）約 4%，仍留意醫療費用與有律師代理的理賠", "車險加住宅險綁約是重要機會，新住宅險業務量年增 22%"]]],
+   "risk": ["同業獲利回升後降價搶客，車險成長與保戶續保率走弱", "Q3 證券實現損失 1.7 億美元（去年同期為利得 2.95 億美元），未實現損失拖累綜合損益", "營業現金流降至 124.9 億美元，部分因第一季支付佛州保戶退款 12 億美元"],
+   "src": [["Insurance Business：Progressive's Q3 profit slips 3%", "https://www.insurancebusinessmag.com/us/news/breaking-news/progressives-q3-profit-slips-3-despite-better-underwriting-margin-593580.aspx"],
+           ["StockStory：PGR Q3 deep dive", "https://stockstory.org/us/stocks/nyse/pgr/news/earnings-call/pgr-q3-deep-dive-growth-moderates-as-competition-and-higher-shopping-reshape-landscape"],
+           ["Quartr：Progressive Q3 2026 earnings summary", "https://quartr.com/events/the-progressive-corporation-pgr-q3-2026_3sHVFEOf"],
+           ["GlobeNewswire：Progressive Reports October 2026 Results", "https://globenewswire.com/news-release/2026/11/18/3405621/0/en/progressive-reports-october-2026-results.html"]]
+ }],
+ "tl": [["2026-11", "個人險總裁 Pat Callahan 退休，由任職 31 年的 Jim Curtis 接任（報導）"],
+        ["2026-11", "成立 AI 策略委員會，擴大使用代理式 AI（報導）"]],
+ "pipe": [["核心商業車險 8.4 版定價模型", "量產", "第四季再推到另外 5 州，推出州合計占核心商業車險保費 15%", "新模型上線後商業險成長與損失率"]]
+}

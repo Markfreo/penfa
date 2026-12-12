@@ -1,0 +1,26 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-02",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第三季營收 34.4 億美元、年增 12%，上調全年營收財測；收購 Crinetics 費用使 GAAP 獲利年減四成",
+   "sub": "營收 34.41 億美元（美國年增 10%、美國以外年增 16%）；毛利率約 84.7%；GAAP 淨利 6.54 億美元、EPS 2.56 美元，非 GAAP 淨利 12 億美元與去年持平，非 GAAP EPS 4.76 美元（報導）",
+   "kp": [["2026 年營收財測", "131.5～132.5 億美元", "原為 131～132 億美元"],
+          ["2026 年非 GAAP 營業費用", "約 60 億美元", "原為 56.5～57.5 億美元，含併入 Crinetics"],
+          ["CASGEVY＋JOURNAVX 全年營收", "5 億美元以上", "維持不變；PALSONIFY 全年 4,000～5,000 萬美元"],
+          ["非 GAAP 稅率", "19.5%～20.5%", "維持不變"]],
+   "say": [["新產品放量", ["基因療法 CASGEVY 營收 9,900 萬美元、季增 30%，約為去年同期的 6 倍", "非鴉片類止痛藥 JOURNAVX 營收 5,800 萬美元、季增 18%，本季處方超過 75 萬張", "囊狀纖維化藥 ALYFTREK 新患者持續轉換，並已送件申請 2～5 歲兒童適應症"]],
+           ["收購 Crinetics", ["9 月 1 日完成收購，股權價值約 100 億美元，扣除取得現金後約 90 億美元", "PALSONIFY（肢端肥大症）9 月營收 1,000 萬美元，約 500 位內分泌科醫師開立處方，歐洲預計 2027 年下半年上市", "收購資金含 45 億美元定期貸款；季底現金 98 億美元"]],
+           ["研發管線", ["IgA 腎病變新藥 povetacicept 執行長 Reshma Kewalramani 說有望成為第五個商業化領域（腎臟科）", "suzetrigine 糖尿病神經痛三期試驗預計 2026 年底完成收案、2027 年中公布結果", "inaxaplin 期中分析預計 2027 年初公布；第一型糖尿病細胞療法改以 VX-017 為優先，2027 年進入樞紐試驗"]]],
+   "risk": ["povetacicept 審查期限因重大補件延長最多 3 個月，從 2026-11-30 延到 2027 年 2 月左右（報導）", "營收仍高度依賴囊狀纖維化藥物", "收購 Crinetics 使營業費用與負債增加，本季 GAAP 淨利年減約 40%"],
+   "src": [["Vertex 新聞稿：Vertex Reports Third Quarter 2026 Financial Results", "https://finviz.com/news/413471/vertex-reports-third-quarter-2026-financial-results"],
+           ["HCPLive：FDA Extends Povetacicept Review in IgA Nephropathy to February 2027", "https://www.hcplive.com/view/fda-extends-povetacicept-review-in-iga-nephropathy-to-february-2027"],
+           ["Zacks：Vertex Q3 earnings call highlights", "https://zacks.com/stock/news/3022148/vertex-q3-earnings-call-highlights-revenue-beat-and-pipeline-expansion"],
+           ["StockStory：VRTX Q3 deep dive", "https://stockstory.org/us/stocks/nasdaq/vrtx/news/earnings-call/vrtx-q3-deep-dive-pipeline-product-launches-and-crinetics-integration-shape-outlook"]]
+ }],
+ "tl": [["2026-11", "FDA 將 povetacicept 審查期限延長最多 3 個月，至 2027 年 2 月左右（報導）"],
+        ["2026-09", "完成收購 Crinetics，股權價值約 100 億美元，取得肢端肥大症藥 PALSONIFY"]],
+ "pipe": [["povetacicept（IgA 腎病變）", "驗證", "加速核准申請審查中，FDA 期限延到 2027 年 2 月左右（報導）", "FDA 是否核准"],
+          ["suzetrigine（糖尿病神經痛）", "研發", "三期試驗預計 2026 年底完成收案", "2027 年中公布三期結果"],
+          ["VX-017（第一型糖尿病細胞療法）", "研發", "不受血型限制，公司列為優先", "2027 年進入樞紐試驗"]]
+}

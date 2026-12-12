@@ -1,0 +1,27 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-30",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第三季營收 162.1 億美元、年增 7%，核心 EPS 2.79 美元年增 19%，癌症藥撐住 Farxiga 專利到期缺口",
+   "sub": "總營收 162.1 億美元（固定匯率年增 7%），報告 EPS 2.02 美元、核心 EPS 2.79 美元（固定匯率年增 19%）；前九月營收 468.8 億美元",
+   "kp": [["2026 全年總營收成長（財測）", "中至高個位數", "固定匯率，維持不變"],
+          ["2026 全年核心 EPS 成長（財測）", "低雙位數", "固定匯率，維持不變"],
+          ["核心稅率（財測）", "18～22%", "核心毛利率預估與 2025 年持平或略好"],
+          ["前九月癌症藥營收", "218.9 億美元", "固定匯率年增 16%"]],
+   "say": [["成長動能", ["執行長 Soriot 說排除 Farxiga 與 Brilinta，前九月營收成長 12%", "癌症、呼吸與免疫、罕見疾病三大領域都是雙位數成長", "今年以來 12 項第三期臨床試驗結果正向，自第四季財報以來取得 47 項主要市場核准"]],
+          ["專利到期與中國", ["糖尿病與心衰竭藥 Farxiga 4 月起在美國面臨學名藥，前九月心血管腎臟代謝（CVRM）營收年減 14%", "中國受帶量採購影響，第三季中國營收固定匯率成長 3%（報導）", "公司說對美國藥價協議的影響「可以吸收」（Fierce Pharma 報導）"]],
+          ["新藥與研發", ["自有 ADC 新藥 sonesitatug vedotin 在胃癌第三期試驗降低 53% 死亡風險（報導）", "Soriot 估 sonesitatug vedotin 與 efzimfotase alfa 視適應症可達 30～50 億美元規模（報導）", "乳癌藥 Etcamah 的 SERENA-4 試驗未達主要療效指標"]]],
+   "risk": ["Farxiga、Brilinta 學名藥侵蝕心血管營收", "中國帶量採購與年底醫院預算上限", "部分癌症藥（Enhertu、Calquence、Imfinzi）長期潛力遭分析師質疑；Calquence 2027 年起面臨 Medicare 議價（報導）"],
+   "src": [["AstraZeneca：9M and Q3 2026 results", "https://www.astrazeneca.com/media-centre/press-releases/2026/9m-and-q3-2026-results.html"],
+           ["Finsee：AstraZeneca Q3 2026 earnings review", "https://finsee.ai/earnings/azn/2026/q3/en/"],
+           ["Fierce Pharma：AstraZeneca CEO: 'We can absorb the impact' of drug pricing deal", "https://www.fiercepharma.com/pharma/astrazeneca-ceo-we-can-absorb-impact-drug-pricing-deal-trump"],
+           ["Fierce Pharma：AstraZeneca $2B investment in Summit", "https://www.fiercepharma.com/biotech/astrazeneca-scales-summits-pd-1xvegf-strategy-2b-investment-fuel-adc-combinations"]]
+ }],
+ "tl": [["2026-04", "Farxiga 美國專利到期，學名藥上市"],
+        ["2026-10", "完成對 Summit Therapeutics 20 億美元股權投資，持股約 12%，合作 PD-1/VEGF 雙抗 ivonescimab"],
+        ["2027-02", "預定 2 月 9 日公布 2026 全年財報"]],
+ "pipe": [["sonesitatug vedotin（胃癌 ADC）", "驗證", "第三期 CLARITY-Gastric01 降低 53% 死亡風險（報導）", "送件審查與核准時程"],
+          ["Datroway（肺癌 AVANZAR 試驗）", "驗證", "試驗結果延後到 2027 年上半年（報導）", "2027 上半年數據公布"],
+          ["Etcamah（camizestrant，乳癌）", "量產", "已取得首次核准，但 SERENA-4 第一線試驗未達主要指標", "CAMBRIA-1 試驗 2027 年底結果（報導）"]]
+}

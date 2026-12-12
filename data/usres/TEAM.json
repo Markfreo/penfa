@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-05",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第一季（2027 會計年度）營收 17.7 億美元、年增 24%，雲端營收成長 31%，小幅上修全年財測",
+   "sub": "營收 17.7 億美元，雲端營收 13.0 億美元（年增 31%），毛利率 85.2%，GAAP EPS 0.35 美元、非 GAAP EPS 1.65 美元；剩餘履約義務（RPO）47 億美元、年增 44%",
+   "kp": [["下季（2027 年度 Q2）營收（財測）", "18.25～18.35 億美元", "雲端營收成長約 27%"],
+          ["2027 年度總營收成長（財測）", "13.75%", "原為 13%"],
+          ["2027 年度雲端營收成長（財測）", "26%", "原為 25.5%；訂閱 ARR 成長由 18% 上修至 18.5%"],
+          ["第一季自由現金流", "4.63 億美元", "年增 304%，自由現金流率 26%"]],
+   "say": [["AI 與 Rovo", ["執行長 Mike Cannon-Brookes 說企業 AI 已到轉折點，模型能力只是基本門檻", "87% 的雲端企業客戶使用 AI 助理 Rovo，代理自動化（agentic automation）年增 9 倍", "Teamwork Graph 串接超過 2,500 億個物件與關係，作為 AI 代理的共用脈絡"]],
+          ["雲端遷移", ["資料中心（Data Center）版本預計 2029 年 3 月終止，搬遷貢獻雲端成長中至高個位數百分點", "客戶上雲三年後支出約為原本 1.75 倍", "Teamwork Collection 客戶 3,000 家以上、年增 7 倍；Service Collection ARR 超過 10 億美元、成長逾 30%"]],
+          ["財測態度", ["財務長 James Chuong 說會以審慎態度看待總體、財政政策與地緣政治不確定性", "第二季成長放緩部分是因為 DX 併購效益滿一年、下半年比較基期較高", "12 月起實施用量計價，但不列入 2027 年度財測"]]],
+   "risk": ["第二季雲端成長財測隱含約 4 個百分點的放緩，幅度大於上一季預期（diginomica 報導）", "資料中心版本提前採購會讓 2027 年度比較基期變高", "AI 代理平台競爭者眾，差異化不易"],
+   "src": [["Business Wire：Atlassian Announces First Quarter Fiscal Year 2027 Results", "https://www.morningstar.com/news/business-wire/20261105890344/atlassian-announces-first-quarter-fiscal-year-2027-results"],
+           ["diginomica：Atlassian Q1 FY2027", "https://diginomica.com/atlassian-q1-fy2027-why-cannon-brookes-wants-be-subway-station-not-control-tower"],
+           ["Constellation Research：Atlassian delivers strong Q1, ups outlook", "https://www.constellationr.com/insights/news/atlassian-delivers-strong-q1-ups-outlook"]]
+ }],
+ "tl": [["2026-12", "開始實施 Rovo 等功能的用量計價"]],
+ "pipe": [["Rovo AI 代理", "量產", "87% 雲端企業客戶使用，人機協作每月超過 1,000 萬次", "用量計價後的營收貢獻"],
+          ["政府雲（Atlassian Government Cloud）", "驗證", "Rovo 預計 2027 年 6 月上政府雲，2029 年 1 月取得 FedRAMP High", "公部門客戶遷移進度"]]
+}

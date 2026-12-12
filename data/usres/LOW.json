@@ -1,0 +1,25 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-18",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "同店銷售連六季正成長、年增 1.8%，上調全年營收財測但下修營益率",
+   "sub": "2026Q3（10 月 30 日止）營收 227.6 億美元、年增 9.3%，毛利率 32.95%，GAAP EPS 2.98 美元、調整後 EPS 3.10 美元",
+   "kp": [["2026 全年營收財測", "約 925 億美元", "原為 920 億美元；同店銷售約 +0.5%（原為持平）"],
+          ["2026 全年營益率財測", "GAAP 約 11.1%、調整後約 11.5%", "各下修 0.1 個百分點"],
+          ["2026 全年 EPS 財測", "GAAP 約 11.75 美元、調整後約 12.25 美元", "淨利息費用約 15 億美元"],
+          ["資本支出", "最多 25 億美元", "全年"]],
+   "say": [["成長動能", ["執行長 Marvin Ellison 說已連續六季同店銷售正成長，Pro（專業客）、線上與到府安裝服務都成長", "線上銷售年增 17.4%；家電同店銷售連八季正成長，是 2021 年以來最強", "平均客單價年增 3.5%、來客數年減 1.7%，客單價受 Pro 與家電組合及木材、電纜價格上漲帶動"]],
+           ["關稅退款與毛利", ["本季認列約 2.5 億美元（稅前）IEEPA 關稅退款，貢獻 EPS 0.34 美元", "財務長 Brandon Sink 說約三分之一已在 Q3 再投入、三分之二留到 Q4，全年影響中性；退款約貢獻 Q3 毛利率 120 個基點"]],
+           ["第四季與長期策略", ["預期第四季同店銷售小幅正成長，需面對去年約 0.5 個百分點的風災效應", "12 月 9 日投資人大會提出五大重點：擴大 Pro 市占、提高每個裝修案的消費、擴大配送、強化會員忠誠度、優化數位體驗", "Ellison 說不會等房市復甦才成長"]]],
+   "risk": ["毛利率由 34.19% 降到 32.95%，營業利益率由 11.92% 降到 11.32%", "柴油約每加侖 6 美元、較第二季漲約 15%，運費成本已納入第四季財測（CNBC 報導）", "房市低迷，來客數持續下滑"],
+   "src": [["Lowe's Q3 2026 財報新聞稿", "https://finviz.com/news/424436/lowes-reports-third-quarter-2026-sales-and-earnings-results"],
+           ["If You Spent：Lowe's Q3 2026 results explained", "https://news.ifyouspent.com/en/news/lowes-q3-2026-results-explained"],
+           ["Retail Insight Network：Lowe's raises fiscal 2026 sales outlook", "https://www.retail-insight-network.com/news/lowes-raises-fiscal-2026-sales-outlook/"],
+           ["Lowe's 2026 投資人大會新聞稿", "https://finviz.com/news/431573/lowes-to-outline-plans-to-capture-greater-share-of-1-trillion-home-improvement-market-at-its-2026-analyst-and-investor-conference"]]
+ }],
+ "tl": [["2026-10", "Q3 季度股利每股 1.25 美元（去年同期 1.20 美元），本季未執行庫藏股"],
+        ["2026-12", "12 月 9 日投資人大會重申 2026 年財測，估美國居家修繕市場約 1 兆美元"],
+        ["2026-12", "家電將上架 Walmart 線上市集（Retail Dive 報導）"]],
+ "pipe": [["FBM／ADG 整合（專業客建材與安裝）", "量產", "併購完成並已計入營收，Q3 認列 9,600 萬美元無形資產攤銷", "Pro 市占提升與降低負債比的進度"]]
+}

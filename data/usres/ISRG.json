@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-20",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第三季營收 30.5 億美元、年增 22%，認列 4.5 億美元反壟斷和解費用，並收窄全年手術量成長財測",
+   "sub": "非 GAAP 毛利率 69.9%、GAAP 毛利率 68.4%；GAAP EPS 1.49 美元（含和解費用），非 GAAP EPS 3.00 美元、年增 25%；全球手術量成長約 15%",
+   "kp": [["2026 年 da Vinci 手術量成長", "14%～15%", "公司預期落在中間值附近；第二季時為 13.5%～15.5%"],
+          ["2026 年非 GAAP 毛利率", "68.7%～69.3%", "含關稅影響約占營收 0.9%（不含已認列的退稅）"],
+          ["2026 年非 GAAP 營業費用成長", "11%～13%", ""],
+          ["第三季系統裝機", "546 台", "其中 da Vinci 5 為 315 台，去年同期 240 台；Ion 56 台"]],
+   "say": [["手術量與裝機", ["da Vinci 手術量成長約 14%、Ion 肺部切片系統手術量成長約 31%", "執行長 Dave Rosa 說多孔、單孔與 Ion 平台都有廣泛裝機，每天手術量超過 1 萬台", "da Vinci 裝機量 12,094 台、年增 12%；Ion 裝機量 1,152 台、年增 21%"]],
+           ["財測收窄原因", ["投資人關係主管 Dan Connally 說，美國平價醫療法（ACA）保費補貼變動影響病患就醫行為", "中國的招標量與競爭強度也是收窄財測的因素"]],
+           ["一次性項目與資本運用", ["反壟斷集體訴訟和解，一次性支付 4.5 億美元並接受雙方同意的禁制措施，仍需法院核准", "本季認列 IEEPA 關稅退稅利益 2,200 萬美元", "本季以 29.4 億美元買回 780 萬股，季底現金與投資 68 億美元"]]],
+   "risk": ["美國醫療保險補貼變動可能壓抑手術需求", "中國招標量下滑與在地競爭加劇", "關稅成本影響毛利率；反壟斷和解仍待法院核准"],
+   "src": [["Intuitive 新聞稿：Intuitive Announces Third Quarter Earnings", "https://finviz.com/news/404822/intuitive-announces-third-quarter-earnings"],
+           ["Medical Device Network：Intuitive shares fall 8% after tempering 2026 procedural growth outlook", "https://www.medicaldevice-network.com/news/intuitive-shares-fall-8-after-tempering-2026-procedural-growth-outlook/"],
+           ["Fortune：Intuitive Surgical Q3 2026 Earnings Call Transcript", "https://fortune.com/company/intuitive-surgical/earnings/q3-2026/"]]
+ }],
+ "tl": [["2026-10", "反壟斷集體訴訟達成和解，一次性支付 4.5 億美元，待法院核准"],
+        ["2026-09", "da Vinci 5 取得歐盟 CE 認證可用於心臟手術（報導）"],
+        ["2026-09", "第三季買回庫藏股 29.4 億美元"]]
+}

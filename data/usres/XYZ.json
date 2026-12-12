@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-03",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第三季毛利 32.4 億美元、年增 22%，調整後營業利益倍增創新高，全年財測連續第三季上修",
+   "sub": "2026 年第三季營收 67.2 億美元、年增近 10%，毛利率約 48.1%，GAAP 營業利益 4.28 億美元（含 4.35 億美元重組等費用），EPS 0.92 美元（調整後 1.13 美元，去年 0.54 美元）",
+   "kp": [["第四季毛利（財測）", "33.2 億美元", "年增 15%；調整後 EPS 1.15 美元，略低於市場預估 1.16 美元（報導）"],
+          ["2026 全年毛利（財測上修）", "126.3 億美元", "年增 22%（8 月財測 125.1 億美元）；調整後 EPS 4.15 美元（原 4.02 美元）"],
+          ["2026 全年調整後營業利益", "35.2 億美元", "約占毛利 28%"],
+          ["2027 初步展望", "毛利至少年增 15% 到 145.2 億美元", "調整後營業利益年增 30% 到 45.8 億美元"]],
+   "say": [["Cash App", ["Cash App 毛利 20.7 億美元、年增 27%，9 月每月有交易的活躍帳戶 6,000 萬", "消費貸款（Cash App Borrow、Afterpay 購後分期）放款 190 億美元、年增 40%，但損失年增 66%", "Cash App Tags 感應支付硬體 8 月全面上市，並計畫透過 Nova Credit 讓外部放款機構使用 Cash App Score"]],
+           ["Square", ["Square 支付總額 764 億美元、年增 14%，是 2023 年第一季以來最快", "美國支付總額成長加速到 10.4%", "Square 毛利 11.6 億美元"]],
+           ["AI 與成本", ["Jack Dorsey 在股東信中說 Block 已「跨越鴻溝」，轉型成隨需提供 AI 智慧的公司", "AI 代理工作平台 Buzz 7 月進入 alpha、10 月客戶試用，預計第四季開始有收入；Builderlab 生態系 11 月 10 日正式上線", "2 月裁員後，產品研發費用年減 11%"]]],
+   "risk": ["比特幣相關毛利年減 50% 到 5,200 萬美元（調降部分交易手續費）", "消費貸款快速擴張，損失年增 66%", "第四季調整後 EPS 財測略低於市場預期"],
+   "src": [["SiliconANGLE：Block shares rise after third-quarter beat and a third straight guidance raise", "https://siliconangle.com/2026/11/03/block-shares-rise-after-third-quarter-beat-and-a-third-straight-guidance-raise/"],
+           ["Quartr：Block (XYZ) Q3 2026 earnings summary", "https://quartr.com/events/block-inc-xyz-q3-2026_3sMlS6PI"],
+           ["Pulse 2.0：Block Reports $3.24 Billion In Third Quarter 2026 Gross Profit", "https://pulse2.com/block-reports-3-24-billion-in-third-quarter-2026-gross-profit-up-22-as-cash-app-reaches-60-million-active-users/"]]
+ }],
+ "tl": [["2026-08", "Cash App Tags 感應支付硬體全面上市"],
+        ["2026-11", "全年財測連續第三季上修，公布 2027 年初步展望；Builderlab 11 月 10 日上線"]],
+ "pipe": [["Buzz（AI 代理工作平台）", "試產", "7 月 alpha、10 月客戶試用", "第四季首筆 AI 收入"],
+          ["Cash App Score 開放外部放款機構", "研發", "計畫透過 Nova Credit 提供", "正式上線時間與合作機構"]]
+}

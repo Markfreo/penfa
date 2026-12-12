@@ -1,0 +1,26 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-21",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "第三季營收 65.5 億美元、年增約 8%，調整後 EPS 2.11 美元優於預期，上修全年 EPS 財測",
+   "sub": "營收 65.5 億美元（核心營收成長 3.0%，排除呼吸道檢測為 5.5%），GAAP 毛利率約 58.5%，GAAP EPS 1.71 美元、調整後 EPS 2.11 美元（年增 11.5%）",
+   "kp": [["2026 全年調整後 EPS（財測）", "8.57～8.62 美元", "上一季為 8.45～8.60 美元"],
+          ["2026 全年核心營收成長（財測）", "約 2.5%", "排除呼吸道檢測為中個位數成長"],
+          ["第四季核心營收成長（財測）", "約 3.0%", "排除呼吸道為 4～5%，呼吸道拖累約 1.5 個百分點"],
+          ["第四季調整後營益率（財測）", "約 29.5%", "第三季自由現金流 16.3 億美元、年增約 19%"]],
+   "say": [["生物製程回溫", ["生物技術部門核心營收成長 5.0%，上游耗材與層析樹脂訂單強勁", "需求來自單株抗體新藥上市、生物相似藥與新療法，維持長期高個位數成長目標", "大型新建（greenfield）生物製程專案的時程會影響明年以後的表現"]],
+          ["診斷與 Masimo 併購", ["診斷部門營收年增 17%（含併購），核心成長 0.5%，排除呼吸道為 7%", "以 99 億美元收購的 Masimo 整合進度優於預期，維持高個位數營收成長", "旗下 Leica Biosystems 收購 StatLab，補強病理工作流程"]],
+          ["新任執行長與 AI 策略", ["10 月 1 日起由 Julie Sawyer Montgomery 接任執行長，前執行長 Rainer Blair 退休並擔任顧問至 2027 年 3 月", "在 Abcam 推出第一座 AI 自動化實驗室，公司說試劑開發速度可提升 8 倍", "大型藥廠需求穩健，生技公司活動改善，學術市場逐季回升"]]],
+   "risk": ["呼吸道檢測營收波動大，第四季預估拖累約 1.5 個百分點", "大型生物製程建廠專案時程不確定", "第三季認列生技部門廠房減損 5,200 萬美元，併購 Masimo 增加負債"],
+   "src": [["SEC 8-K：Danaher Reports Third Quarter 2026 Results", "https://www.sec.gov/Archives/edgar/data/0000313616/000031361626000201/dhr-20261021xex991.htm"],
+           ["StockStory：DHR Q3 Deep Dive", "https://stockstory.org/us/stocks/nyse/dhr/news/earnings-call/dhr-q3-deep-dive-execution-focus-and-ai-strategy-underpin-improved-outlook"],
+           ["MedTech Dive：Danaher promotes Julie Sawyer Montgomery to CEO", "https://medtechdive.com/news/danaher-promotes-julie-sawyer-montgomery-to-ceo/826947"],
+           ["MedTech Dive：Danaher closes $9.9B Masimo buyout", "https://www.medtechdive.com/news/danaher-closes-99b-masimo-buyout/822599/"]]
+ }],
+ "tl": [["2026-06", "以每股 180 美元現金、約 99 億美元完成收購 Masimo，併入診斷部門"],
+        ["2026-08", "宣布 Julie Sawyer Montgomery 接任執行長，10 月 1 日生效，Rainer Blair 退休"],
+        ["2026-10", "旗下 Leica Biosystems 收購病理耗材商 StatLab"]],
+ "pipe": [["Masimo 整合", "量產", "整合優於預期，目標第五個完整年度成本綜效逾 1.25 億美元", "營收綜效與診斷部門成長"],
+          ["Abcam AI 自動化實驗室", "試產", "第一座 AI 自動化實驗室已啟用，客戶詢問度高", "對外商業化進度"]]
+}
