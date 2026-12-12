@@ -1,0 +1,27 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-23",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "9 月季營收 7.78 億美元、年增 26%，與 Walmart 擴大合約將新增近 70 億美元訂單",
+   "sub": "FY2026 第四季營收 7.78 億美元（財測 7.6～7.8 億美元上緣），GAAP 毛利率 22.6%、調整後 24.8%，EPS 0.09 美元；FY2026 全年營收 28 億美元、年增 25%，首度全年 GAAP 獲利",
+   "kp": [["FY2027 第一季營收（財測）", "8.05～8.25 億美元", "公司不提供全年財測"],
+          ["FY2027 第一季調整後 EBITDA（財測）", "1.10～1.20 億美元", "9 月季為 1.14 億美元"],
+          ["未完成訂單（backlog）", "223 億美元", "尚未計入 Walmart 擴大合約；FY2027 第一季預計新增近 70 億美元"],
+          ["FY2027 營收分布", "上下半年約 45／55", "財務長說下半年比重高於 FY2026"]],
+   "say": [["Walmart 擴大合約", ["新合約預計在 FY2027 第一季新增近 70 億美元訂單，高於原先討論的約 60 億美元（報導）", "內容含 Walmart 出資 1.25 億美元的開發計畫，以及美洲地區海外新建倉（報導）", "執行長 Rick Cohen 說，更密集的儲存結構能讓 Walmart 在現有美國物流中心存放更多網購庫存；大部分訂單落在較遠年度"]],
+          ["獲利與毛利率", ["9 月季調整後 EBITDA 1.14 億美元，高於 1.00～1.05 億美元財測；全年 3.54 億美元", "9 月季自由現金流 3.53 億美元，全年 5.96 億美元，期末現金 20 億美元", "財務長 Izzy Martins 說 FY2027 上半年毛利率大致持平，新一代儲存結構的毛利改善要到下半年"]],
+          ["部署進度與新業務", ["本季 10 套系統開始部署、3 套完工；截至季底 84 套部署中、59 套已運轉", "門市型系統首店預計 1 月上線，第二家約半年後", "收購 Cellumation 補強分揀技術並擴大歐洲布局；冷凍生鮮機器人已在門市後場運轉"]]],
+   "risk": ["高度依賴 Walmart：FY2026 約 87% 營收、約 47% 訂單來自 Walmart", "部分客戶等新技術而延後，開始部署的系統數連兩季下滑，不含新合約的訂單連三季微降（報導）", "營業費用將因研發與收購整合增加，壓抑獲利"],
+   "src": [["Symbotic Reports Fourth Quarter and Fiscal Year 2026 Results", "https://finviz.com/news/426405/symbotic-reports-fourth-quarter-and-fiscal-year-2026-results"],
+           ["Finviz：Symbotic Edges Past Estimates and Lands a $7 Billion Walmart Expansion", "https://finviz.com/news/426544/symbotic-edges-past-estimates-and-lands-a-7-billion-walmart-expansion-but-flat-margins-and-slowing-deployments-keep-the-stock-near-its-lows"],
+           ["If You Spent：Symbotic Q4 Fiscal 2026 Results Explained", "https://news.ifyouspent.com/en/news/symbotic-q4-fiscal-2026-results-explained-november-2026"],
+           ["Quartr：Symbotic (SYM) Q4 2026 earnings summary", "https://quartr.com/events/symbotic-inc-sym-q4-2026_FGHcXXrF"]]
+ }],
+ "tl": [["2026-11", "宣布與 Walmart 擴大合約，預計新增近 70 億美元訂單"],
+        ["2026-11", "收購分揀技術公司 Cellumation，擴大歐洲布局"],
+        ["2026-12", "SoftBank 出售約 2.84 億美元持股（報導）"]],
+ "pipe": [["新一代儲存結構", "試產", "財務長預期 FY2027 下半年安裝量進入轉折點", "下半年毛利率改善幅度"],
+          ["門市型系統（SymMicro）", "驗證", "原型由三套縮為兩套，首店預計 1 月上線", "是否取得約 400 家門市、逾 50 億美元的潛在訂單"],
+          ["冷凍與生鮮機器人", "量產", "已在門市後場系統運轉", "導入更多客戶倉庫"]]
+}

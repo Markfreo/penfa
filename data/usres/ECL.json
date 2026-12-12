@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-27",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "9 月季營收 46.9 億美元、年增 13%，高科技（含 AI 資料中心）事業有機成長 63%",
+   "sub": "第三季營收 46.95 億美元、有機成長 7%，毛利率 44.1%，GAAP EPS 1.95 美元、調整後 EPS 2.18 美元（年增 5%，含 CoolIT 併購約 10% 拖累）",
+   "kp": [["第四季調整後 EPS（財測）", "2.13～2.23 美元", "年增 2～7%，含 CoolIT 相關約 12% 拖累"],
+          ["第四季營收成長（財測）", "年增 12～14%", "有機成長 6～7%，調整後營益率約 19%"],
+          ["2026 全年調整後 EPS（財測）", "8.10～8.20 美元", "年增 8～9%，區間由 8.05～8.25 美元收窄"],
+          ["2027 調整後營益率目標", "20%", "有機營收成長預期落在 5～7% 目標上緣"]],
+   "say": [["高科技與 AI 散熱", ["Global High-Tech（半導體與資料中心）本季有機成長 63%，管理層說這不是常態、各季會不平均", "7 月完成收購液冷廠 CoolIT，2026 年營收預計比併購前翻倍以上，進度略優於計畫", "冷卻液分配單元（CDU）與冷板產能可能需要比原計畫更多，除 Calgary 外將在主要客戶附近擴產"]],
+          ["定價與成本", ["目前漲價幅度約 5～6%，預期第四季到 2027 上半年維持類似水準", "原物料等交付成本（DPC）通膨明顯，基本假設會高檔延續到 2027 年底", "公司說 Q2、Q3 都在一季內靠漲價與供應鏈管理把毛利率拉回"]],
+          ["各事業與 2027 展望", ["Global Water 營收 24.8 億美元、年增 20%；Life Sciences 年增 17%；Pest Elimination 年增 9%", "餐飲機構事業量略減，北美餐廳來客數年減中個位數，公司表示對結果不滿意，北美業務人力將約加倍", "2027 年量的成長上半年 1～2%、下半年 2～3%，重申 EPS 年增 12～15% 的長期目標並可能超越"]]],
+   "risk": ["原物料與交付成本持續上漲", "資料中心專案出貨時程不平均，CoolIT 訂單能見度比半導體業務短", "併購 CoolIT 與 Ovivo 後的整合與槓桿，公司以降到 2 倍為目標；中東情勢估計影響約 1 個百分點成長"],
+   "src": [["SEC 8-K：Ecolab third quarter 2026 results", "https://www.sec.gov/Archives/edgar/data/0000031462/000162828026067418/ecl_ex99x1.htm"],
+           ["Webull：Ecolab Q3 2026 Earnings Call Transcript", "https://www.webull.com/news/15821587150417920"],
+           ["Ecolab：Ecolab Closes CoolIT Acquisition and Expands AI Cooling Platform", "https://es-la.ecolab.com/news/2026/07/ecolab-closes-coolit-acquisition-and-expands-ai-cooling-platform"],
+           ["Defense World：Ecolab Raises Long-Term Targets as AI Infrastructure Opens a $60 Billion Opportunity", "https://www.defenseworld.net/?p=6578496"]]
+ }],
+ "tl": [["2026-07", "以約 47.5 億美元現金完成收購直接對晶片液冷廠 CoolIT"], ["2026-11", "投資人日上調長期目標：2027 年起有機成長 6～8%、2030 年前 EPS 年增 13～17%（報導）"]],
+ "pipe": [["CoolIT 直接對晶片液冷", "量產", "2026 年營收預計比併購前翻倍以上，評估擴充 CDU 與冷板產能", "新增產能地點與 2027 年成長速度"],
+          ["3D TRASAR 整合液冷平台", "驗證", "把 3D TRASAR 冷卻液監控與 CoolIT CDU 結合，主打冷卻即服務", "訂閱式經常性營收的客戶導入"]]
+}

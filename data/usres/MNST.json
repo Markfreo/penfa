@@ -1,0 +1,22 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-05",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "9 月季營收 25.6 億美元、年增 16.7%，海外占比升到 47%，但鋁罐成本壓低毛利率",
+   "sub": "第三季營收 25.63 億美元，毛利率 54.7%（去年同期 55.7%），營業利益 7.19 億美元、年增 6.4%，GAAP EPS 0.29 美元、調整後 EPS 0.30 美元",
+   "kp": [["美國以外營收", "12.0 億美元", "年增 28.1%，占總營收約 47%（去年 43%）；拉丁美洲年增 48.8%"],
+          ["Monster Energy 飲料事業營收", "23.7 億美元", "年增 17.1%；Strategic Brands 1.56 億美元、年增 19.8%"],
+          ["美國調漲售價", "11 月 1 日生效", "調漲第一線售價並減少包裝通路促銷補貼（報導）"],
+          ["股票回購", "約 1.0 億美元", "本季買回約 230 萬股，至 11 月 4 日尚有約 8 億美元額度"]],
+   "say": [["營收與海外成長", ["執行長 Schlosberg 說國內外市場營收都表現強勁", "品牌銷往 160 個國家，巴西年增約 70%（報導）", "歐洲每年約 30% 的新消費者進入能量飲料品類，購買頻率也在提高（報導）"]],
+          ["成本與毛利率", ["毛利率下滑主因鋁罐成本上升、地區組合與進貨運費增加，部分被漲價抵銷", "Schlosberg 說關稅大幅推高鋁的美國中西部溢價，原鋁年漲約 36%（報導）", "公司預期鋁成本至少到 2027 年第一季仍會小幅逐季上升（報導）"]],
+          ["新品與通路", ["Monster、Java Monster、Mother、FLRT 系列推出新品；Java Monster Dubai Chocolate 於 10 月上市（報導）", "Monster + Protein 即飲蛋白飲預計 2027 年 3 月上市（報導）", "加大社群、數位與媒體行銷，並擴展 Subway、Wingstop 等餐飲通路（報導）"]]],
+   "risk": ["鋁價、關稅、運費與燃料成本持續上升，壓縮毛利率", "酒類品牌營收年減 13.6%，仍在調整", "本季含夏威夷 Kona 不動產減損 1,990 萬美元與數位轉型費用 1,470 萬美元"],
+   "src": [["SEC 8-K：Monster Beverage Reports 2026 Third Quarter Financial Results", "https://www.sec.gov/Archives/edgar/data/0000865752/000110465926123387/tm2629095d1_ex99-1.htm"],
+           ["Food Business News：Monster Beverage nearing global tipping point", "https://www.foodbusinessnews.net/articles/31332-monster-beverage-nearing-global-tipping-point"],
+           ["StockStory：Monster's Q3 2026 sales beat estimates but stock drops", "https://stockstory.org/us/stocks/nasdaq/mnst/news/earnings/monsters-nasdaqmnst-q3-2026-sales-beat-estimates-but-stock-drops"]]
+ }],
+ "tl": [["2026-11", "美國市場 11 月 1 日起調漲售價（報導）"]],
+ "pipe": [["Monster + Protein 即飲蛋白飲", "試產", "已公布巧克力、香草兩種口味（報導）", "2027 年 3 月上市後的鋪貨與銷售"]]
+}

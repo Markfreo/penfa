@@ -1,0 +1,26 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-07",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "8 月季營收 26.3 億美元、年增 6%，啤酒出貨增 5.5% 但消費端銷量減 0.6%，全年 EPS 財測維持",
+   "sub": "FY2027 第二季（2026 年 6～8 月）營收 26.3 億美元、年增 6%，毛利率約 52.9%，GAAP EPS 3.32 美元（年增 25%）、調整後 EPS 3.74 美元（年增 3%）；新任執行長 Nicholas Fink 主持",
+   "kp": [["FY2027 調整後 EPS（財測）", "11.20～11.90 美元", "維持不變；GAAP EPS 上調至 11.85～12.55 美元"],
+          ["FY2027 自由現金流（財測）", "16～17 億美元", "營運現金流 24～25 億美元，資本支出約 8 億美元"],
+          ["FY2027 啤酒營益率（財測）", "37～38%", "下半年 34.5～35.5%，公司稱屬季節性正常"],
+          ["FY2027 自然成長營收（財測）", "年減 1%～年增 1%", "啤酒、葡萄酒與烈酒各自相同區間"]],
+   "say": [["啤酒", ["啤酒營收 24.7 億美元、年增 5%，出貨量增 5.5%，但經銷商對零售端的銷量（depletion）年減 0.6%", "Modelo Especial 銷量約減 2%、Corona Extra 約減 5%；Pacifico 約增 19%、Victoria 約增 15%", "啤酒營益率 39.0%，比去年 40.6% 低，主因行銷與管銷費用增加，抵銷關稅成本下降"]],
+          ["葡萄酒與烈酒", ["營收 1.59 億美元、年增 17%，營業利益 610 萬美元，去年同期虧損 1,980 萬美元", "重整後行銷與管銷費用降低，加上美國關稅退款", "Kim Crawford 銷量約增 11%、Mi CAMPO 約增 51%"]],
+          ["財務與併購", ["上半年自由現金流 11.2 億美元，截至 9 月累計買回庫藏股約 5.3 億美元", "季配息每股 1.03 美元，淨槓桿約 3 倍、符合目標", "以 7,500 萬美元收購 SpikedAde 全部股權，5 年內最多再付 2.78 億美元，公司稱不影響全年財測"]]],
+   "risk": ["美國啤酒市場停滯、酒類需求轉弱，出貨大於消費端銷量的落差受關注", "關稅與鋁罐等原料包材成本", "主力啤酒產能集中在墨西哥廠"],
+   "src": [["StockHub：Constellation Brands (STZ) FY2027 Q2 Results", "https://stockhub.kr/en/insights/view_1791326358904_8zh32hou7"],
+           ["Pulse 2.0：Constellation Brands Q2 Revenue Rises 6% To $2.63 Billion", "https://pulse2.com/constellation-brands-q2-revenue-rises-6-to-2-63-billion-as-beer-and-wine-and-spirits-sales-grow/"],
+           ["Nasdaq：Constellation Brands Q2 Earnings Call Highlights", "https://nasdaq.com/articles/constellation-brands-q2-earnings-call-highlights"],
+           ["Constellation Brands Reports Second Quarter Fiscal 2027 Financial Results", "https://finviz.com/news/399512/constellation-brands-reports-second-quarter-fiscal-2027-financial-results"]]
+ }],
+ "tl": [["2026-04", "Nicholas Fink 接替 Bill Newlands 出任總裁兼執行長"],
+        ["2026-10", "收購即飲調酒品牌 SpikedAde"],
+        ["2026-11", "出售美國威士忌酒廠 Nelsons Green Brier（報導）"]],
+ "pipe": [["Pacifico、Victoria 等成長品牌", "量產", "銷量分別約增 19%、15%，抵銷 Modelo、Corona 下滑", "能否帶動整體啤酒銷量回正"],
+          ["SpikedAde", "量產", "10 月收購，屬即飲調酒新品類", "業績對賭款與營收貢獻"]]
+}

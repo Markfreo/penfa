@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-28",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "9 月季營收 41.1 億美元、年增 20.5%，AI 新增合約目標上調到 17 億美元，但下季財測低於預期",
+   "sub": "第三季訂閱營收 39.9 億美元、年增 21%；GAAP 毛利率 70.5%、GAAP EPS 0.27 美元（非 GAAP 1.00 美元）；GAAP 營益率降到 9.5%",
+   "kp": [["12 月季訂閱營收（財測）", "42.45～42.55 億美元", "年增 22.5～23%；報導指低於分析師預期"],
+          ["2026 全年訂閱營收（財測）", "157.8～157.9 億美元", "年增 22.5%，較前次財測中位數上調約 1,500 萬美元"],
+          ["2026 AI 新增年度合約價值目標", "17 億美元", "年初為 10 億美元，今年第二度上調"],
+          ["2026 全年自由現金流利潤率（財測）", "36%", "非 GAAP 營益率 31.5%"]],
+   "say": [["AI 產品動能", ["AI 產品新增年度合約價值年增 65%，百萬美元以上 AI 合約成長 4.5 倍", "Super Intelligence Control Tower 一項核心使用量指標月增 500%", "員工入口 EmployeeWorks 推出三季內年度合約價值達 1 億美元"]],
+           ["獲利率與交付模式", ["部分大型合約改為附帶導入顧問服務，壓低認列的訂閱營收、拉高營業費用", "公司預估此做法使第四季訂閱營收少約 0.5 個百分點，續約時會回到訂閱營收", "財務長提醒，快速導入期間短期獲利率壓力可能持續"]],
+           ["大客戶與資安布局", ["年度合約價值逾 500 萬美元的客戶 680 家、年增約 23%", "第三季逾 500 萬美元的新增合約 19 筆、年增逾 135%", "已完成併購 Veza 與 Armis，整合進 Control Tower 的資安與治理功能"]]],
+   "risk": ["AI 可能改變企業軟體按人數收費的模式，市場對其衝擊有疑慮（報導）", "導入服務與 AI 投資拉高費用，GAAP 營益率由去年同期約 16.8% 降到 9.5%", "併購 Armis 舉債與整合，對今年訂閱營收成長率約有 1.25 個百分點的影響（報導）"],
+   "src": [["ServiceNow IR：ServiceNow Reports Third Quarter 2026 Financial Results", "https://investor.servicenow.com/news/news-details/2026/ServiceNow-Reports-Third-Quarter-2026-Financial-Results/default.aspx"],
+           ["SiliconANGLE：ServiceNow shares drop 18% after mixed third-quarter results", "https://siliconangle.com/2026/10/28/servicenow-shares-drop-18-after-mixed-third-quarter-results/"],
+           ["StockStory：NOW Q3 Deep Dive: Margin Compression and AI Investments Weigh on Market Sentiment", "https://stockstory.org/us/stocks/nyse/now/news/earnings-call/now-q3-deep-dive-margin-compression-and-ai-investments-weigh-on-market-sentiment"],
+           ["ServiceNow Newsroom：ServiceNow completes Armis acquisition", "https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-completes-Armis-acquisition-closing-the-gap-between-asset-visibility-and-cyber-risk/default.aspx"]]
+ }],
+ "tl": [["2026-03", "完成併購身分安全公司 Veza"], ["2026-04", "以約 77.5 億美元現金完成併購資安公司 Armis"], ["2026-10", "第三季財報後股價盤後下跌約 17～18%（報導）"]],
+ "pipe": [["Super Intelligence Control Tower", "量產", "管理企業 AI 模型與代理、防範提示注入等風險，相關新增合約年增逾 6 倍（報導）", "使用量與合約金額能否持續放大"],
+          ["EmployeeWorks", "量產", "員工入口搭配 Otto 聊天機器人，三季內年度合約價值達 1 億美元", "2027 年 AI 業務是否如管理層所說加速"]]
+}

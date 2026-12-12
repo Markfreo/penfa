@@ -1,0 +1,22 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-27",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "9 月季營收 68.6 億美元、年增 7.9%，原料成本推高讓毛利率降到 47.8%",
+   "sub": "第三季營收 68.60 億美元，毛利率 47.8%（去年同期 49.2%），GAAP EPS 3.38 美元、調整後 EPS 3.63 美元（年增 1.1%）；全年調整後 EPS 財測收窄為 11.85～12.15 美元",
+   "kp": [["2026 全年調整後 EPS（財測）", "11.85～12.15 美元", "由 11.80～12.20 美元收窄，中位數維持 12 美元；GAAP EPS 10.92～11.22 美元"],
+          ["第四季營收（財測）", "年增中個位數", "全年營收年增中到高個位數"],
+          ["2027 年成本節省", "約 7,500 萬美元", "其中 2,500 萬美元來自 2026 年已執行的重組"],
+          ["本季股東回饋", "7.49 億美元", "股利加回購；前三季合計 29.8 億美元"]],
+   "say": [["需求環境", ["執行長 Petz 說基本市場量能平淡，但仍持續爭取新客戶", "客戶情緒與領先指標顯示需求偏弱，公司預期「疲弱更久」，財測不假設景氣復甦", "防護與船舶塗料受基礎建設、能源與 AI 資料中心專案帶動成長強（報導）"]],
+          ["各事業表現", ["Paint Stores Group 營收 40.16 億美元、年增 4.7%，同店銷售年增 3.9%，售價調漲中個位數、量小幅成長", "Consumer Brands Group 營收 9.37 億美元、年增 21.7%，主因 2025 年 10 月併購巴西塗料品牌 Suvinil", "Performance Coatings Group 營收 19.03 億美元、年增 8.8%"]],
+          ["定價與毛利率", ["毛利率下滑來自原料與供應鏈成本上升，以及 Suvinil 等產品組合稀釋", "Petz 說扣除 Suvinil 稀釋，前三季毛利率與去年持平", "財務長表示會「依需要逐步調價」，利潤率回升取決於通膨與漲價時程（報導）"]]],
+   "risk": ["住宅與商用需求疲弱，DIY 需求持續低迷", "原物料與供應鏈成本上漲，漲價與成本之間有時間落差", "Suvinil 與較低毛利事業成長帶來產品組合稀釋"],
+   "src": [["Sherwin-Williams：Reports 2026 Third Quarter Financial Results（Finviz 轉載）", "https://finviz.com/news/408548/the-sherwin-williams-company-reports-2026-third-quarter-financial-results"],
+           ["Sherwin-Williams Q3 2026 Earnings Call 逐字稿（公司 IR）", "https://s2.q4cdn.com/918177852/files/doc_events/2026/Oct/27/SHW-US-CORRECTEDTRANSCRIPTTheSherwinWilliamsCoSHWUSQ32026EarningsCall27October20261000-ET-AM-26-10-2026-2026-10-26-01.pdf"],
+           ["StockStory：SHW Q3 Deep Dive: Strong Revenue Growth Meets Margin Pressures and Cautious Outlook", "https://stockstory.org/us/stocks/nyse/shw/news/earnings-call/shw-q3-deep-dive-strong-revenue-growth-meets-margin-pressures-and-cautious-outlook"]]
+ }],
+ "tl": [["2026-10", "公布第三季財報，全年調整後 EPS 財測收窄為 11.85～12.15 美元"]],
+ "pipe": []
+}

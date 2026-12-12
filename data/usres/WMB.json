@@ -1,0 +1,28 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-02",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "調整後 EBITDA 20.4 億美元年增 6%，全年財測朝上半區間，Socrates 發電專案提前上線、12 月再簽 2.5GW 資料中心電力案",
+   "sub": "2026 第三季營收 32.23 億美元、年增 10%，GAAP EPS 0.56 美元、調整後 EPS 0.54 美元；調整後 EBITDA 20.39 億美元",
+   "kp": [["2026 全年調整後 EBITDA 財測", "83～85 億美元", "維持不變，公司說會落在上半區間"],
+          ["2026 全年成長型資本支出", "73～79 億美元", "槓桿倍數中位數約 3.75 倍"],
+          ["長期目標", "調整後 EBITDA 年複合成長 11% 以上", "至 2030 年"],
+          ["負債對調整後 EBITDA", "3.80 倍", "一年前為 3.73 倍"]],
+   "say": [["電力事業（Power Innovation）", ["Socrates 發電專案提前全面上線，執行長 Chad Zamarin 說它證明公司能快速提供可靠、可擴充的電力方案", "Socrates 是首個電力專案，公司正推動更多專案商業化", "輸送、電力與墨西哥灣事業調整後 EBITDA 10.30 億美元，一年前 9.47 億美元"]],
+           ["天然氣管線擴建", ["Transco 宣布 Southeast Supply Enhancement II（每日 1.5 億立方英尺以上）並擴大 Garden Connector 每日 8,400 萬立方英尺", "四個專案合計增加每日 4.13 億立方英尺輸氣能力，Clay Basin 儲氣擴建 94 億立方英尺"]],
+           ["併購與財務", ["Momentum Midstream 併購案 9 月提前完成，現金支付 28.16 億美元，強化 Haynesville 頁岩氣布局", "AFFO 15.89 億美元、年增 10%，股利保障倍數 2.42 倍"]]],
+   "risk": ["調整後 EPS 0.54 美元略低於市場預估 0.55 美元（報導）", "大量資本支出與併購使負債比上升至 3.80 倍", "天然氣與天然氣液行銷事業 EBITDA 僅 400 萬美元，一年前 1,100 萬美元"],
+   "src": [["Williams 2026 第三季財報新聞稿（Business Wire）", "https://www.financialcontent.com/article/bizwire-2026-11-2-williams-delivers-strong-third-quarter-2026-results"],
+           ["Williams 宣布 2.5GW 電力專案（Business Wire）", "https://www.morningstar.com/news/business-wire/20261202954098/williams-expands-power-platform-with-25-gigawatt-project"],
+           ["Oilprice：Williams 第三季獲利成長 8%，天然氣擴建加速", "https://oilprice.com/Company-News/Williams-Q3-Profit-Rises-8-as-Natural-Gas-Expansion-Accelerates.html"],
+           ["Williams 宣布 Blackstone 投資 53.4 億美元入股電力合資", "https://www.barchart.com/story/news/3253806/williams-announces-5-34-billion-investment-in-power-innovation-joint-venture-from-blackstone"]]
+ }],
+ "tl": [["2026-07", "Blackstone 領投（Apollo、KKR 參與）53.4 億美元，取得五個電力專案 49% 股權"],
+        ["2026-07", "Socrates 發電專案提前上線"],
+        ["2026-09", "以 28.16 億美元現金完成併購 Momentum Midstream"],
+        ["2026-12", "與一家投資等級超大型雲端業者簽約 Project Argo，德州 2.5GW 發電專案、20 年合約，電力事業總投資約 170 億美元、逾 5GW"]],
+ "pipe": [["Project Argo（德州 2.5GW）", "研發", "已簽正式合約，最終階段 2030 年完工後起算 20 年合約", "建廠進度與資本支出時程"],
+          ["Apollo、Aquila、Socrates the Younger、Neo 電力專案", "試產", "與 Socrates 一起納入 Blackstone 合資", "各專案上線時間"],
+          ["Transco 擴建（SESE II、Garden Connector）", "驗證", "已宣布擴建", "監管核准與動工時程"]]
+}

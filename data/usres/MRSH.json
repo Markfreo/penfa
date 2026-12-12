@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-15",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "營收年增 8% 達 68.6 億美元、調整後 EPS 年增 10%，Thrive 省錢目標上調到 6 億美元",
+   "sub": "2026Q3 營收 68.6 億美元、年增 8%（內生成長 5%），GAAP EPS 1.69 美元（年增 12%）、調整後 EPS 2.03 美元；調整後營益率 22.7% 與去年持平",
+   "kp": [["內生營收成長", "5%", "前三季累計同為 5%"],
+          ["調整後營益率", "22.7%", "前三季 28.1%，去年同期 28.2%"],
+          ["Thrive 成本節省目標", "6 億美元", "上調目標，多數措施預計 2028 年底前完成（報導）"],
+          ["前三季庫藏股", "20 億美元", "約 1,140 萬股，其中第三季 5 億美元"]],
+   "say": [["各事業表現", ["風險事業（原 Marsh 保險經紀）營收 37 億美元、內生成長 5%", "再保事業（原 Guy Carpenter）營收 3.74 億美元、年減 6%", "顧問事業營收 27 億美元、內生成長 8%，其中管理顧問（原 Oliver Wyman）年增 14%"]],
+           ["品牌轉換與 Thrive", ["執行長 John Doyle 說品牌轉換已完成，公司與各事業統一使用 Marsh 品牌", "Thrive 是為期三年的效率計畫，靠流程簡化、自動化與人力配置調整省錢，省下的錢再投資在業務人力與科技"]],
+           ["AI 與全年展望", ["推出 AI 工具 Marsh Risk Companion，管理顧問用 Quotient AI 平台承接 AI 轉型案（報導）", "公司預期全年內生營收成長與 2025 年相近，營益率再擴張、調整後 EPS 穩健成長"]]],
+   "risk": ["財產險與再保費率走軟，再保事業營收下滑，管理層預期短期疲弱會延續（報導）", "第三季重組費用 7,900 萬美元，主要與 Thrive 有關，前三季累計 1.82 億美元", "總負債約 205 億美元；經濟與地緣政治不確定性可能影響客戶需求"],
+   "src": [["Marsh 第三季財報新聞稿（SEC 8-K）", "https://www.sec.gov/Archives/edgar/data/0000062709/000006270926000256/mmc3q2026ex991newsrelease.htm"],
+           ["Marsh 官網：Marsh Reports Third Quarter 2026 Results", "https://www.marsh.com/en/corp/about/news/marsh-reports-third-quarter-2026-results.html"],
+           ["StockStory：MRSH 第三季法說重點", "https://stockstory.org/us/stocks/nyse/mrsh/news/earnings-call/mrsh-q3-deep-dive-ai-consulting-and-efficiency-initiatives-drive-outperformance"],
+           ["Insurance Business：顧問成長抵銷再保下滑", "https://www.insurancebusinessmag.com/us/news/breaking-news/marsh-revenue-climbs-8-as-consulting-growth-offsets-reinsurance-decline-593665.aspx"]]
+ }],
+ "tl": [["2026-10", "宣布品牌轉換完成，Thrive 效率計畫省錢目標上調到 6 億美元（報導）"],
+        ["2026-01", "1 月 14 日起紐約證交所代號由 MMC 改為 MRSH，品牌由 Marsh McLennan 改為 Marsh"]],
+ "pipe": [["Thrive 效率計畫", "量產", "三年計畫推動中，第三季認列重組費用 7,900 萬美元", "2028 年底前完成多數措施與 6 億美元節省目標"]]
+}

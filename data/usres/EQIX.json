@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-28",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "新簽約金額創新高 5.33 億美元，連續第三季上調全年財測，AFFO 每股財測升至 43.71～44.11 美元",
+   "sub": "2026Q3 營收 25.7 億美元、年增 11%，依 SEC 財報毛利率約 51.1%，EPS 4.93 美元（年增 29%），每股 AFFO 11.64 美元（年增 18%）",
+   "kp": [["第四季營收財測", "26.84～27.24 億美元", "年增 11%～13%"],
+          ["全年營收財測", "103.25～103.65 億美元", "年增約 12%"],
+          ["全年每股 AFFO 財測", "43.71～44.11 美元", "原 42.69～43.29 美元"],
+          ["2026 年資本支出", "50～60 億美元", "其中經常性資本支出 2.9～3.1 億美元"]],
+   "say": [["需求與簽約", ["年化新簽約金額 5.33 億美元創新高、年增 35%", "互連（interconnection）營收年增 10%，Fabric 營收年增 24%，本季淨增 6,900 條互連", "2026 年機櫃交付量比年初計畫多近 40%"]],
+           ["AI 與新服務", ["推出 Equinix Fabric One 任意互連服務，AWS 與 Google Cloud 為首批合作夥伴", "與 NVIDIA、Together AI 推出 Equinix Inference Exchange，主攻 AI 推論", "執行長 Adaire Fox-Martin 說公司各項關鍵指標都達雙位數成長"]],
+           ["擴張與投資", ["與加拿大退休基金 CPP Investments 完成投資北歐資料中心 atNorth 合資，為全年財測增加約 8,400 萬美元營收", "喬治亞州 Hampton 資料中心承諾 20 年內自付全部電網建設成本"]]],
+   "risk": ["總負債本金由 2025 年底 214 億美元升至 252 億美元，前三季自由現金流為負 8.01 億美元", "電力取得與成本、土地與供應鏈限制，可能延後新資料中心營收", "本季淨利含 atNorth 合資一次性費用，排除後每股 AFFO 年增約 12%"],
+   "src": [["Equinix 第三季財報新聞稿（Finviz 轉載）", "https://finviz.com/news/410507/equinix-reports-third-quarter-results-and-raises-2026-guidance"],
+           ["Zacks：Equinix 第三季 AFFO 優於預期，簽約創新高", "https://zacks.com/stock/news/3018995/equinix-q3-affo-beat-estimates-on-record-bookings-strong-pricing"],
+           ["W.Media：簽約創新高推動 Equinix 再上調財測", "https://w.media/record-bookings-push-equinix-to-raise-2026-guidance-again/"]]
+ }],
+ "tl": [["2026-10", "與 CPP Investments 完成北歐資料中心業者 atNorth 合資投資"],
+        ["2026-10", "推出 Fabric One、Inference Exchange 與液冷測試環境網路 EPIC"]],
+ "pipe": [["Equinix Inference Exchange", "試產", "與 NVIDIA、Together AI 合作推出 AI 推論服務", "企業客戶採用與互連營收貢獻"],
+          ["2026 年機櫃擴建", "量產", "交付量比原計畫多近 40%", "第四季財測營收年增 11%～13% 能否達成"]]
+}

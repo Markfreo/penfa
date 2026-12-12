@@ -1,0 +1,23 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-15",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "9 月季營收 79.7 億美元創新高，上調全年營收成長財測到 8～9%",
+   "sub": "第三季淨營收 79.7 億美元、年增約 8.7%，淨利 22.0 億美元、年增 10%，EPS 1.34 美元；淨利差 2.84%、手續費收入年增 14.9%",
+   "kp": [["2026 全年淨營收成長（財測）", "8～9%", "原本 5～7%；扣除 BTIG 為 6～7%"],
+          ["12 月季淨利息收入（財測）", "年增 6～7%", "淨利差預期再上升，幅度與第三季相近"],
+          ["12 月季手續費收入（財測）", "年增 13～14%", "約一半成長來自併入的 BTIG"],
+          ["2026 全年正營運槓桿", "約 300 個基點", "原本約 200 個基點；扣除 BTIG 約 400 個基點"]],
+   "say": [["獲利與利差", ["淨利息收入年增 5.6%，淨利差 2.84%、年增 9 個基點", "浮動利率資產占生息資產約 30%，四年前約 22%，提高利率敏感度", "管理層認為 2027 年某個時點淨利差有機會達到 3%"]],
+           ["手續費與 BTIG", ["BTIG 首個完整季度貢獻 2.26 億美元手續費收入，資本市場收入年增 69.3%", "支付業務營收年增 6.5%，手續費業務約占總營收 44%", "完成自家美元穩定幣 USBDC 的跨境支付實測，運作於 Stellar 區塊鏈"]],
+           ["資本與信用", ["CET1 資本比率 10.8%，計畫在未來一到兩季恢復庫藏股買回", "淨沖銷率降到 0.51%，消費金融與信用卡沒有看到惡化跡象", "商用不動產是升息環境下最需要觀察的領域，目前沒有異常"]]],
+   "risk": ["利率走勢、存款競爭與存款成本轉嫁比率，可能影響淨利差上升速度", "升息環境下商用不動產需求轉弱、借款人壓力上升", "Basel III 最終版資本規範仍未定案，影響風險性資產與資本要求"],
+   "src": [["U.S. Bank：U.S. Bancorp Reports Third Quarter 2026 Results", "https://www.usbank.com/about-us-bank/news-and-stories/article-library/us-bancorp-reports-third-quarter-2026-results.html"],
+           ["Webull／Benzinga：Transcript: U.S. Bancorp Q3 2026 Earnings Conference Call", "https://www.webull.com/news/15752660332798976"],
+           ["StockStory：USB Q3 Deep Dive: Fee Diversification and Deposit Growth Support Momentum", "https://stockstory.org/us/stocks/nyse/usb/news/earnings-call/usb-q3-deep-dive-fee-diversification-and-deposit-growth-support-momentum"]]
+ }],
+ "tl": [["2026-09", "9 月季為投資銀行 BTIG 併入後首個完整季度，資本市場收入年增 69%"], ["2026-10", "完成自家美元穩定幣 USBDC 跨境支付實測"]],
+ "pipe": [["USBDC 美元穩定幣", "驗證", "已完成美國與歐洲集團內部跨境支付實測", "是否擴大到客戶端支付"],
+          ["BTIG 資本市場業務", "量產", "第三季貢獻 2.26 億美元手續費收入", "公司目標 3～5 年內資本市場占總營收 10% 以上"]]
+}

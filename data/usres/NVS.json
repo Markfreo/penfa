@@ -1,0 +1,26 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-27",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "9 月季營收 145 億美元、年增 4%，核心營益率升至 41.6%，全年核心營業利益財測上調",
+   "sub": "9 月季營收 145 億美元、年增 4%，核心營業利益 60 億美元、年增 11%，核心 EPS 2.46 美元；因 del-desiran 認列 19 億美元減損，GAAP EPS 0.63 美元、淨利年減 70%",
+   "kp": [["2026 全年營收（財測，固定匯率）", "低個位數成長", "維持不變"],
+          ["2026 全年核心營業利益（財測，固定匯率）", "持平到低個位數成長", "原為低個位數衰退，上調"],
+          ["匯率影響", "營收與核心營業利益各約 +1 個百分點", "以 10 月底匯率估算"],
+          ["庫藏股買回", "100 億美元計畫尚餘最多 49 億美元", "前九個月買回 47 億美元"]],
+   "say": [["成長藥品接棒", ["乳癌藥 Kisqali 營收 18.2 億美元、成長 37%；Kesimpta 14.8 億美元、成長 22%；Cosentyx 18.6 億美元、成長 9%", "Leqvio 成長 63%、Scemblix 成長 67%、Pluvicto 6.7 億美元成長 20%、Fabhalta 成長 60%", "執行長 Vas Narasimhan 說本季展現業務的「替代能力」，抵銷學名藥衝擊"]],
+          ["學名藥與獲利", ["心衰竭藥 Entresto 營收 11.7 億美元、年減 38%", "學名藥競爭使整體營收成長少了 9 個百分點", "本季自由現金流 51 億美元、年減 18%"]],
+          ["研發管線", ["Remibrutinib 在多發性硬化症兩項三期試驗達主要指標，但重症肌無力三期試驗因無效分析中止", "Del-desiran（DM1）未達主要指標，認列 19 億美元部分減損；Pelacarsen 心血管結果試驗也未達主要指標", "Pluvicto 獲美國 FDA 與中國核准新適應症；Kisqali 早期乳癌六年追蹤顯示整體存活率有意義改善"]]],
+   "risk": ["Entresto 等藥品面臨學名藥競爭，營收持續下滑", "研發失敗與資產減損（del-desiran、pelacarsen）", "淨負債因併購升至 374 億美元；藥品關稅與美國藥價政策（公司列為前瞻風險）"],
+   "src": [["Novartis：Novartis delivered sales growth and core margin expansion in Q3, raised FY core operating income guidance", "https://www.novartis.com/news/media-releases/novartis-delivered-sales-growth-and-core-margin-expansion-q3-raised-fy-core-operating-income-guidance"],
+           ["Novartis Form 6-K（Q3 2026）", "https://www.sec.gov/Archives/edgar/data/0001114448/000111444826000014/a261027-99_1.htm"],
+           ["Finviz：Novartis raises 2026 profit forecast after Q3 sales rise 4% to $14.52 billion", "https://finviz.com/news/408622/novartis-raises-2026-profit-forecast-after-q3-sales-rise-4-to-1452-billion"],
+           ["Quartr：Novartis (NOVN) Q3 2026 earnings summary", "https://quartr.com/events/novartis-ag-novn-q3-2026_36kHrWFG"]]
+ }],
+ "tl": [["2026-10", "完成收購抗體藥物複合體（ADC）公司 Myricx Bio"],
+        ["2026-10", "與 Abogen 簽約取得 mRNA 雙特異性 T 細胞接合藥 ABO2203（待交割）"]],
+ "pipe": [["Remibrutinib（多發性硬化症）", "驗證", "兩項三期試驗達主要指標", "向主管機關申請上市"],
+          ["Pelabresib（骨髓纖維化）", "驗證", "已向歐盟遞件", "歐盟審查結果"],
+          ["Del-zota（DMD44）", "驗證", "美國 FDA 給予優先審查", "FDA 核准時程"]]
+}

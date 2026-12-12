@@ -1,0 +1,27 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-30",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "營收年增 36% 達 51.2 億美元，Dupixent、EYLEA HD、Libtayo 同創新高，並擴大與 Sanofi 合作",
+   "sub": "2026Q3 營收 51.2 億美元、年增 36%，GAAP EPS 18.45 美元（年增 35%）、非 GAAP EPS 20.07 美元（年增 70%）；依 SEC 財報計算營益率約 40%",
+   "kp": [["全年產品 GAAP 毛利率財測", "約 80%", "原 78%～79%；非 GAAP 約 86%"],
+          ["全年非 GAAP 研發費用財測", "60.5～61.5 億美元", "上調 1 億美元"],
+          ["全年資本支出財測", "10.5～11 億美元", "原 10.3～11 億美元"],
+          ["Sanofi 合作擴大前金", "10 億美元", "第四季認列為合作收入，另有最多 70 億美元里程碑款"]],
+   "say": [["三大產品", ["Dupixent 全球銷售（由 Sanofi 認列）65 億美元、年增 35%，Sanofi 合作收入年增 68% 至 27.2 億美元", "EYLEA HD 美國銷售 6.99 億美元、年增 62%，舊版 EYLEA 年減 41% 至 4 億美元，合計美國 EYLEA 系列年減 1%", "Libtayo 全球銷售 5.5 億美元、年增 51%"]],
+           ["研發管線", ["執行長 Leonard Schleifer 說約 50 個候選藥物快速推進", "Pasatru（garetosmab）8 月獲 FDA 核准用於 FOP 罕病；odronextamab 淋巴癌重新送件，FDA 預定 2027 年 2 月決定", "CIDEB RNAi 脂肪肝期中數據 12 週肝脂肪平均減少約 70%，計畫第四季啟動三期"]],
+           ["資本配置", ["前三季回購 23 億美元，9 月底仍有 22 億美元額度", "季配息每股 0.94 美元，12 月 3 日發放"]]],
+   "risk": ["舊版 EYLEA 受生物相似藥與競品壓力，加上患者轉用 EYLEA HD，銷售持續下滑", "前三季因暫時性生產中斷認列 1.61 億美元銷貨成本", "美國司法部與麻州檢察署的民事訴訟仍在進行"],
+   "src": [["Regeneron 第三季財報新聞稿（SEC 8-K）", "https://www.sec.gov/Archives/edgar/data/0000872589/000087258926000032/exhibit991q32026.htm"],
+           ["BioSpace：Regeneron 第三季營收年增 36%", "https://biospace.com/press-releases/regeneron-reports-third-quarter-2026-financial-and-operating-results"],
+           ["Fierce Pharma：Regeneron 重症肌無力新藥獲 FDA 核准", "https://www.fiercepharma.com/pharma/regeneron-breaks-through-neurology-barrier-fda-nod-crowded-myasthenia-gravis"],
+           ["StockStory：REGN 第三季法說重點", "https://stockstory.org/us/stocks/nasdaq/regn/news/earnings-call/regn-q3-deep-dive-pipeline-progress-and-core-brands-drive-outperformance"]]
+ }],
+ "tl": [["2026-11", "cemdisiran（Livsayis）獲 FDA 核准用於 AChR 抗體陽性全身型重症肌無力，為首款該適應症 siRNA 藥物"],
+        ["2026-10", "與 Sanofi 擴大合作，新增 4 個長效抗體，取得 10 億美元前金"],
+        ["2026-08", "Pasatru（garetosmab）獲 FDA 核准用於 FOP；Libtayo 在日本獲准用於皮膚鱗狀細胞癌"]],
+ "pipe": [["odronextamab（Ordspono，淋巴癌）", "驗證", "復發／難治 DLBCL 重新送件已獲受理", "FDA 預定 2027 年 2 月決定"],
+          ["Libtayo 新適應症", "驗證", "美國補充申請審查中", "FDA 預定 2027 年 3 月決定"],
+          ["CIDEB RNAi（MASH／MASLD 脂肪肝）", "研發", "期中數據肝脂肪平均減少約 70%", "2026 年第四季啟動三期試驗"]]
+}

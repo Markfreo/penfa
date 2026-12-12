@@ -1,0 +1,25 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-12-08",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "10 月季營收 26.1 億美元、年增約 16% 優於財測，未交貨訂單衝上約 140 億美元",
+   "sub": "FY2026 第四季營收 26.12 億美元（財測 25.3～25.8 億美元），GAAP EPS 0.84 美元、非 GAAP EPS 4.42 美元，非 GAAP 營益率 43.6%；FY2026 全年營收 97.74 億美元、年增約 39%",
+   "kp": [["FY2027 第一季營收（財測）", "28.25～28.75 億美元", "中位數 28.5 億美元，年增約 18%；非 GAAP EPS 5.24～5.30 美元"],
+          ["FY2027 全年營收（財測）", "111～112 億美元", "非 GAAP EPS 19.04～19.12 美元，維持投資人日目標"],
+          ["FY2027 非 GAAP 營益率", "約 44%（中位數）", "比 FY2026 的 41.8% 高出 2 個百分點以上"],
+          ["未交貨訂單（backlog）", "約 140 億美元", "單季增加超過 30 億美元，創新高"]],
+   "say": [["EDA 與模擬", ["本季 EDA 有機成長加速到 14%，全年約 11%，達成雙位數成長承諾", "Ansys 模擬業務本季成長約 17%，優於預期；FY2026 全年貢獻營收 30.3 億美元", "硬體輔助驗證（HAV）FY2026 營收創新高，下一代 ZeBu 伺服器 Artemis 預計 2027 上半年推出"]],
+          ["矽智財（IP）回溫", ["Design IP 本季營收 5.23 億美元、年增約 29%，執行長 Ghazi 說 IP 已重回成長", "PCIe、記憶體介面、MIPI、晶粒對晶粒（die-to-die）IP 需求強", "應用最佳化 IP（AOIP）合約權利金預計 FY2028 起才開始認列，FY2027 不列入"]],
+          ["AI 與股東回饋", ["代理式 AI 工作流程 AgentEngineer 已有超過 100 個導入案，客戶含 Intel、MediaTek、NVIDIA、Renesas", "Ghazi 稱 AI 會增加對 EDA 工具的需求，而不是取代", "投資人日後完成 10 億美元加速回購，重申最多將自由現金流的 50% 回饋股東；FY2027 自由現金流預估約 31 億美元"]]],
+   "risk": ["監管環境變動，包括可能影響中國業務的出口管制；公司說目前尚未看到客戶行為改變", "部分原本排在 FY2027 的大客戶付款提前在 FY2026 底入帳，影響明年年增比較", "代理式 AI 仍在早期，目前多用在前端設計、RTL 最佳化與驗證"],
+   "src": [["SEC 8-K：Synopsys Posts Financial Results for Fourth Quarter and Fiscal Year 2026", "https://www.sec.gov/Archives/edgar/data/0000883241/000119312526491035/d165275dex991.htm"],
+           ["TradingKey：Synopsys Q4 FY2026 earnings call transcript", "https://www.tradingkey.com/news/transcripts/262341212-"],
+           ["Stocktwits：SNPS Stock Jumps After Q4 Beat, Strong Guidance", "https://stocktwits.com/news-articles/markets/equity/snps-stock-jumps-after-q4-beat-strong-guidance-ceo-says-fy-26-marked-emergence-of-a-new-synopsys/cN5j1gmR9v9"],
+           ["Crypto Briefing：Synopsys CEO says AI models enhance chip design tools, not replace them", "https://cryptobriefing.com/synopsys-ceo-ai-needs-chip-design-tools/"]]
+ }],
+ "tl": [["2026-12", "公布 FY2026 第四季財報，未交貨訂單約 140 億美元創新高"], ["2026-12", "投資人日後完成 10 億美元加速股票回購"]],
+ "pipe": [["Artemis（下一代 ZeBu 硬體驗證伺服器）", "驗證", "已開始取得客戶採購承諾", "2027 上半年正式推出"],
+          ["AgentEngineer 代理式 AI", "量產", "超過 100 個導入案，含 Intel、MediaTek、NVIDIA、Renesas", "訂閱與工具使用量帶來的營收貢獻"],
+          ["多物理場融合（Synopsys＋Ansys）", "試產", "公司說仍按計畫進行", "FY2027 開始認列營收"]]
+}

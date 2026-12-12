@@ -1,0 +1,22 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-29",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "9 月季營收 99.7 億美元、年增 2.3%，可可成本回落讓調整後毛利率大增 3.8 個百分點",
+   "sub": "第三季營收 99.7 億美元、內部成長 2.1%（銷量／組合貢獻 1.8 個百分點）；調整後毛利率 34.2%；GAAP EPS 1.02 美元、調整後 EPS 0.78 美元",
+   "kp": [["2026 全年內部營收成長（財測）", "至少 2%", "維持不變"],
+          ["2026 調整後 EPS 成長（固定匯率）", "持平～5%", "前九月仍年減 4.1%，第四季壓力大（報導）"],
+          ["2026 全年自由現金流（財測）", "約 30 億美元", "前九月約 16.6 億美元（報導）"],
+          ["匯率影響", "營收約 +1.5 個百分點", "調整後 EPS 約 +0.04 美元"]],
+   "say": [["回到以銷量帶動成長", ["執行長 Dirk Van de Put 表示公司要做到「以銷量帶動、持續複利的獲利成長」", "口香糖與糖果內部成長近 7%；巧克力銷量／組合成長 2.8%；餅乾成長 2.2%", "新興市場內部成長 7.7%，印度今年新增約 13 萬個銷售據點（報導）"]],
+           ["可可成本與各區獲利", ["原料成本下降、生產效率與產品組合改善，推升調整後毛利率到 34.2%", "歐洲把較低的可可成本反映到售價，價格貢獻 -3.7 個百分點，但調整後營業利益年增 53%", "北美加碼廣告行銷，調整後營業利益年減 6.4%"]],
+           ["併購與股東回饋", ["宣布取得健康零食品牌 Undercover Snacks 多數股權，預計 2027 年初完成", "前九月股利加庫藏股回饋股東 28 億美元", "管理層對 2027 年 EPS 強勁成長有信心"]]],
+   "risk": ["可可與其他原物料價格波動、2027 年運費等成本上升", "北美消費者信心受能源價格壓抑，印度通膨與中國需求偏弱（報導）", "美墨加協定相關關稅變動未納入財測"],
+   "src": [["Food Business News：Mondelez CEO: Profitability improved meaningfully in Q3", "https://www.foodbusinessnews.net/articles/31286-mondelez-ceo-profitability-improved-meaningfully-in-q3"],
+           ["Food Manufacture：Mondelēz Q3 profits surge amid surprise acquisition", "https://www.foodmanufacture.co.uk/Article/2026/10/30/mondelez-returns-to-volume-led-growth-as-q3-profits-surge/"],
+           ["Finviz：Mondelez beats on cocoa-driven margin recovery and broadening volume", "https://finviz.com/news/412327/mondelez-beats-on-cocoa-driven-margin-recovery-and-broadening-volume-but-a-held-outlook-leaves-a-heavy-q4-burden"]]
+ }],
+ "tl": [["2026-10", "宣布取得 Undercover Snacks 多數股權，預計 2027 年初完成"]],
+ "pipe": [["Undercover Snacks 併購", "驗證", "等待主管機關核准與交割條件", "2027 年初是否如期完成交割"]]
+}

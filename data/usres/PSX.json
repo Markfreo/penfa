@@ -1,0 +1,25 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-28",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "煉油毛利創新高每桶 38 美元，9 月季 EPS 14.08 美元、稅後淨利 56 億美元",
+   "sub": "9 月季營收 505 億美元、年增約 46%，調整後 EPS 14.08 美元（市場預估約 11.7～12.0 美元），煉油稼動率 98%；淨負債減少 38 億美元至 127 億美元",
+   "kp": [["12 月季全球原油稼動率（財測）", "約 95% 上下（mid-90%）", "9 月季為 98%"],
+          ["12 月季烯烴與聚烯烴稼動率（財測）", "約 85% 上下（mid-80%）", "化工合資 CPChem"],
+          ["中游調整後 EBITDA", "到 2030 年前每年中個位數成長", "9 月季中游調整後 EBITDA 9.77 億美元"],
+          ["9 月季股東回饋", "27.8 億美元", "買回庫藏股 22.7 億美元、股利 5.0 億美元"]],
+   "say": [["煉油", ["實現煉油毛利每桶 38 美元創紀錄，去年同期約 12 美元；煉油調整後稅前利益 60.6 億美元", "稼動率 98%，9 月季柴油等中間餾分油收率 41% 創同期新高", "煉油業務主管 Rich Harbison 2026 年底退休，2027 年初由 Chris Chandler 接手"]],
+          ["中游與化工專案", ["Western Gateway 管線已做最終投資決定，預計 2029 年完工，公司負擔資本支出估約 25 億美元", "Coastal Bend 擴建 12 月季開始有初始量，2027 年初拉升至每日 35 萬桶", "化工合資的 Golden Triangle（美國德州）與 Ras Laffan（卡達）聚合物專案預計 2027 年全面運轉"]],
+          ["財務與股東回饋", ["營運現金流 72.8 億美元，資本支出與投資 6.8 億美元", "總負債減少 20 億美元至 185 億美元，已還清 2027 年 3 月到期定期貸款", "宣布 2026 年第二次調高股利，較 2025 年第四季高 10.8%"]]],
+   "risk": ["本季高毛利主因中東成品油出口受阻與俄羅斯煉油設施受損，供給恢復後毛利可能回落（報導）", "中游天然氣運輸毛利下滑，中游與化工、行銷、再生燃料獲利均較上季減少", "Western Gateway 等大型專案將推高未來資本支出"],
+   "src": [["Phillips 66 Reports Third-Quarter Results（Business Wire 新聞稿轉載）", "https://investingnews.com/phillips-66-reports-third-quarter-results-delivers-98-refining-utilization-and-strong-midstream-volumes/"],
+           ["OilPrice：Phillips 66 Posts Record $5.6 Billion Profit as Refining Margins Soar", "https://oilprice.com/Company-News/Phillips-66-Posts-Record-56-Billion-Profit-as-Refining-Margins-Soar.html"],
+           ["RBN Energy：Q3 2026 earnings calls – P66 reports higher refinery throughputs", "https://rbnenergy.com/daily-posts/analyst-insight/q3-2026-earnings-calls-p66-reports-higher-refinery-throughputs"],
+           ["Fortune：Phillips 66 (PSX) Q3 2026 Earnings Call Transcript", "https://fortune.com/company/phillips/earnings/q3-2026/"]]
+ }],
+ "tl": [["2026-10", "Western Gateway 管線做出最終投資決定，預計 2029 年完工"], ["2026-10", "宣布 2026 年第二次調高股利"]],
+ "pipe": [["Coastal Bend 擴建", "試產", "12 月季開始有初始量", "2027 年初是否拉升至每日 35 萬桶"],
+          ["Golden Triangle／Ras Laffan 聚合物專案", "試產", "化工合資 CPChem 興建中的大型聚乙烯專案", "2027 年全面運轉時程"],
+          ["Western Gateway 管線", "研發", "已做最終投資決定，公司負擔約 25 億美元", "2029 年完工"]]
+}

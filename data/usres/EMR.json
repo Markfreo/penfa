@@ -1,0 +1,22 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-04",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "9 月季營收 52 億美元、年增 7%，訂單年增 14%，2027 年調整後 EPS 目標 7.25 美元",
+   "sub": "FY2026 第四季營收 52.01 億美元、基本面成長 7%，毛利率約 52.7%，GAAP EPS 1.33 美元、調整後 EPS 1.86 美元（年增 15%），調整後分部 EBITA 利潤率 29.1%",
+   "kp": [["FY2027 調整後 EPS（財測）", "約 7.25 美元", "年增約 10%；GAAP EPS 約 5.70 美元"],
+          ["FY2027 基本面營收成長（財測）", "約 5%", "調整後分部 EBITA 利潤率 29%，提高 80 個基點"],
+          ["FY2027 第一季調整後 EPS（財測）", "1.58～1.62 美元", "營收成長約 5%，利潤率約 28%"],
+          ["FY2027 股東回饋", "約 38 億美元", "回購約 25 億美元＋股利約 13 億美元；季配息調升 7% 至 0.595 美元"]],
+   "say": [["訂單與需求", ["執行長 Karsanbhai 說基本面訂單年增 14%，成長領域的長週期專案活動非常強", "成長領域預期 2027 年低雙位數成長，電力與 LNG 在區間高端；生命科學高個位數、半導體中個位數", "未交貨訂單充足，支撐 2027 年財測"]],
+          ["各事業表現", ["Software & Systems 營收 17.12 億美元、年增 14%，利潤率 32.3%；其中測試量測（Test & Measurement）年增 14%", "Intelligent Devices 營收 29.16 億美元、年增 5%，為最大事業", "Safety & Productivity 營收 5.73 億美元、年增 2%"]],
+          ["地區、定價與成本", ["美洲營收年增 9%、歐洲 1%、亞洲中東非洲 7%；2027 年財測假設中國不會復甦", "2027 年規劃漲價約 2%，以價格抵銷通膨", "第四季公司層級費用比計畫多約 4,500 萬美元（約 0.05 美元 EPS），公司說大多不會重複"]]],
+   "risk": ["歐洲與中國需求偏弱，財測假設中國不復甦", "財測假設中東衝突不升級", "上半年受新產線啟動成本與產品組合影響，利潤率承壓"],
+   "src": [["SEC 8-K：Emerson Reports Fourth Quarter and Full Year 2026 Results; Provides Initial 2027 Outlook", "https://www.sec.gov/Archives/edgar/data/0000032604/000003260426000049/a2026q4release_ex991.htm"],
+           ["Quartr：Emerson Electric (EMR) Q4 2026 earnings summary", "https://quartr.com/events/emerson-electric-co-emr-q4-2026_3sQL2oQ4"],
+           ["Grafa：Emerson Q4 2026 revenue rises 7 percent", "https://grafa.com/en/news/united-states/emerson-q4-2026-revenue-rises-7-percent"]]
+ }],
+ "tl": [["2026-11", "季配息調升 7% 至每股 0.595 美元，FY2027 規劃回購約 25 億美元"]],
+ "pipe": []
+}

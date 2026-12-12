@@ -1,0 +1,24 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-11-09",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "9 月季調整後 EPS 5.06 美元、年增 66%，三份客戶合約鎖定 4,560 MW 並二度上調全年財測",
+   "sub": "第三季營收約 95.5 億美元、年增約 45%（報導）；GAAP 淨利 18.4 億美元、GAAP EPS 5.19 美元；併入 Calpine 與 PJM 容量電價上漲帶動獲利",
+   "kp": [["2026 調整後營運 EPS（財測）", "12.50～12.80 美元", "今年第二度上調中位數並收窄區間"],
+          ["核電升級投資", "約 43 億美元", "2026～2027 年約 13 億美元、2028～2032 年約 30 億美元"],
+          ["美國能源部有條件貸款", "最高 50 億美元", "30 年期，用於核電廠升級擴容"],
+          ["Crane 核電廠（原三哩島 1 號機）重啟", "2027 年下半年", "公司說進度超前"]],
+   "say": [["資料中心客戶合約", ["與 Amazon 簽 20 年、690 MW 購電合約，支持 Calvert Cliffs 核電廠逾 30 億美元投資與 190 MW 擴容（2030～2032 年）", "與 Google 簽 20 年購電合約，支持伊利諾、賓州、紐澤西 11 座機組逾 43 億美元升級，約增加 890 MW，首座升級預計 2028 年", "推出 Peak+ 方案，首份 20 年、270 MW 合約自 2028 年起供電，客戶未揭露"]],
+           ["營運與併購", ["排除 Salem 與 STP，自有核電機組本季容量因數 97.2%，核電發電量 46,677 GWh", "Calpine 於 2026 年 1 月完成併購，並於 11 月 25 日完成出售部分 PJM 舊有電廠給 LS Power", "同意以 7.15 億美元收購 Rhode Island State Energy Center，待主管機關核准（報導）"]],
+           ["政策與股東回饋", ["執行長 Joe Dominguez 強調新增電力容量「不由現有用戶負擔成本」", "對 11 月期中選舉結果，他認為市場對資料中心前景「有點反應過度」", "財務長表示持續積極買回庫藏股，今年以來約 30 億美元（報導）"]]],
+   "risk": ["期中選舉後民主黨掌握國會，資料中心與電價政策走向不確定", "併購 Calpine 後負債與利息費用上升（報導）", "核電生產稅額抵減收入減少，以及 PJM 容量市場規則變動（報導）"],
+   "src": [["Constellation：Constellation Reports Third Quarter 2026 Results", "https://www.constellationenergy.com/news/2026/11/constellation-reports-third-quarter-2026-results.html"],
+           ["ANS Nuclear Newswire：Constellation Q3 updates: New Peak+, uprates, restart, midterm elections", "https://www.ans.org/news/2026-11-12/article-8576/constellation-q3-updates-new-peak-uprates-restart-midterm-elections/"],
+           ["Grafa：Constellation Energy Q3 2026 revenue rises 45 percent", "https://grafa.com/en/news/united-states/constellation-energy-q3-2026-revenue-rises-45-percent"]]
+ }],
+ "tl": [["2026-01", "完成併購天然氣發電商 Calpine"], ["2026-09", "與 Amazon 簽 20 年、690 MW 購電合約"], ["2026-11", "取得美國能源部最高 50 億美元核電升級貸款有條件承諾；完成出售部分 PJM 電廠給 LS Power"]],
+ "pipe": [["Crane 核電廠重啟", "試產", "已取得核管會最終環境評估與無重大影響認定，燃料與變壓器已到場", "2027 年下半年是否如期重啟"],
+          ["核電廠升級擴容（約 1,165 MW）", "研發", "與 Google、Amazon 等合約支持，總投資約 43 億美元", "2028 年首座升級機組上線"],
+          ["Peak+ 方案", "驗證", "首份 270 MW、20 年合約已簽", "是否再簽下新客戶"]]
+}

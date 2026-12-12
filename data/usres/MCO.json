@@ -1,0 +1,22 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-21",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "9 月季營收 20.2 億美元、年增 1%，高收益債與槓桿貸款發行轉弱，AI 基礎建設融資成新動能",
+   "sub": "第三季營收 20.2 億美元（內部固定匯率成長 3%）；GAAP EPS 4.24 美元、調整後 EPS 4.14 美元；調整後營益率 52.6%；維持全年財測",
+   "kp": [["2026 調整後 EPS（財測）", "16.50～17.00 美元", "維持不變；GAAP EPS 16.00～16.50 美元"],
+          ["2026 調整後營益率（財測）", "52～53%", "全年營收成長目標為高個位數百分比"],
+          ["2026 自由現金流（財測）", "27～29 億美元", "前九月 22 億美元、年增 22%"],
+          ["2026 庫藏股買回（財測）", "最多 30 億美元", "前九月已買回約 26 億美元"]],
+   "say": [["信評業務（MIS）", ["MIS 營收 10.87 億美元、年減 1%，發行相關的交易型收入年減 5%", "投資等級債表現強，高收益債營收年減 40%、槓桿貸款營收年減 27%", "AI 基礎建設與資料中心相關發行年增約 4 倍，執行長 Rob Fauber 說 AI 相關發行占今年發行成長一半以上"]],
+           ["分析業務（MA）", ["MA 營收 9.36 億美元、年增 3%（內部固定匯率年增 8%），經常性收入占 99%", "年度經常性收入（ARR）36.88 億美元、年增 8%", "MA 調整後營益率 35.3%、年增 1 個百分點"]],
+           ["私募信貸與資產組合調整", ["獲評等的私募信貸案件年增 40%，首次委託評等的發行人創五年單季新高（報導）", "出售 MA 法遵報表（Regulatory Solutions）業務，本季認列 1.15 億美元稅前處分利益；Learning Solutions 業務也已出售", "管理層預期第四季 MIS 營收季減，但年增低個位數百分比（報導）"]]],
+   "risk": ["市場波動與地緣政治不確定，可能壓抑債券發行量", "槓桿融資市場保守，若信用利差擴大、高收益發行受阻，獲利可能落在財測下緣（報導）", "營收與 EPS 略低於分析師預期（報導）"],
+   "src": [["SEC 8-K：Moody's Corporation Reports Results for Third Quarter 2026", "https://www.sec.gov/Archives/edgar/data/0001059556/000162828026066594/a3q26earningsrelease.htm"],
+           ["StockStory：MCO Q3 Deep Dive: AI Infrastructure and Analytics Drive Segment Divergence", "https://stockstory.org/us/stocks/nyse/mco/news/earnings-call/mco-q3-deep-dive-ai-infrastructure-and-analytics-drive-segment-divergence-guidance-slightly-raised"],
+           ["Webull：Moody's Q3 2026 Earnings Call Transcript", "https://www.webull.com/news/15786445438331904"]]
+ }],
+ "tl": [["2026-10", "財報揭露已出售 MA 法遵報表（Regulatory Solutions）與 Learning Solutions 業務"], ["2026-10", "宣布每股季配息 1.03 美元，12 月 11 日發放"]],
+ "pipe": [["Intelligent Risk Platform", "量產", "保險、放款與法遵客戶採用，帶動 MA 年度經常性收入成長（報導）", "ARR 能否維持高個位數成長"]]
+}

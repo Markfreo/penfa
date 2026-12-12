@@ -1,0 +1,22 @@
+{"u": "2026-12-12",
+ "calls": [{
+   "d": "2026-10-21",
+   "q": "2026-09-30",
+   "k": "法說會",
+   "t": "9 月季調整後 EPS 6.99 美元優於預期，醫療費用率降到 90.6%，全年財測上調到至少 29 美元",
+   "sub": "第三季總營收 514 億美元、年增約 1%（營運營收 504 億美元、年增 0.7%）；GAAP EPS 6.27 美元；淨利 13.4 億美元",
+   "kp": [["2026 調整後 EPS（財測）", "至少 29.00 美元", "原本至少 27 美元；GAAP EPS 上調到至少 22.00 美元"],
+          ["2027 調整後 EPS 成長目標", "至少 12%", "以 2026 年至少 26.75 美元的基期計算（排除一次性投資收益等）"],
+          ["醫療費用率（MLR）", "90.6%", "年減 0.7 個百分點，聯邦醫療保險優勢方案與個人 ACA 改善"],
+          ["個人 ACA 年底會員數（預估）", "至少 120 萬人", "原本預估約 100 萬人"]],
+   "say": [["Medicaid 走出谷底", ["執行長 Gail Boudreaux 表示 Medicaid 正「從穩定走向改善」", "Medicaid 約占總保費三分之一、會員 820 萬人，7 月 1 日州政府費率調整優於預期", "已退出華盛頓特區 Medicaid 市場，2027 年底前還會退出更多市場；預期 2026 年是 Medicaid 利潤率谷底"]],
+           ["聯邦醫療保險優勢方案與 ACA", ["刪減表現不佳的方案、主推 HMO 後，2026 年優勢方案獲利改善", "2027 年持續著重 HMO 與雙重資格會員", "個人 ACA 會員留存優於預期，理賠發展也較預期有利"]],
+           ["Carelon 與成本", ["Carelon 營業利益 9.08 億美元、年增 17%，優於預期", "健保給付事業營業利益 4.36 億美元、年減 27%，公司稱是再投入營運", "Jeff Park 將於 12 月出任 Carelon 總裁；調整後營業費用率 11.3%、年增 0.9 個百分點"]]],
+   "risk": ["聯邦 2025 年預算協調法的 Medicaid 工作要求即將上路，可能讓會員減少、留下的會員醫療需求較高", "行為健康等高成本醫療服務使用量仍偏高", "健保給付事業獲利低於分析師預期（報導）"],
+   "src": [["SEC 8-K：Elevance Health Reports Third Quarter 2026 Results", "https://www.sec.gov/Archives/edgar/data/0001156039/000115603926000068/a3q2026elvearningsrelease.htm"],
+           ["Healthcare Dive：Elevance 2026 年第三季 Medicaid 動能報導", "https://www.healthcaredive.com/news/elevance-medicaid-momentum-q3-2026-elv/833559/"],
+           ["Fierce Healthcare：Elevance Health posts $1.4B in profit in Q3 earnings beat", "https://www.fiercehealthcare.com/payers/elevance-health-posts-14b-profit-q3-earnings-beat"]]
+ }],
+ "tl": [["2026-10", "上調 2026 年調整後 EPS 財測到至少 29 美元，並給出 2027 年至少 12% 成長目標"], ["2026-12", "公司宣布 Jeff Park 於 12 月出任 Carelon 總裁，接替暫代的財務長 Mark Kaye"]],
+ "pipe": []
+}
